@@ -1,0 +1,85 @@
+{
+  "url": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661?_r=1&_t=ZN-9CNu2T2omBy",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7683819474507664661-1",
+      "language": "ru",
+      "title": "Домашние онигири с начинкой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "рис",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "выкладываем рис",
+          "found_in": "speech"
+        },
+        {
+          "name": "яйца",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "затем яйца",
+          "found_in": "speech"
+        },
+        {
+          "name": "авокадо",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "авокадо",
+          "found_in": "speech"
+        },
+        {
+          "name": "тунец",
+          "amount": null,
+          "unit": null,
+          "note": "распознано как «то нет»",
+          "optional": false,
+          "quote": "то нет смешанной майонезом",
+          "found_in": "speech"
+        },
+        {
+          "name": "майонез",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "майонезом",
+          "found_in": "speech"
+        },
+        {
+          "name": "терияки",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "поливаем немного терияки",
+          "found_in": "speech"
+        },
+        {
+          "name": "нори",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "треугольник в нори",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Выложить рис в сковороду.",
+        "Сверху яйца, авокадо и тунец, смешанный с майонезом.",
+        "Полить терияки.",
+        "Накрыть рисом и нарезать на треугольники.",
+        "Завернуть каждый треугольник в нори."
+      ]
+    }
+  ]
+}

@@ -11,3 +11,7 @@
 1. [Extraction](extraction.md): как извлекать рецепты
 2. [Storage](storage.md): где и как их хранить
 3. [Test set](test-set.md): на чём проверяем извлечение
+4. [Output format](tests/output-format.md): что получаем на выходе и как сравниваем
+5. [Results](tests/results.md): что показало сравнение инструментов
+6. [Ingredients](tests/ingredients.md): с какой базой связывать ингредиенты (фаза 2)
+7. [Review](tests/review.html): видео и ожидаемые рецепты рядом, для проверки глазами

@@ -1,0 +1,152 @@
+{
+  "url": "https://www.youtube.com/watch?v=rs20Q91W6XE",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "rs20Q91W6XE-1",
+      "language": "ru",
+      "title": "Куриная домашняя лапша",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "куриная грудка",
+          "amount": 2,
+          "unit": "шт.",
+          "note": "бульон",
+          "optional": false,
+          "quote": "куриная грудка – 2 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "лук",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "бульон",
+          "optional": false,
+          "quote": "лук – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "морковь",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "бульон",
+          "optional": false,
+          "quote": "морковь – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": "бульон, по вкусу",
+          "optional": false,
+          "quote": "соль – по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "лук",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "пассеровка",
+          "optional": false,
+          "quote": "лук – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "морковь",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "пассеровка",
+          "optional": false,
+          "quote": "морковь – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "масло растительное",
+          "amount": 60,
+          "unit": "мл",
+          "note": "пассеровка",
+          "optional": false,
+          "quote": "масло растительное – 60 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "масло сливочное",
+          "amount": 60,
+          "unit": "г",
+          "note": "пассеровка",
+          "optional": false,
+          "quote": "масло сливочное – 60 г",
+          "found_in": "description"
+        },
+        {
+          "name": "мука",
+          "amount": 250,
+          "unit": "г",
+          "note": "лапша",
+          "optional": false,
+          "quote": "мука – 250 г",
+          "found_in": "description"
+        },
+        {
+          "name": "желтки",
+          "amount": 6,
+          "unit": "шт.",
+          "note": "лапша",
+          "optional": false,
+          "quote": "желтки – 6 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "лапша",
+          "optional": false,
+          "quote": "яйцо – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "масло растительное",
+          "amount": 40,
+          "unit": "мл",
+          "note": "лапша",
+          "optional": false,
+          "quote": "масло растительное – 40 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": "лапша, небольшое количество",
+          "optional": false,
+          "quote": "небольшое количество соли",
+          "found_in": "speech"
+        },
+        {
+          "name": "вода",
+          "amount": null,
+          "unit": null,
+          "note": "лапша, немного",
+          "optional": true,
+          "quote": "можно добавить небольшое количество воды",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Положить грудку в холодную воду, посолить.",
+        "Лук и морковь для бульона прижарить на сухой сковороде и положить в бульон.",
+        "Довести до кипения, снять пену, томить на малом огне 35 минут.",
+        "Замесить тесто из муки, соли, масла, желтков и яйца, накрыть.",
+        "Для пассеровки нарезать лук и морковь, обжарить в растительном масле, добавить сливочное, откинуть на сито.",
+        "Раскатать тесто, свернуть и нарезать лапшу.",
+        "Вынуть овощи и грудку из бульона.",
+        "Лапшу приварить отдельно.",
+        "Положить в бульон пассеровку и лапшу, проверить соль, подать с грудкой."
+      ]
+    }
+  ]
+}

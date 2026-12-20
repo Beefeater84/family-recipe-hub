@@ -1,0 +1,285 @@
+{
+  "url": "https://www.youtube.com/watch?v=-NhS-Q5lUl4",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "-NhS-Q5lUl4-1",
+      "language": "ru",
+      "title": "Ночная овсянка «Яблочный пирог»",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "овсяных хлопьев",
+          "amount": null,
+          "unit": null,
+          "note": "150–200 г, общая основа",
+          "optional": false,
+          "quote": "• 150-200 гр овсяных хлопьев (если любите прям нежную консистенцию - пробейте блендером)",
+          "found_in": "description"
+        },
+        {
+          "name": "молока",
+          "amount": 125,
+          "unit": "мл",
+          "note": "общая основа",
+          "optional": false,
+          "quote": "• 125мл молока",
+          "found_in": "description"
+        },
+        {
+          "name": "греческого йогурта/мягкого творога",
+          "amount": 200,
+          "unit": "г",
+          "note": "общая основа",
+          "optional": false,
+          "quote": "• 200 гр греческого йогурта/мягкого творога",
+          "found_in": "description"
+        },
+        {
+          "name": "подсластитель",
+          "amount": null,
+          "unit": null,
+          "note": "общая основа, по вкусу",
+          "optional": false,
+          "quote": "•подсластитель по вкусу (сахарозаменитель, мед, сироп топинамбура)",
+          "found_in": "description"
+        },
+        {
+          "name": "яблоко",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "крупное",
+          "optional": false,
+          "quote": "• 1 крупное яблоко",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочного масла",
+          "amount": 3,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "• 3г сливочного масла",
+          "found_in": "description"
+        },
+        {
+          "name": "карамели без сахара/мед",
+          "amount": 20,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "• 20 гр карамели без сахара/мед",
+          "found_in": "description"
+        },
+        {
+          "name": "корицы",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "• ½ч.л. корицы",
+          "found_in": "description"
+        },
+        {
+          "name": "печенья",
+          "amount": null,
+          "unit": null,
+          "note": "1–2 шт.",
+          "optional": false,
+          "quote": "•1-2 шт печенья",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Смешать хлопья, молоко, йогурт или творог и подсластитель.",
+        "Нарезать яблоко, обжарить на масле с корицей 5–7 минут, остудить.",
+        "Выложить слоями основу, яблоко, крошку печенья и карамель.",
+        "Убрать в холодильник на ночь."
+      ]
+    },
+    {
+      "id": "-NhS-Q5lUl4-2",
+      "language": "ru",
+      "title": "Ночная овсянка «Тыквенный чизкейк»",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "овсяных хлопьев",
+          "amount": null,
+          "unit": null,
+          "note": "150–200 г, общая основа",
+          "optional": false,
+          "quote": "• 150-200 гр овсяных хлопьев (если любите прям нежную консистенцию - пробейте блендером)",
+          "found_in": "description"
+        },
+        {
+          "name": "молока",
+          "amount": 125,
+          "unit": "мл",
+          "note": "общая основа",
+          "optional": false,
+          "quote": "• 125мл молока",
+          "found_in": "description"
+        },
+        {
+          "name": "греческого йогурта/мягкого творога",
+          "amount": 200,
+          "unit": "г",
+          "note": "общая основа",
+          "optional": false,
+          "quote": "• 200 гр греческого йогурта/мягкого творога",
+          "found_in": "description"
+        },
+        {
+          "name": "подсластитель",
+          "amount": null,
+          "unit": null,
+          "note": "общая основа, по вкусу",
+          "optional": false,
+          "quote": "•подсластитель по вкусу (сахарозаменитель, мед, сироп топинамбура)",
+          "found_in": "description"
+        },
+        {
+          "name": "тыквенного пюре",
+          "amount": 50,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "•50г густого тыквенного пюре",
+          "found_in": "description"
+        },
+        {
+          "name": "греческого йогурта",
+          "amount": 35,
+          "unit": "г",
+          "note": "крем",
+          "optional": false,
+          "quote": "35г греческого йогурта",
+          "found_in": "description"
+        },
+        {
+          "name": "корицы",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "• ½ч.л. корицы",
+          "found_in": "description"
+        },
+        {
+          "name": "творожного сыра",
+          "amount": 30,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "•30 гр творожного сыра",
+          "found_in": "description"
+        },
+        {
+          "name": "Сахарозаменитель",
+          "amount": null,
+          "unit": null,
+          "note": "крем, по вкусу",
+          "optional": false,
+          "quote": "•подсластитель по вкусу (сахарозаменитель, мед, сироп топинамбура)",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Приготовить основу.",
+        "Смешать творожный сыр, йогурт и подсластитель.",
+        "Выложить слоями основу, тыквенное пюре и крем.",
+        "Убрать в холодильник на ночь."
+      ]
+    },
+    {
+      "id": "-NhS-Q5lUl4-3",
+      "language": "ru",
+      "title": "Ночная овсянка «Карамельная груша»",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "овсяных хлопьев",
+          "amount": null,
+          "unit": null,
+          "note": "150–200 г, общая основа",
+          "optional": false,
+          "quote": "• 150-200 гр овсяных хлопьев (если любите прям нежную консистенцию - пробейте блендером)",
+          "found_in": "description"
+        },
+        {
+          "name": "молока",
+          "amount": 125,
+          "unit": "мл",
+          "note": "общая основа",
+          "optional": false,
+          "quote": "• 125мл молока",
+          "found_in": "description"
+        },
+        {
+          "name": "греческого йогурта/мягкого творога",
+          "amount": 200,
+          "unit": "г",
+          "note": "общая основа",
+          "optional": false,
+          "quote": "• 200 гр греческого йогурта/мягкого творога",
+          "found_in": "description"
+        },
+        {
+          "name": "подсластитель",
+          "amount": null,
+          "unit": null,
+          "note": "общая основа, по вкусу",
+          "optional": false,
+          "quote": "•подсластитель по вкусу (сахарозаменитель, мед, сироп топинамбура)",
+          "found_in": "description"
+        },
+        {
+          "name": "груша",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "🍐 3. Ночная овсянка «Карамельная груша»",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочного масла",
+          "amount": 3,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "• 3г сливочного масла",
+          "found_in": "description"
+        },
+        {
+          "name": "грецких орехов",
+          "amount": 10,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "•10 гр грецких орехов",
+          "found_in": "description"
+        },
+        {
+          "name": "сыра Дорблю",
+          "amount": 10,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "• 10 гр сыра Дорблю",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Приготовить основу.",
+        "Нарезать грушу, обжарить на масле 3–5 минут, остудить.",
+        "Выложить слоями основу, грушу, орехи и сыр.",
+        "Убрать в холодильник на ночь. Сыр можно добавить перед подачей."
+      ]
+    }
+  ]
+}

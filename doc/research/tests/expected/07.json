@@ -1,0 +1,112 @@
+{
+  "url": "https://www.youtube.com/watch?v=ITPOSriLjtM",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "ITPOSriLjtM-1",
+      "language": "en",
+      "title": "Tender stir-fry chicken",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "chicken thighs",
+          "amount": 2,
+          "unit": "pcs",
+          "note": null,
+          "optional": false,
+          "quote": "two thighs",
+          "found_in": "speech"
+        },
+        {
+          "name": "water",
+          "amount": 100,
+          "unit": "ml",
+          "note": null,
+          "optional": false,
+          "quote": "about 100 m water",
+          "found_in": "speech"
+        },
+        {
+          "name": "soy sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": null,
+          "optional": false,
+          "quote": "2 tbsp of soy sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "sugar",
+          "amount": null,
+          "unit": null,
+          "note": "a little",
+          "optional": false,
+          "quote": "little bit of a sugar",
+          "found_in": "speech"
+        },
+        {
+          "name": "white pepper",
+          "amount": null,
+          "unit": null,
+          "note": "some",
+          "optional": false,
+          "quote": "some white pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "egg white",
+          "amount": 0.5,
+          "unit": "pcs",
+          "note": null,
+          "optional": false,
+          "quote": "half a egg white",
+          "found_in": "speech"
+        },
+        {
+          "name": "corn flour",
+          "amount": 10,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "10 G corn flour",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "on top and for frying",
+          "optional": false,
+          "quote": "just some oil on top",
+          "found_in": "speech"
+        },
+        {
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "note": "in frame: red pepper, onion, celery; not named in speech",
+          "optional": false,
+          "quote": "add all the vegetables in",
+          "found_in": "speech"
+        },
+        {
+          "name": "seasoning",
+          "amount": null,
+          "unit": null,
+          "note": "any style you like",
+          "optional": false,
+          "quote": "for seasoning any style you like",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Tenderize the chicken by breaking up the tissues and cut it.",
+        "Add water, soy sauce, sugar, white pepper and half an egg white, massage.",
+        "Add corn flour, then some oil on top.",
+        "Heat oil and fry the chicken until crispy.",
+        "Add vegetables and seasoning."
+      ]
+    }
+  ]
+}

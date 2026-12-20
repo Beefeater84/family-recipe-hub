@@ -1,0 +1,83 @@
+{
+  "url": "https://www.tiktok.com/@zhzhgis/video/7700472409895423239?_r=1&_t=ZN-9CNu186DSxa",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7700472409895423239-1",
+      "language": "ru",
+      "title": "Салат с курицей и фасолью",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "куриное филе",
+          "amount": null,
+          "unit": null,
+          "note": "готовое",
+          "optional": false,
+          "quote": "готовое куриное филе",
+          "found_in": "speech"
+        },
+        {
+          "name": "красный лук",
+          "amount": 0.5,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "половину красного лука",
+          "found_in": "speech"
+        },
+        {
+          "name": "корнишоны",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "хрустящие корнишоны",
+          "found_in": "speech"
+        },
+        {
+          "name": "варёные яйца",
+          "amount": 2,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "2 варёных яйца",
+          "found_in": "speech"
+        },
+        {
+          "name": "красная фасоль",
+          "amount": 1,
+          "unit": "банка",
+          "note": "без жидкости",
+          "optional": false,
+          "quote": "банку красной фасоли без жидкости",
+          "found_in": "speech"
+        },
+        {
+          "name": "греческий йогурт",
+          "amount": 120,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "120г греческого йогурта",
+          "found_in": "speech"
+        },
+        {
+          "name": "зернистая горчица",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "немного зернистой горчицы",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Нарезать куриное филе брусочками, мелко нарезать лук.",
+        "Добавить корнишоны, яйца, фасоль без жидкости, йогурт и горчицу.",
+        "Перемешать."
+      ]
+    }
+  ]
+}

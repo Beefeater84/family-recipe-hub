@@ -1,0 +1,469 @@
+{
+  "status": "ok",
+  "recipes": [
+    {
+      "language": "ru",
+      "title": "Куриная запеканка с сыром",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Куриное филе",
+          "amount": 500,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "500 г куриного филе",
+          "found_in": "description"
+        },
+        {
+          "name": "Молоко",
+          "amount": 200,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "200 мл молока",
+          "found_in": "description"
+        },
+        {
+          "name": "Яйца",
+          "amount": 2,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "2 яйца",
+          "found_in": "description"
+        },
+        {
+          "name": "Мука",
+          "amount": 50,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "50 г муки",
+          "found_in": "description"
+        },
+        {
+          "name": "Сыр",
+          "amount": 60,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "60 г сыра",
+          "found_in": "description"
+        },
+        {
+          "name": "Сливочное масло",
+          "amount": 5,
+          "unit": "г",
+          "note": "Для формы",
+          "optional": false,
+          "quote": "5 г сливочного масла для формы",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль, перец и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Перец",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль, перец и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Специи",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль, перец и специи по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Отварите куриное филе до полной готовности в слегка подсоленной воде. Остудите и нарежьте небольшими кубиками.",
+        "Соедините молоко и яйца, слегка взбейте венчиком. Добавьте соль, перец, специи и муку, перемешайте до однородности без комочков.",
+        "Натрите сыр на крупной тёрке и добавьте к яичной смеси вместе с куриным филе.",
+        "Смажьте форму сливочным маслом, выложите массу и равномерно распределите.",
+        "Запекайте в разогретой духовке при 180 °C примерно 30–40 минут до золотистой корочки и плотной серединки.",
+        "Дайте немного остыть, нарежьте, проложите между кусочками пергамент и отправьте в заморозку."
+      ]
+    },
+    {
+      "language": "ru",
+      "title": "Куриные лодочки с яичной начинкой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Куриное филе или фарш из грудки",
+          "amount": null,
+          "unit": null,
+          "note": "500–600 г",
+          "optional": false,
+          "quote": "500–600 г куриного филе или фарша из грудки",
+          "found_in": "description"
+        },
+        {
+          "name": "Варёные яйца",
+          "amount": 3,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "3 варёных яйца",
+          "found_in": "description"
+        },
+        {
+          "name": "Сыр",
+          "amount": 100,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "100 г сыра",
+          "found_in": "description"
+        },
+        {
+          "name": "Сметана",
+          "amount": null,
+          "unit": null,
+          "note": "2–3 ст. л.; в речи для начинки указан мягкий творог",
+          "optional": false,
+          "quote": "2–3 ст. л. сметаны",
+          "found_in": "description"
+        },
+        {
+          "name": "Мягкий творог",
+          "amount": null,
+          "unit": null,
+          "note": "В речи для начинки; в описании указана сметана",
+          "optional": false,
+          "quote": "Для начинки смешиваем отварные яйца, мягкий творог, зелёный лучок и немного сыра.",
+          "found_in": "speech"
+        },
+        {
+          "name": "Зелёный лук",
+          "amount": 1,
+          "unit": "пучок",
+          "note": null,
+          "optional": false,
+          "quote": "1 пучок зелёного лука",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль, перец и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Перец",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль, перец и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Специи",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль, перец и специи по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Измельчите куриное филе в фарш. Добавьте соль, перец и специи, хорошо вымешайте до вязкой консистенции.",
+        "Натрите варёные яйца и сыр на крупной тёрке, мелко нарежьте зелёный лук.",
+        "Соедините яйца, сыр, зелёный лук и сметану по описанию; в речи вместо сметаны указан мягкий творог. Хорошо перемешайте: начинка должна быть густой.",
+        "Разделите фарш на 6–9 равных частей. Влажными руками сформируйте лодочки с углублением в центре и выложите начинку.",
+        "Разложите сырые лодочки на доске или подносе с пергаментом и уберите в морозильную камеру до полного затвердевания."
+      ]
+    },
+    {
+      "language": "ru",
+      "title": "Фишкейки",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Филе трески или готовый рыбный фарш",
+          "amount": 500,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "500 г филе трески или готового фарша",
+          "found_in": "description"
+        },
+        {
+          "name": "Лук",
+          "amount": 1,
+          "unit": null,
+          "note": "Большая луковица",
+          "optional": false,
+          "quote": "1 большая луковица",
+          "found_in": "description"
+        },
+        {
+          "name": "Яйцо",
+          "amount": 1,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "1 яйцо",
+          "found_in": "description"
+        },
+        {
+          "name": "Мука",
+          "amount": 2,
+          "unit": "ст. л.",
+          "note": null,
+          "optional": false,
+          "quote": "2 ст. л. муки",
+          "found_in": "description"
+        },
+        {
+          "name": "Белый хлеб",
+          "amount": null,
+          "unit": null,
+          "note": "1–2 небольших ломтика",
+          "optional": false,
+          "quote": "1–2 небольших ломтика белого хлеба",
+          "found_in": "description"
+        },
+        {
+          "name": "Молоко",
+          "amount": null,
+          "unit": null,
+          "note": "100–120 мл",
+          "optional": false,
+          "quote": "100–120 мл молока",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "1/2 ч. л. соли",
+          "found_in": "description"
+        },
+        {
+          "name": "Чёрный молотый перец",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Чёрный молотый перец по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Замочите белый хлеб в молоке примерно на 5 минут, затем слегка отожмите.",
+        "Измельчите филе трески в мясорубке или блендере. Если фарш водянистый, удалите лишнюю жидкость.",
+        "Очень мелко нарежьте лук или измельчите вместе с рыбой.",
+        "Соедините рыбный фарш, лук, размоченный хлеб, яйцо, муку, соль и перец. Хорошо перемешайте.",
+        "Влажными руками сформируйте небольшие котлеты толщиной примерно 1,5–2 см.",
+        "Разложите котлеты и заморозьте до полного затвердевания, затем переложите в герметичный контейнер или пакет."
+      ]
+    },
+    {
+      "language": "ru",
+      "title": "Ленивые чебуреки с мясом и сыром",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Тонкие лепёшки для чебуреков или тортильи",
+          "amount": 6,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "6 тонких лепёшек для чебуреков или тортильи",
+          "found_in": "description"
+        },
+        {
+          "name": "Мясной фарш",
+          "amount": 300,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "300 г фарша",
+          "found_in": "description"
+        },
+        {
+          "name": "Сыр",
+          "amount": null,
+          "unit": null,
+          "note": "100–150 г",
+          "optional": false,
+          "quote": "100–150 г сыра",
+          "found_in": "description"
+        },
+        {
+          "name": "Лук",
+          "amount": 1,
+          "unit": null,
+          "note": "Луковица",
+          "optional": false,
+          "quote": "1 луковица",
+          "found_in": "description"
+        },
+        {
+          "name": "Вода",
+          "amount": 30,
+          "unit": "мл",
+          "note": "Для фарша; дополнительно вода для смачивания краёв, количество не указано",
+          "optional": false,
+          "quote": "30 мл воды",
+          "found_in": "description"
+        },
+        {
+          "name": "Зелень",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Зелень по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Специи",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Яичный желток",
+          "amount": 1,
+          "unit": null,
+          "note": "Для смазывания",
+          "optional": false,
+          "quote": "1 яичный желток",
+          "found_in": "description"
+        },
+        {
+          "name": "Кунжут",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Кунжут по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Натрите лук на мелкой тёрке, измельчите зелень. Соедините фарш, лук, зелень, воду, соль и специи, хорошо перемешайте. Натрите сыр.",
+        "Слегка смочите края лепёшек водой. На одну половину каждой выложите тонкий слой фарша, оставляя свободные края примерно по 1 см, сверху распределите сыр.",
+        "Накройте второй половиной лепёшки и тщательно прижмите края вилкой.",
+        "Смажьте поверхность взбитым желтком и посыпьте кунжутом.",
+        "Заморозьте заготовки.",
+        "Готовьте в духовке или аэрогриле 20 минут; температура не указана."
+      ]
+    },
+    {
+      "language": "ru",
+      "title": "Мясные палочки с овощами",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Фарш из курицы и говядины",
+          "amount": 300,
+          "unit": "г",
+          "note": "Курица и говядина в соотношении 50/50",
+          "optional": false,
+          "quote": "300 г фарша из курицы и говядины (50/50)",
+          "found_in": "description"
+        },
+        {
+          "name": "Болгарский перец",
+          "amount": 100,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "100 г болгарского перца",
+          "found_in": "description"
+        },
+        {
+          "name": "Лук",
+          "amount": 0.5,
+          "unit": null,
+          "note": "Небольшой луковицы, примерно 50 г",
+          "optional": false,
+          "quote": "1/2 небольшой луковицы, примерно 50 г",
+          "found_in": "description"
+        },
+        {
+          "name": "Зелень",
+          "amount": 20,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "20 г зелени",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Специи",
+          "amount": null,
+          "unit": null,
+          "note": "По вкусу",
+          "optional": false,
+          "quote": "Соль и специи по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Кабачок",
+          "amount": 0.5,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "1/2 кабачка",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Измельчите болгарский перец и лук в блендере, нарежьте зелень. Натрите кабачок на мелкой тёрке и отожмите от влаги.",
+        "Соедините овощи с мясным фаршем, добавьте соль и специи.",
+        "Хорошо вымешивайте массу 2–3 минуты до вязкой консистенции.",
+        "Распределите фарш по силиконовым формам для палочек, слегка утрамбовывая."
+      ]
+    }
+  ]
+}
