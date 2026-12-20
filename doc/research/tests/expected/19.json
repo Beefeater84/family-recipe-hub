@@ -1,0 +1,113 @@
+{
+  "url": "https://www.tiktok.com/@oxana_i_em/video/7673046643058593032?_r=1&_t=ZN-9CNu3vhfZdG",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7673046643058593032-1",
+      "language": "ru",
+      "title": "Фунчоза с курицей и овощами",
+      "servings": 3,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Фунчоза",
+          "amount": 3,
+          "unit": "брикета",
+          "note": null,
+          "optional": false,
+          "quote": "Фунчоза с курицей и овощами Ингр",
+          "found_in": "description"
+        },
+        {
+          "name": "Куриная грудка",
+          "amount": 390,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Куриная грудка — 390 г • Замороженная о",
+          "found_in": "description"
+        },
+        {
+          "name": "Замороженная овощная смесь",
+          "amount": 400,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Замороженная овощная смесь — 400г • Соус терияки —",
+          "found_in": "description"
+        },
+        {
+          "name": "Соус терияки",
+          "amount": 75,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Соус терияки — 75 г • Паприка и чёрны",
+          "found_in": "description"
+        },
+        {
+          "name": "Паприка",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "Паприка и чёрный перец — по вкус",
+          "found_in": "description"
+        },
+        {
+          "name": "чёрный перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "чёрный перец — по вкусу • Зелёный лук",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "соль",
+          "found_in": "speech"
+        },
+        {
+          "name": "Зелёный лук",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Зелёный лук • Кунжут Как готовить: 1",
+          "found_in": "description"
+        },
+        {
+          "name": "Кунжут",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Кунжут Как готовить: 1. В форму",
+          "found_in": "description"
+        },
+        {
+          "name": "вода",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Залейте содержимое формы водой",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Выложить в форму грудку, фунчозу и овощи.",
+        "Добавить терияки, паприку и перец.",
+        "Залить водой, накрыть фольгой.",
+        "Запекать при 190°C 30–35 минут.",
+        "Снять фольгу и перемешать.",
+        "Посыпать зелёным луком и кунжутом."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,184 @@
+{
+  "url": "https://www.tiktok.com/@puzakovv/video/7708354561844546868?_r=1&_t=ZN-9CNtzCLm7ew",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7708354561844546868-1",
+      "language": "ru",
+      "title": "Ленивые манты",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Мука",
+          "amount": 350,
+          "unit": "г",
+          "note": "тесто",
+          "optional": false,
+          "quote": "Мука — 350 г * Яйцо — 1 шт. *",
+          "found_in": "description"
+        },
+        {
+          "name": "Яйцо",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "тесто",
+          "optional": false,
+          "quote": "Яйцо — 1 шт. * Вода — 120 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Вода",
+          "amount": 120,
+          "unit": "мл",
+          "note": "тесто",
+          "optional": false,
+          "quote": "Вода — 120 мл * Растительное",
+          "found_in": "description"
+        },
+        {
+          "name": "Растительное масло",
+          "amount": 1,
+          "unit": "ст. л.",
+          "note": "тесто",
+          "optional": false,
+          "quote": "Растительное масло — 1 ст. л. * Соль — ½ ч.",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": "тесто",
+          "optional": false,
+          "quote": "Соль — ½ ч. л. Для начинки: *",
+          "found_in": "description"
+        },
+        {
+          "name": "Фарш из говядины",
+          "amount": 500,
+          "unit": "г",
+          "note": "начинка",
+          "optional": false,
+          "quote": "Фарш из говядины — 500 г * Соль и чёрный",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "начинка, по вкусу",
+          "optional": false,
+          "quote": "Соль и чёрный перец",
+          "found_in": "description"
+        },
+        {
+          "name": "чёрный перец",
+          "amount": null,
+          "unit": null,
+          "note": "начинка, по вкусу",
+          "optional": false,
+          "quote": "чёрный перец — по вкусу Для овощной о",
+          "found_in": "description"
+        },
+        {
+          "name": "Репчатый лук",
+          "amount": 2,
+          "unit": "шт.",
+          "note": "овощная основа",
+          "optional": false,
+          "quote": "Репчатый лук — 2 шт. * Морковь — 1 шт",
+          "found_in": "description"
+        },
+        {
+          "name": "Морковь",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "овощная основа",
+          "optional": false,
+          "quote": "Морковь — 1 шт. * Чеснок — 2 зуб",
+          "found_in": "description"
+        },
+        {
+          "name": "Чеснок",
+          "amount": 2,
+          "unit": "зубчика",
+          "note": "овощная основа",
+          "optional": false,
+          "quote": "Чеснок — 2 зубчика * Помидоры —",
+          "found_in": "description"
+        },
+        {
+          "name": "Помидоры",
+          "amount": 3,
+          "unit": "шт.",
+          "note": "овощная основа",
+          "optional": false,
+          "quote": "Помидоры — 3 шт. * Вода — 100 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Вода",
+          "amount": 100,
+          "unit": "мл",
+          "note": "овощная основа",
+          "optional": false,
+          "quote": "Вода — 100 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Зира",
+          "amount": 1,
+          "unit": "щепотка",
+          "note": "овощная основа",
+          "optional": false,
+          "quote": "Зира — 1 щепотка * Соль и пер",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "овощная основа, по вкусу",
+          "optional": false,
+          "quote": "Соль и перец — по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "перец",
+          "amount": null,
+          "unit": null,
+          "note": "овощная основа, по вкусу",
+          "optional": false,
+          "quote": "Соль и перец — по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Зелёный лук",
+          "amount": null,
+          "unit": null,
+          "note": "для подачи",
+          "optional": false,
+          "quote": "Зелёный лук * Сметана Приготовление:",
+          "found_in": "description"
+        },
+        {
+          "name": "Сметана",
+          "amount": null,
+          "unit": null,
+          "note": "для подачи",
+          "optional": false,
+          "quote": "Сметана Приготовление: 1. Соедин",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Замесить тесто 5–6 минут, убрать в холодильник на 40 минут.",
+        "Обжарить лук, морковь и чеснок, влить воду, добавить помидоры, зиру, соль и перец, тушить 10 минут.",
+        "Раскатать тесто, распределить фарш, посолить, поперчить, свернуть в рулет, нарезать медальоны 4–5 см.",
+        "Выложить в овощную основу, готовить под крышкой 20–25 минут.",
+        "Подать со сметаной и зелёным луком."
+      ]
+    }
+  ]
+}

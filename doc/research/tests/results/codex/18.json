@@ -1,0 +1,82 @@
+{
+  "status": "ok",
+  "recipes": [
+    {
+      "language": "ru",
+      "title": "Домашние онигири с начинкой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Рис",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "сначала выкладываем рис",
+          "found_in": "speech"
+        },
+        {
+          "name": "Яйца",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "затем яйца",
+          "found_in": "speech"
+        },
+        {
+          "name": "Авокадо",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "авокадо",
+          "found_in": "speech"
+        },
+        {
+          "name": "Тунец",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "и то нет смешанной майонезом",
+          "found_in": "speech"
+        },
+        {
+          "name": "Майонез",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "смешанной майонезом",
+          "found_in": "speech"
+        },
+        {
+          "name": "Соус терияки",
+          "amount": null,
+          "unit": null,
+          "note": "Немного",
+          "optional": false,
+          "quote": "поливаем немного терияки",
+          "found_in": "speech"
+        },
+        {
+          "name": "Нори",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "свернуть каждый треугольник в нори",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "В сковородку выложить рис, затем яйца, авокадо и тунец, смешанный с майонезом.",
+        "Полить небольшим количеством соуса терияки.",
+        "Покрыть рисом и нарезать на треугольники.",
+        "Завернуть каждый треугольник в нори."
+      ]
+    }
+  ]
+}

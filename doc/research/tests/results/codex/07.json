@@ -1,0 +1,111 @@
+{
+  "status": "ok",
+  "recipes": [
+    {
+      "language": "en",
+      "title": "Homestyle chicken stir-fry",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "chicken thighs",
+          "amount": 2,
+          "unit": "thighs",
+          "note": null,
+          "optional": false,
+          "quote": "two thighs use about 100 m water",
+          "found_in": "speech"
+        },
+        {
+          "name": "water",
+          "amount": 100,
+          "unit": "ml",
+          "note": "about",
+          "optional": false,
+          "quote": "two thighs use about 100 m water",
+          "found_in": "speech"
+        },
+        {
+          "name": "soy sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": null,
+          "optional": false,
+          "quote": "2 tbsp of soy sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "sugar",
+          "amount": null,
+          "unit": null,
+          "note": "a little bit",
+          "optional": false,
+          "quote": "little bit of a sugar for balancing",
+          "found_in": "speech"
+        },
+        {
+          "name": "white pepper",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "some white pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "egg white",
+          "amount": 0.5,
+          "unit": "egg white",
+          "note": null,
+          "optional": false,
+          "quote": "half a egg white",
+          "found_in": "speech"
+        },
+        {
+          "name": "cornflour",
+          "amount": 10,
+          "unit": "g",
+          "note": "about",
+          "optional": false,
+          "quote": "about 10 G corn flour",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "For coating and frying",
+          "optional": false,
+          "quote": "some oil on top to stop the oxidation heat up the oil and Fry the chicken",
+          "found_in": "speech"
+        },
+        {
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "note": "Types unspecified",
+          "optional": false,
+          "quote": "we add all the vegetables in",
+          "found_in": "speech"
+        },
+        {
+          "name": "seasoning",
+          "amount": null,
+          "unit": null,
+          "note": "Any style you like",
+          "optional": false,
+          "quote": "for seasoning any style you like",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Tenderize the chicken by breaking up the tissues, then cut into your preferred shape.",
+        "Add about 100 ml water to the two chicken thighs to rehydrate them.",
+        "Add soy sauce, a little sugar, white pepper and half an egg white. Massage the chicken.",
+        "Add about 10 g cornflour, then coat with some oil to stop oxidation.",
+        "Heat oil and fry the chicken until crispy.",
+        "Add the vegetables and season in any style you like."
+      ]
+    }
+  ]
+}

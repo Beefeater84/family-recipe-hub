@@ -1,0 +1,142 @@
+{
+  "url": "https://www.youtube.com/watch?v=Qt66HAlva2A",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "Qt66HAlva2A-1",
+      "language": "en",
+      "title": "High Protein Egg McMuffins",
+      "servings": 8,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": 8,
+          "unit": "pcs",
+          "note": null,
+          "optional": false,
+          "quote": "8 eggs",
+          "found_in": "description"
+        },
+        {
+          "name": "cottage cheese",
+          "amount": 200,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "200g cottage cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "gochujang",
+          "amount": 40,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "40g gochujang",
+          "found_in": "description"
+        },
+        {
+          "name": "extra lean ground meat",
+          "amount": 600,
+          "unit": "g",
+          "note": "beef or turkey",
+          "optional": false,
+          "quote": "600g extra lean ground meat (Beef or turkey)",
+          "found_in": "description"
+        },
+        {
+          "name": "English muffins",
+          "amount": 8,
+          "unit": "pcs",
+          "note": null,
+          "optional": false,
+          "quote": "8 English muffins",
+          "found_in": "description"
+        },
+        {
+          "name": "American cheese",
+          "amount": 8,
+          "unit": "slices",
+          "note": null,
+          "optional": false,
+          "quote": "8 slices American cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "Salt",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Salt, black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Salt, black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "garlic powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "paprika",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "for frying",
+          "optional": false,
+          "quote": "oiler for 2 minutes to get s",
+          "found_in": "description"
+        },
+        {
+          "name": "light mayonnaise",
+          "amount": 10,
+          "unit": "g",
+          "note": "per muffin",
+          "optional": true,
+          "quote": "10 G of light mayonnaise",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Blend eggs, gochujang, cottage cheese and black pepper for 30 seconds.",
+        "Pour into 2 containers and bake at 200°C (400°F) for 17–20 minutes.",
+        "Mix the meat with the spices and salt, form 8 balls of 75 g.",
+        "Broil the muffins for 2 minutes.",
+        "Cut the eggs into 8 pieces, put on the muffins with a slice of cheese.",
+        "Fry the flattened meat 2 minutes per side, 4 at a time, put on the muffins.",
+        "Cool and pack; fridge 3–5 days, or freezer.",
+        "From frozen: microwave at medium heat for 5 minutes."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "status": "ok",
+  "recipes": [
+    {
+      "language": "ru",
+      "title": "Салат с куриным филе и красной фасолью",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Куриное филе",
+          "amount": null,
+          "unit": null,
+          "note": "Готовое",
+          "optional": false,
+          "quote": "берём готовое куриное филе",
+          "found_in": "speech"
+        },
+        {
+          "name": "Красный лук",
+          "amount": 0.5,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "половину красного лука",
+          "found_in": "speech"
+        },
+        {
+          "name": "Корнишоны",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "добавляем хрустящие корнишоны",
+          "found_in": "speech"
+        },
+        {
+          "name": "Яйца",
+          "amount": 2,
+          "unit": "шт.",
+          "note": "Варёные",
+          "optional": false,
+          "quote": "2 варёных яйца",
+          "found_in": "speech"
+        },
+        {
+          "name": "Красная фасоль",
+          "amount": 1,
+          "unit": "банка",
+          "note": "Без жидкости",
+          "optional": false,
+          "quote": "банку красной фасоли без жидкости",
+          "found_in": "speech"
+        },
+        {
+          "name": "Греческий йогурт",
+          "amount": 120,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "120г греческого йогурта",
+          "found_in": "speech"
+        },
+        {
+          "name": "Зернистая горчица",
+          "amount": null,
+          "unit": null,
+          "note": "Немного",
+          "optional": false,
+          "quote": "немного зернистой горчицы",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Нарезать готовое куриное филе брусочками.",
+        "Мелко нарезать половину красного лука.",
+        "Добавить корнишоны, 2 варёных яйца и банку красной фасоли без жидкости.",
+        "Добавить 120 г греческого йогурта и немного зернистой горчицы.",
+        "Всё перемешать."
+      ]
+    }
+  ]
+}

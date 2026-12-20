@@ -1,0 +1,120 @@
+{
+  "url": "https://www.youtube.com/watch?v=q4zHtBjTvc4",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "q4zHtBjTvc4-1",
+      "language": "en",
+      "title": "Velveted beef (Poor Man Wagyu)",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "beef",
+          "amount": null,
+          "unit": null,
+          "note": "thin slices against the grain",
+          "optional": false,
+          "quote": "any piece of beef",
+          "found_in": "speech"
+        },
+        {
+          "name": "Baking soda",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Baking soda",
+          "found_in": "speech"
+        },
+        {
+          "name": "water",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "some water",
+          "found_in": "speech"
+        },
+        {
+          "name": "Sugar",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Sugar",
+          "found_in": "speech"
+        },
+        {
+          "name": "Chicken powder",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Chicken powder",
+          "found_in": "speech"
+        },
+        {
+          "name": "White pepper",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "White pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "monosodium glutamate",
+          "amount": null,
+          "unit": null,
+          "note": "little bit",
+          "optional": false,
+          "quote": "monosodium glutamate",
+          "found_in": "speech"
+        },
+        {
+          "name": "Olive oil",
+          "amount": null,
+          "unit": null,
+          "note": "sesame oil in the original recipe",
+          "optional": false,
+          "quote": "Sesame oil. Olive oil.",
+          "found_in": "speech"
+        },
+        {
+          "name": "Shaoxing wine",
+          "amount": null,
+          "unit": null,
+          "note": "named, unclear if used",
+          "optional": false,
+          "quote": "Shaoxing wine",
+          "found_in": "speech"
+        },
+        {
+          "name": "Dark soy sauce",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Dark soy sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "corn starch",
+          "amount": null,
+          "unit": null,
+          "note": "some",
+          "optional": false,
+          "quote": "corn starch",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Slice the beef thinly against the grain.",
+        "Add baking soda, water, sugar, chicken powder, white pepper, MSG, oil, wine and dark soy sauce, massage.",
+        "Add corn starch and massage.",
+        "Cook in a wok."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+# Ссылки на рецепты
+
+- https://youtube.com/shorts/NH0sXMTTXz0?is=g2DdSPltwrOUeMK6
+- https://youtube.com/shorts/yhWOg2u6Oi4?is=QM6RcEi8Aope5rlm
+- https://youtube.com/shorts/Sigy-np_jmU?is=OZ6wsWBHzsgZ4cqS
+- https://youtube.com/shorts/cSgYoTTDUMk?is=cnS_Y8wouIcm_NQ9
+- https://youtu.be/rs20Q91W6XE?is=P8YaSGqkRZEnUbwN
+- https://youtu.be/2SlvFIUMijM?is=_gqXIhgshnGWcViM
+- https://youtu.be/ITPOSriLjtM?is=yULQ3OF1fPORxFDJ
+- https://youtu.be/q4zHtBjTvc4?is=z3hTz98jaZOg3-nb
+- https://youtu.be/Qt66HAlva2A?is=eUyGn6XpNaEYubDs
+- https://youtube.com/shorts/xtspuBqMABw?is=7A4AO-Ib3bkbt103
+- https://youtube.com/shorts/wISbAGrTfoI?is=5WIyqdzBasSD5MHB
+- https://youtube.com/shorts/-NhS-Q5lUl4?is=WuekKwgf-oNGXpb2
+- https://youtube.com/shorts/CTYz2YNTGKE?is=9CpcDSeKHMU2Bc9N
+- https://youtube.com/shorts/RM793GeV08k?is=fsRLfGUihpboXM5t
+- https://vm.tiktok.com/ZN8VNYGpA/
+- https://vm.tiktok.com/ZN8VNmKkd/
+- https://vm.tiktok.com/ZN8VNYC5U/
+- https://vm.tiktok.com/ZN8VNyxvX/
+- https://vm.tiktok.com/ZN8VNBmeD/

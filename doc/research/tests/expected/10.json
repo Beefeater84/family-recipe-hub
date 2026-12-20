@@ -1,0 +1,130 @@
+{
+  "url": "https://www.youtube.com/watch?v=xtspuBqMABw",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "xtspuBqMABw-1",
+      "language": "ru",
+      "title": "Ленивый курник с курицей и картофелем",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "муки",
+          "amount": 400,
+          "unit": "г",
+          "note": "тесто",
+          "optional": false,
+          "quote": "• 400 г муки",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочного масла холодного",
+          "amount": 150,
+          "unit": "г",
+          "note": "тесто",
+          "optional": false,
+          "quote": "• 150 г сливочного масла холодного",
+          "found_in": "description"
+        },
+        {
+          "name": "сметаны",
+          "amount": 300,
+          "unit": "г",
+          "note": "тесто",
+          "optional": false,
+          "quote": "• 300 г сметаны",
+          "found_in": "description"
+        },
+        {
+          "name": "соли",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": "тесто",
+          "optional": false,
+          "quote": "• ½ ч. л. соли",
+          "found_in": "description"
+        },
+        {
+          "name": "разрыхлителя",
+          "amount": 2,
+          "unit": "ч. л.",
+          "note": "тесто",
+          "optional": false,
+          "quote": "• 2 ч. л. разрыхлителя",
+          "found_in": "description"
+        },
+        {
+          "name": "Филе куриного бедра",
+          "amount": null,
+          "unit": null,
+          "note": "4–5 шт., начинка",
+          "optional": false,
+          "quote": "• 4-5 шт Филе куриного бедра",
+          "found_in": "description"
+        },
+        {
+          "name": "картофелины",
+          "amount": null,
+          "unit": null,
+          "note": "2–3 средних, начинка",
+          "optional": false,
+          "quote": "• 2-3 средних картофелины",
+          "found_in": "description"
+        },
+        {
+          "name": "репчатый лук",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "начинка",
+          "optional": false,
+          "quote": "• 1 репчатый лук",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "начинка, по вкусу",
+          "optional": false,
+          "quote": "• Соль и чёрный перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "чёрный перец",
+          "amount": null,
+          "unit": null,
+          "note": "начинка, по вкусу",
+          "optional": false,
+          "quote": "• Соль и чёрный перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочного масла",
+          "amount": null,
+          "unit": null,
+          "note": "немного, начинка",
+          "optional": false,
+          "quote": "Немного сливочного масла",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": 1,
+          "unit": "шт.",
+          "note": "для смазывания",
+          "optional": false,
+          "quote": "• 1 яйцо для смазывания",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Смешать муку, соль и разрыхлитель, натереть холодное масло, перетереть в крошку, добавить сметану, замесить тесто. Убрать в холодильник.",
+        "Нарезать бедро, картофель и лук мелкими кубиками, добавить специи.",
+        "Разделить тесто на две части, раскатать. Выложить начинку и кусочки масла, накрыть вторым пластом.",
+        "Защипать края, сделать отверстие сверху, смазать яйцом.",
+        "Выпекать при 180° 40–50 минут."
+      ]
+    }
+  ]
+}

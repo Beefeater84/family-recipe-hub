@@ -1,0 +1,141 @@
+{
+  "status": "ok",
+  "recipes": [
+    {
+      "language": "en",
+      "title": "Sausage Egg McMuffins",
+      "servings": 8,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "large whole eggs",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "take out eight large whole eggs",
+          "found_in": "speech"
+        },
+        {
+          "name": "cottage cheese",
+          "amount": 200,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "200g cottage cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "gochujang",
+          "amount": 40,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "40g gochujang",
+          "found_in": "description"
+        },
+        {
+          "name": "extra lean ground meat",
+          "amount": 600,
+          "unit": "g",
+          "note": "Beef or turkey",
+          "optional": false,
+          "quote": "600g extra lean ground meat (Beef or turkey)",
+          "found_in": "description"
+        },
+        {
+          "name": "English muffins",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "8 English muffins",
+          "found_in": "description"
+        },
+        {
+          "name": "American cheese",
+          "amount": 8,
+          "unit": "slices",
+          "note": null,
+          "optional": false,
+          "quote": "8 slices American cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "salt",
+          "amount": null,
+          "unit": null,
+          "note": "A strong pinch, for the meat",
+          "optional": false,
+          "quote": "add the strong pinch of salt",
+          "found_in": "speech"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Salt, black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "garlic powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "paprika",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "For frying",
+          "optional": false,
+          "quote": "add a bit of oil to the pan on medium heat",
+          "found_in": "speech"
+        },
+        {
+          "name": "light mayonnaise",
+          "amount": 10,
+          "unit": "g",
+          "note": "Per muffin, as an optional base",
+          "optional": true,
+          "quote": "optionally you could add 10 G of light mayonnaise as the base on every muffin",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Preheat the oven to 200°C or 400°F. Blend the eggs, cottage cheese, gochujang, and black pepper on high for about 30 seconds until frothy.",
+        "Distribute the egg mixture equally between two baking containers, approximately 12 × 18 cm or 5 × 7 inches each. Bake for 17–20 minutes.",
+        "Mix the ground meat with salt, black pepper, garlic powder, onion powder, and paprika. Form eight 75 g meatballs.",
+        "Split the English muffins and place them cut side up on a baking sheet. After removing the cooked eggs, broil the muffins at the top of the oven for 2 minutes until golden brown.",
+        "Optionally spread 10 g light mayonnaise on the base of each muffin. Release the eggs from the containers and cut each batch into four equal rectangles, making eight total. Place one rectangle on each muffin and top with one slice of American cheese.",
+        "Heat a little oil in a large pan over medium heat. Add four meatballs and press them into patties about 1 cm or half an inch thick. Fry for 2 minutes, flip, cover, and cook for about another 2 minutes until cooked through.",
+        "Place the patties on the muffins and close the sandwiches. Repeat with the remaining four meatballs.",
+        "Let the muffins cool for about 10 minutes. Place in zip-top bags with a little space between them. Refrigerate for 3–5 days or freeze.",
+        "To reheat from frozen, place one muffin on a plate and microwave at medium to medium-low heat for about 5 minutes until defrosted and heated through."
+      ]
+    }
+  ]
+}
