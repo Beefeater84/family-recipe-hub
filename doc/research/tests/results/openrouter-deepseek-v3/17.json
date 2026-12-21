@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@zhzhgis/video/7700472409895423239"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7700472409895423239-1",
+      "language": "ru",
+      "title": "Салат с курицей, красной фасолью и корнишонами",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "куриная грудка (готовая)",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Take a ready-made chicken fillet and cut it into sticks.",
+          "found_in": "speech"
+        },
+        {
+          "name": "красный лук",
+          "amount": 0.5,
+          "unit": "шт",
+          "note": null,
+          "optional": false,
+          "quote": "Finely chop half a red onion.",
+          "found_in": "speech"
+        },
+        {
+          "name": "корнишоны",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Add some crunchy gherkins.",
+          "found_in": "speech"
+        },
+        {
+          "name": "яйца варёные",
+          "amount": 2,
+          "unit": "шт",
+          "note": null,
+          "optional": false,
+          "quote": "2 boiled eggs.",
+          "found_in": "speech"
+        },
+        {
+          "name": "красная фасоль консервированная",
+          "amount": 1,
+          "unit": "банка",
+          "note": "жидкость слить",
+          "optional": false,
+          "quote": "A can of red beans, drained.",
+          "found_in": "speech"
+        },
+        {
+          "name": "греческий йогурт",
+          "amount": 120,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "120 g of Greek yogurt and a little whole-grain mustard.",
+          "found_in": "speech"
+        },
+        {
+          "name": "горчица зернистая",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "120 g of Greek yogurt and a little whole-grain mustard.",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Готовую куриную грудку нарезать соломкой.",
+        "Половину красной луковицы мелко нарезать.",
+        "Добавить хрустящие корнишоны.",
+        "Добавить 2 варёных яйца.",
+        "Добавить банку красной фасоли, слив жидкость.",
+        "Добавить 120 г греческого йогурта и немного зернистой горчицы.",
+        "Всё перемешать — салат готов."
+      ]
+    }
+  ]
+}

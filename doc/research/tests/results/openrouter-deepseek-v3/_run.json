@@ -1,0 +1,179 @@
+{
+ "model": "deepseek/deepseek-v4.1-flash",
+ "prompt": "prompt.md",
+ "total_cost": 0.0404,
+ "max_sec": 243,
+ "items": [
+  {
+   "n": "01",
+   "sec": 20,
+   "cost": 0.00215577,
+   "tokens_in": 1669,
+   "tokens_out": 7019,
+   "recipes": 2,
+   "status": "ok"
+  },
+  {
+   "n": "02",
+   "sec": 7,
+   "cost": 0.00098128,
+   "tokens_in": 1424,
+   "tokens_out": 1896,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "03",
+   "sec": 3,
+   "cost": 0.00055344,
+   "tokens_in": 1372,
+   "tokens_out": 810,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "04",
+   "sec": 4,
+   "cost": 0.00045459,
+   "tokens_in": 1513,
+   "tokens_out": 1364,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "05",
+   "sec": 24,
+   "cost": 0.0041721792,
+   "tokens_in": 3881,
+   "tokens_out": 5453,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "06",
+   "sec": 74,
+   "cost": 0.0074501728,
+   "tokens_in": 4274,
+   "tokens_out": 16438,
+   "recipes": 2,
+   "status": "ok"
+  },
+  {
+   "n": "07",
+   "sec": 13,
+   "cost": 0.001271442,
+   "tokens_in": 1147,
+   "tokens_out": 4126,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "08",
+   "sec": 19,
+   "cost": 0.002498345,
+   "tokens_in": 1175,
+   "tokens_out": 4023,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "09",
+   "sec": 243,
+   "cost": 0.00199839,
+   "tokens_in": 3027,
+   "tokens_out": 3848,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "10",
+   "sec": 22,
+   "cost": 0.00184789,
+   "tokens_in": 1571,
+   "tokens_out": 8394,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "11",
+   "sec": 22,
+   "cost": 0.003469593,
+   "tokens_in": 2751,
+   "tokens_out": 5432,
+   "recipes": 5,
+   "status": "ok"
+  },
+  {
+   "n": "12",
+   "sec": 20,
+   "cost": 0.0052839,
+   "tokens_in": 1856,
+   "tokens_out": 5407,
+   "recipes": 3,
+   "status": "ok"
+  },
+  {
+   "n": "13",
+   "sec": 5,
+   "cost": 0.00170381,
+   "tokens_in": 1574,
+   "tokens_out": 2541,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "14",
+   "sec": 16,
+   "cost": 0.001384752,
+   "tokens_in": 1654,
+   "tokens_out": 4453,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "15",
+   "sec": 4,
+   "cost": 0.00132428,
+   "tokens_in": 1482,
+   "tokens_out": 1918,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "16",
+   "sec": 8,
+   "cost": 0.00085904,
+   "tokens_in": 1736,
+   "tokens_out": 3326,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "17",
+   "sec": 4,
+   "cost": 0.00113019,
+   "tokens_in": 1169,
+   "tokens_out": 1658,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "18",
+   "sec": 3,
+   "cost": 0.00074935,
+   "tokens_in": 1135,
+   "tokens_out": 1020,
+   "recipes": 1,
+   "status": "ok"
+  },
+  {
+   "n": "19",
+   "sec": 4,
+   "cost": 0.001107408,
+   "tokens_in": 1449,
+   "tokens_out": 1641,
+   "recipes": 1,
+   "status": "ok"
+  }
+ ]
+}

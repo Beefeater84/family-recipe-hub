@@ -6,7 +6,9 @@
 |---|---|---|
 | `fetch-sources.mjs` | Шаг 1: достаёт описание и речь каждого ролика через `web_fetch` и кладёт в [sources](../sources/). Готовые файлы не трогает: чтобы скачать заново, удалите файл | нужен |
 | `assemble.mjs` | Шаг 2: собирает рецепты одной моделью из `sources`, пишет ответы и `_run.json` (цена и время), затем сравнивает с эталоном | нужен |
-| `compare.mjs` | Сравнивает папку с ответами с [expected](../expected/) | не нужен |
+| `compare.mjs` | Сравнивает ингредиенты в папке с ответами с [expected](../expected/) | не нужен |
+| `steps.mjs` | Сравнивает шаги с эталоном: покрытие, порядок, время и температура | не нужен |
+| `stability.mjs` | Сравнивает несколько полных прогонов между собой, по каждой ссылке показывает, что изменилось | не нужен |
 | `coverage.mjs` | Проверяет, что в `sources` есть все цитаты эталона | не нужен |
 
 ## Проверить смену модели или инструкции
@@ -16,7 +18,7 @@ node --env-file=.env doc/research/tests/scripts/assemble.mjs deepseek/deepseek-v
 node --env-file=.env doc/research/tests/scripts/assemble.mjs <модель> <папка> <файл с инструкцией>
 ```
 
-Инструкция по умолчанию: [results/openrouter-deepseek/prompt.md](../results/openrouter-deepseek/prompt.md). Своя инструкция оформляется так же: markdown-файл, текст в блоке `` ```text ``. Папка с ответами перезаписывается. Прогон 19 ссылок на DeepSeek стоит около $0.05.
+Инструкция по умолчанию: [results/openrouter-deepseek-v4/prompt.md](../results/openrouter-deepseek-v4/prompt.md), первая версия: [results/openrouter-deepseek/prompt.md](../results/openrouter-deepseek/prompt.md). Запрос ждёт ответ не дольше 120 с и повторяется, всего до 3 попыток. Своя инструкция оформляется так же: markdown-файл, текст в блоке `` ```text ``. Папка с ответами перезаписывается. Прогон 19 ссылок на DeepSeek стоит около $0.05.
 
 Сравнить готовые ответы без запросов к OpenRouter:
 
@@ -24,6 +26,18 @@ node --env-file=.env doc/research/tests/scripts/assemble.mjs <модель> <п�
 node doc/research/tests/scripts/compare.mjs doc/research/tests/results/openrouter-deepseek
 node doc/research/tests/scripts/compare.mjs doc/research/tests/results/openrouter-deepseek --detail
 ```
+
+## Повторить весь тест на свежей загрузке
+
+`SOURCES=<папка>` направляет оба шага в другую папку и не трогает [sources](../sources/):
+
+```sh
+SOURCES=doc/research/tests/repeat/run-4/sources node --env-file=.env doc/research/tests/scripts/fetch-sources.mjs
+SOURCES=doc/research/tests/repeat/run-4/sources node --env-file=.env doc/research/tests/scripts/assemble.mjs deepseek/deepseek-v4.1-flash doc/research/tests/repeat/run-4/answers
+node doc/research/tests/scripts/stability.mjs doc/research/tests/sources,doc/research/tests/results/openrouter-deepseek-v4 doc/research/tests/repeat/run-4
+```
+
+Папка прогона для `stability.mjs`: либо `<dir>` с `sources/` и `answers/`, либо пара `<sources>,<answers>`.
 
 `--detail` показывает по каждой ссылке, что пропущено, где количество не совпало, что повторено и что лишнее.
 

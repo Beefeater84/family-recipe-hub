@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@zhzhgis/video/7700472409895423239"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7700472409895423239-1",
+      "language": "ru",
+      "title": "Салат с курицей, яйцами и красной фасолью",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "готовое куриное филе",
+          "amount": 1,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "a ready-made chicken fillet",
+          "found_in": "speech"
+        },
+        {
+          "name": "красный лук",
+          "amount": 0.5,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "half a red onion",
+          "found_in": "speech"
+        },
+        {
+          "name": "хрустящие корнишоны",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "some crunchy gherkins",
+          "found_in": "speech"
+        },
+        {
+          "name": "варёные яйца",
+          "amount": 2,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "2 boiled eggs",
+          "found_in": "speech"
+        },
+        {
+          "name": "красная фасоль",
+          "amount": 1,
+          "unit": "банка",
+          "note": "слить жидкость",
+          "optional": false,
+          "quote": "A can of red beans, drained",
+          "found_in": "speech"
+        },
+        {
+          "name": "греческий йогурт",
+          "amount": 120,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "120 g of Greek yogurt",
+          "found_in": "speech"
+        },
+        {
+          "name": "цельнозерновая горчица",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "a little whole-grain mustard",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Возьмите готовое куриное филе и нарежьте соломкой.",
+        "Мелко нарежьте половину красного лука.",
+        "Добавьте немного хрустящих корнишонов.",
+        "Добавьте 2 варёных яйца.",
+        "Добавьте банку красной фасоли, слив жидкость.",
+        "Добавьте 120 г греческого йогурта и немного цельнозерновой горчицы.",
+        "Смешайте всё вместе, и готово."
+      ]
+    }
+  ]
+}
