@@ -1,0 +1,313 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=2SlvFIUMijM"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "2SlvFIUMijM-1",
+      "language": "ru",
+      "title": "Запеченный картофель с сыром, грибами и горчичным соусом",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Картофель для запекания",
+          "amount": 4,
+          "unit": "шт",
+          "note": "крупный",
+          "optional": false,
+          "quote": "Картофель для запекания 4 шт",
+          "found_in": "description"
+        },
+        {
+          "name": "Сыр тертый",
+          "amount": 200,
+          "unit": "гр",
+          "note": "российский, не пармезан",
+          "optional": false,
+          "quote": "Сыр тертый 200 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Шампиньоны",
+          "amount": 200,
+          "unit": "гр",
+          "note": "свежие или свежемороженые",
+          "optional": false,
+          "quote": "Шампиньоны 200 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Сливочное масло",
+          "amount": 40,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Сливочное масло 40 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Сливки 33%",
+          "amount": 120,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "Сливки 33% 120 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Растительное масло",
+          "amount": 40,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "Растительное масло 40 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Горчица дижонская",
+          "amount": 2,
+          "unit": "ч л",
+          "note": "французская",
+          "optional": false,
+          "quote": "Горчица дижонская 2 ч л",
+          "found_in": "description"
+        },
+        {
+          "name": "Зеленый лук",
+          "amount": 10,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Зеленый лук 10 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "копченая на ольхе, по вкусу",
+          "optional": false,
+          "quote": "Соль/перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "Соль/перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Репчатый лук",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "грибы шампиньоны любите репчатый лук без вопросов",
+          "found_in": "speech"
+        },
+        {
+          "name": "Колбаски",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "колбаски кстати там он тоже добавить",
+          "found_in": "speech"
+        },
+        {
+          "name": "Ветчина",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "если вы любите ветчину бекон",
+          "found_in": "speech"
+        },
+        {
+          "name": "Бекон",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "если вы любите ветчину бекон",
+          "found_in": "speech"
+        },
+        {
+          "name": "Укроп",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "зеленый лук можете добавлять укроп",
+          "found_in": "speech"
+        },
+        {
+          "name": "Петрушка",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "любите петрушку можете добавлять петрушку",
+          "found_in": "speech"
+        },
+        {
+          "name": "Помидор",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "это конечно помидор ещё",
+          "found_in": "speech"
+        },
+        {
+          "name": "Корнишоны",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "например корнишон чаще соленые огурчики можно добавить",
+          "found_in": "speech"
+        },
+        {
+          "name": "Соленые огурчики",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": true,
+          "quote": "например корнишон чаще соленые огурчики можно добавить",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Картофель хорошо помыть, лучше щеточкой. Не снимать кожицу.",
+        "Разогреть духовку до 180 °C и запечь картофель 20–25 минут.",
+        "В запеченном картофеле сделать выемку для начинки.",
+        "Шампиньоны нарезать мелким кубиком.",
+        "Разогреть сковороду, добавить немного сливочного масла, обжарить грибы. При желании добавить репчатый лук, колбаски, ветчину, бекон.",
+        "Добавить копченую соль на ольхе, перец, французскую (дижонскую) горчицу — 2 чайные ложки, все хорошо перемешать.",
+        "Ввести сливки, размешать, проварить 2–3 минуты.",
+        "Добавить зеленый лук (можно укроп, петрушку; не советует кинзу и базилик).",
+        "Добавить тертый сыр (российский, не пармезан).",
+        "Наполнить картофель начинкой.",
+        "Разогреть духовку до 220 °C с верхним грилем, запекать до золотистой корочки около 10 минут.",
+        "Посыпать зеленым луком."
+      ]
+    },
+    {
+      "id": "2SlvFIUMijM-2",
+      "language": "ru",
+      "title": "Латте с куркумой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Молоко банановое",
+          "amount": 1,
+          "unit": "л",
+          "note": "можно заменить кокосовым, миндальным или обычным коровьим молоком средней жирности",
+          "optional": false,
+          "quote": "Молоко банановое 1 л",
+          "found_in": "description"
+        },
+        {
+          "name": "Имбирь",
+          "amount": 35,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Имбирь 35 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Корица молотая",
+          "amount": 1,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Корица молотая 1 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Корица палочки",
+          "amount": 2,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Корица палочки 2 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Кардамон",
+          "amount": 2,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Кардамон 2 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Бадьян",
+          "amount": 2,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Бадьян 2 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Куркума",
+          "amount": 5,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Куркума 5 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Гвоздика",
+          "amount": 1,
+          "unit": "гр",
+          "note": null,
+          "optional": false,
+          "quote": "Гвоздика 1 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Мед",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу, не гречишный",
+          "optional": false,
+          "quote": "Мед/сахар по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Сахар",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу, можно сахарный сироп 1:1",
+          "optional": false,
+          "quote": "Мед/сахар по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Имбирь предварительно почистить, помыть и нарезать тонкими полосками.",
+        "Влить банановое молоко в сотейник и поставить на средний огонь, чтобы молоко не убежало. Можно заменить банановое молоко кокосовым, миндальным или обычным коровьим молоком средней жирности.",
+        "Добавить корицу палочку, немного гвоздики, бадьян, кардамон и куркуму. Куркуму добавлять равномерно и по чуть-чуть, чтобы не было комочков.",
+        "Добавить мед или сахарный сироп 1:1 по вкусу (не гречишный мед).",
+        "Помешивать, чтобы специи растворились. Когда пошли первые пузыри, выключить плитку.",
+        "Дать напитку отдохнуть 5–15 минут.",
+        "Процедить через сито или воронку, разлить по стаканам или чайным парам.",
+        "Для аромата и эстетики добавить молотую корицу и звездочку бадьяна."
+      ]
+    }
+  ]
+}

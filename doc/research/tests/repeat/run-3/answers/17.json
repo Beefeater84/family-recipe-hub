@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@zhzhgis/video/7700472409895423239"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7700472409895423239-1",
+      "language": "en",
+      "title": "Tastiest and easiest salad",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "chicken fillet",
+          "amount": null,
+          "unit": null,
+          "note": "ready-made",
+          "optional": false,
+          "quote": "Take a ready-made chicken fillet and cut it into sticks.",
+          "found_in": "speech"
+        },
+        {
+          "name": "red onion",
+          "amount": 0.5,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Finely chop half a red onion.",
+          "found_in": "speech"
+        },
+        {
+          "name": "crunchy gherkins",
+          "amount": null,
+          "unit": null,
+          "note": "some",
+          "optional": false,
+          "quote": "Add some crunchy gherkins.",
+          "found_in": "speech"
+        },
+        {
+          "name": "boiled eggs",
+          "amount": 2,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "2 boiled eggs.",
+          "found_in": "speech"
+        },
+        {
+          "name": "red beans",
+          "amount": 1,
+          "unit": "can",
+          "note": "drained",
+          "optional": false,
+          "quote": "A can of red beans, drained.",
+          "found_in": "speech"
+        },
+        {
+          "name": "Greek yogurt",
+          "amount": 120,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "120 g of Greek yogurt and a little whole-grain mustard.",
+          "found_in": "speech"
+        },
+        {
+          "name": "whole-grain mustard",
+          "amount": null,
+          "unit": null,
+          "note": "a little",
+          "optional": false,
+          "quote": "120 g of Greek yogurt and a little whole-grain mustard.",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Take a ready-made chicken fillet and cut it into sticks.",
+        "Finely chop half a red onion.",
+        "Add some crunchy gherkins.",
+        "Add 2 boiled eggs.",
+        "Add a can of red beans, drained.",
+        "Add 120 g of Greek yogurt and a little whole-grain mustard.",
+        "Mix everything together, and it’s ready."
+      ]
+    }
+  ]
+}
