@@ -6,25 +6,32 @@
 import { readFileSync } from 'node:fs';
 import { resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { path } from './lib.mjs';
+import { path, SOURCES } from './lib.mjs';
 
 const EN = { rice: 'рис', egg: 'яйц', eggs: 'яйц', avocado: 'авокад', mayonnaise: 'майонез', teriyaki: 'терияк', nori: 'нори',
   chicken: 'кур', fillet: 'филе', breast: 'грудк', onion: 'лук', gherkins: 'корнишон', gherkin: 'корнишон', pickles: 'корнишон', beans: 'фасол', bean: 'фасол',
   yogurt: 'йогурт', mustard: 'горчиц', salt: 'сол', water: 'вод', pepper: 'перец', paprika: 'паприк', noodles: 'фунчоз', glass: 'фунчоз',
   vegetables: 'овощ', frozen: 'заморож', sauce: 'соус', tuna: 'тунец', boiled: 'варен', red: 'красн', greek: 'греческ', oil: 'масл', garlic: 'чеснок' };
 const STOP = new Set(['для', 'по', 'и', 'или', 'с', 'в', 'на', 'из', 'of', 'the', 'a', 'for', 'and', 'to', 'вкусу', 'taste', 'шт', 'г', 'мл', 'готов', 'some', 'little', 'whole', 'grain', 'ready', 'made']);
-const stem = w => { if (EN[w]) w = EN[w]; w = w.replace(/[аеиоуыяюйьэ]+$/, ''); return w.slice(0, 5); };
-const toks = s => (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9 ]/g, ' ').split(/\s+/)
+// Russian case endings first ("белого"/"белый" → "бел", "хлопьев"/"хлопья" → "хлоп"), then the fleeting
+// vowel in "-ец" ("перец"/"перца" → "перц"), then any trailing vowels.
+const ENDING = /(ого|его|ому|ему|ыми|ими|ых|их|ый|ий|ой|ая|яя|ое|ее|ые|ие|ую|юю|ов|ев|ью|ья|ье|ьи|ам|ям|ах|ях)$/;
+const stem = w => { if (EN[w]) w = EN[w]; if (w.startsWith('луковиц')) w = 'лук';
+  if (w.length > 4) w = w.replace(ENDING, '');
+  w = w.replace(/ец$/, 'ц').replace(/[аеиоуыяюйьэ]+$/, ''); return w.slice(0, 5); };
+export const toks = s => (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9 ]/g, ' ').split(/\s+/)
   .filter(w => w.length > 1 && !STOP.has(w)).map(stem).filter(w => w.length > 1 && !STOP.has(w));
 const sim = (a, b) => { const A = new Set(toks(a)), B = new Set(toks(b)); if (!A.size || !B.size) return 0;
   let k = 0; for (const x of A) if (B.has(x)) k++; return k / Math.min(A.size, B.size) * (k / Math.max(A.size, B.size)) ** 0.25; };
 const num = x => (x === null || x === undefined || x === '') ? null : Number(String(x).replace(',', '.'));
-const norm = s => (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[–—−]/g, '-').replace(/\s+/g, ' ').trim();
+export const norm = s => (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[–—−]/g, '-').replace(/\s+/g, ' ').trim();
 const RANGE = /\d\s*[-–—]\s*\d/;
 
-function matchIngr(E, O) {
+export function matchIngr(E, O) {
   const pairs = [];
-  for (let i = 0; i < E.length; i++) for (let j = 0; j < O.length; j++) { const s = sim(E[i].name, O[j].name); if (s >= 0.5) pairs.push([s, i, j]); }
+  for (let i = 0; i < E.length; i++) for (let j = 0; j < O.length; j++) { const s = sim(E[i].name, O[j].name);
+    // two items with the same name (butter for dough and butter for filling): pair the ones with the same amount
+    if (s >= 0.5) pairs.push([s + (num(E[i].amount) === num(O[j].amount) ? 0.001 : 0), i, j]); }
   pairs.sort((a, b) => b[0] - a[0]);
   const ue = new Set(), uo = new Set(), m = [];
   for (const [, i, j] of pairs) if (!ue.has(i) && !uo.has(j)) { ue.add(i); uo.add(j); m.push([i, j]); }
@@ -34,13 +41,13 @@ function matchIngr(E, O) {
   return { m, missed: E.filter((_, i) => !ue.has(i)), extra, dup };
 }
 
-export function compare(dir, detail = false) {
+export function compare(dir, detail = false, sources = SOURCES) {
   const T = { recipesExp: 0, ingExp: 0, found: 0, amtExp: 0, amtOk: 0, amtWrong: 0, amtInvented: 0, range: 0, dup: 0, extra: 0, quotes: 0, quotesInSrc: 0 };
   const lines = [];
   for (let i = 1; i <= 19; i++) {
     const n = String(i).padStart(2, '0');
     const e = JSON.parse(readFileSync(path('expected', `${n}.json`), 'utf8'));
-    const src = norm(JSON.parse(readFileSync(path('sources', `${n}.json`), 'utf8')).content);
+    const src = norm(JSON.parse(readFileSync(resolve(sources, `${n}.json`), 'utf8')).content);
     let o; try { o = JSON.parse(readFileSync(resolve(dir, `${n}.json`), 'utf8')); } catch { o = { recipes: [] }; }
     const ER = e.recipes, OR = o.recipes || [];
     T.recipesExp += ER.length;
@@ -79,7 +86,7 @@ export function compare(dir, detail = false) {
     const parts = ['missed', 'wrong', 'invented', 'range', 'dup', 'extra'].filter(k => l[k].length).map(k => `   ${k}: ${l[k].join(' ; ')}`);
     if (parts.length || l.rec.split('/')[0] !== l.rec.split('/')[1]) details.push(`${l.n} recipes ${l.rec} found ${l.found}/${l.exp}\n${parts.join('\n')}`);
   }
-  return { summary, details, totals: { ...T, linksOk } };
+  return { summary, details, totals: { ...T, linksOk }, lines };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

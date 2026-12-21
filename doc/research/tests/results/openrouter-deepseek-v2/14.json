@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=RM793GeV08k"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "RM793GeV08k-1",
+      "language": "ru",
+      "title": "Булочки с маковой начинкой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "сливочное масло для теста",
+          "amount": 60,
+          "unit": "г",
+          "note": "мягкое",
+          "optional": false,
+          "quote": "в конце добавляем сливочное масло",
+          "found_in": "description"
+        },
+        {
+          "name": "творог",
+          "amount": 300,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "300 гр творога",
+          "found_in": "description"
+        },
+        {
+          "name": "кефир",
+          "amount": 250,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "250 гр кефира",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": 1,
+          "unit": "шт",
+          "note": null,
+          "optional": false,
+          "quote": "1 яйцо",
+          "found_in": "description"
+        },
+        {
+          "name": "мука",
+          "amount": null,
+          "unit": null,
+          "note": "530-550 гр",
+          "optional": false,
+          "quote": "530-550 гр муки",
+          "found_in": "description"
+        },
+        {
+          "name": "сахар для теста",
+          "amount": 70,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "70 гр сахара",
+          "found_in": "description"
+        },
+        {
+          "name": "разрыхлитель",
+          "amount": 1,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "1 ч л разрыхлителя",
+          "found_in": "description"
+        },
+        {
+          "name": "ванильный сахар",
+          "amount": 1,
+          "unit": "ч. л.",
+          "note": "по желанию",
+          "optional": true,
+          "quote": "1 ч л ванильного сахара по желанию",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": "щепотка",
+          "optional": false,
+          "quote": "Щепотка соли",
+          "found_in": "description"
+        },
+        {
+          "name": "мак",
+          "amount": 250,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "250 гр мака",
+          "found_in": "description"
+        },
+        {
+          "name": "молоко",
+          "amount": 250,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "250 гр молока",
+          "found_in": "description"
+        },
+        {
+          "name": "желтки",
+          "amount": 2,
+          "unit": "шт",
+          "note": "для начинки",
+          "optional": false,
+          "quote": "2 желтка",
+          "found_in": "description"
+        },
+        {
+          "name": "сахар для начинки",
+          "amount": 100,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "100 гр сахара",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочное масло для начинки",
+          "amount": 50,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "50 гр сливочного масла",
+          "found_in": "description"
+        },
+        {
+          "name": "желток",
+          "amount": null,
+          "unit": null,
+          "note": "для смазывания",
+          "optional": false,
+          "quote": "смазываем желтком",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Мак промыть, залить кипятком и дать постоять 5–7 минут, затем слить воду.",
+        "В сотейнике соединить желтки и сахар, вылить горячее молоко тонкой струйкой, хорошо перемешать. Добавить мак, сливочное масло и уваривать начинку, пока вся жидкость не испарится. По желанию можно пробить блендером. Полностью остудить.",
+        "Для теста соединить творог, сахар и кефир, пробить блендером до однородности. Добавить яйцо, всыпать муку, разрыхлитель, ванильный сахар и соль, слегка перемешать. В конце добавить сливочное масло, собрать тесто в ком и дать отдохнуть 30 минут.",
+        "Раскатать кружочки примерно одинакового размера, выложить в середину маковую начинку и защипнуть все края. Выложить на противень, смазать желтком и отправить в разогретую духовку на 30–35 минут при 180 градусах."
+      ]
+    }
+  ]
+}

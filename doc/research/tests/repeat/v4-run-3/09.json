@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=Qt66HAlva2A"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "Qt66HAlva2A-1",
+      "language": "en",
+      "title": "I Made High Protein Egg Mcmuffins To Store In The Freezer",
+      "servings": 8,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "8 eggs",
+          "found_in": "description"
+        },
+        {
+          "name": "cottage cheese",
+          "amount": 200,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "200g cottage cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "gochujang",
+          "amount": 40,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "40g gochujang",
+          "found_in": "description"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": "freshly ground, for the eggs",
+          "optional": false,
+          "quote": "add freshly ground black pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "extra lean ground meat (beef or turkey)",
+          "amount": 600,
+          "unit": "g",
+          "note": "75g per serving",
+          "optional": false,
+          "quote": "600g extra lean ground meat (Beef or turkey)",
+          "found_in": "description"
+        },
+        {
+          "name": "salt",
+          "amount": null,
+          "unit": null,
+          "note": "a strong pinch, for the meat",
+          "optional": false,
+          "quote": "add the strong pinch of salt",
+          "found_in": "speech"
+        },
+        {
+          "name": "garlic powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2 tasps of garlic powder",
+          "found_in": "speech"
+        },
+        {
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2 tasps of onion powder",
+          "found_in": "speech"
+        },
+        {
+          "name": "paprika",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2 tasps of paprika",
+          "found_in": "speech"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": "for the meat",
+          "optional": false,
+          "quote": "paprika, salt, and black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "English muffins",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "8 English muffins",
+          "found_in": "description"
+        },
+        {
+          "name": "American cheese",
+          "amount": 8,
+          "unit": "slices",
+          "note": null,
+          "optional": false,
+          "quote": "8 slices American cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "for frying the meat",
+          "optional": false,
+          "quote": "Add oil to a pan on medium heat",
+          "found_in": "description"
+        },
+        {
+          "name": "light mayonnaise",
+          "amount": 10,
+          "unit": "g",
+          "note": "optional, 10g per muffin as the base",
+          "optional": true,
+          "quote": "optionally you could add 10 G of light mayonnaise as the base on every muffin",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Add the eggs, gochujang, cottage cheese and freshly ground black pepper to a blender and blend on high for about 30 seconds until it becomes a frothy consistency.",
+        "Distribute the egg mixture equally into 2 meal prep containers (12x18cm / 5x7 inch) and bake in a preheated oven at 200°C (400°F) for 17–20 minutes.",
+        "Add the ground meat to a bowl with the salt, garlic powder, onion powder, paprika and black pepper and mix until combined. Take out 75g at a time and roll the meat into 8 meatballs.",
+        "Open the 8 English muffins and place them inside up on a baking sheet. As soon as the eggs are done, take them out of the oven and bake the muffins under the broiler for 2 minutes so they get a golden brown color.",
+        "Optionally add 10g of light mayonnaise as the base on every muffin.",
+        "Cut the egg mixture into 8 equal-sized rectangles and place them on top of the muffins. Top every egg with 1 slice of American cheese.",
+        "Add a bit of oil to a pan on medium heat, place 4 meatballs in and press them gently flat to about 1cm (half an inch) thick. Fry for 2 minutes, then flip, close the lid and fry for another 2 minutes. Remove the meat from the pan and place it on top of the muffins. Repeat with the other 4 meatballs.",
+        "Let the muffins cool down for about 10 minutes, then place them in zip lock bags and store them in the fridge for 3–5 days or in the freezer for up to months.",
+        "To eat one, take it out of the freezer, place it on a plate and microwave at medium to medium-low heat for 5 minutes so it defrosts properly."
+      ]
+    }
+  ]
+}

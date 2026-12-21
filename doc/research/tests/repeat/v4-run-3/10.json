@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=xtspuBqMABw"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "xtspuBqMABw-1",
+      "language": "ru",
+      "title": "Ленивый курник с курицей и картофелем",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "мука",
+          "amount": 400,
+          "unit": "г",
+          "note": "для теста",
+          "optional": false,
+          "quote": "400 г муки",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочное масло холодное",
+          "amount": 150,
+          "unit": "г",
+          "note": "для теста",
+          "optional": false,
+          "quote": "150 г сливочного масла холодного",
+          "found_in": "description"
+        },
+        {
+          "name": "сметана",
+          "amount": 300,
+          "unit": "г",
+          "note": "для теста",
+          "optional": false,
+          "quote": "300 г сметаны",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": "для теста",
+          "optional": false,
+          "quote": "½ ч. л. соли",
+          "found_in": "description"
+        },
+        {
+          "name": "разрыхлитель",
+          "amount": 2,
+          "unit": "ч. л.",
+          "note": "для теста",
+          "optional": false,
+          "quote": "2 ч. л. разрыхлителя",
+          "found_in": "description"
+        },
+        {
+          "name": "филе куриного бедра",
+          "amount": null,
+          "unit": null,
+          "note": "4-5 шт, для начинки",
+          "optional": false,
+          "quote": "4-5 шт Филе куриного бедра",
+          "found_in": "description"
+        },
+        {
+          "name": "картофель",
+          "amount": null,
+          "unit": null,
+          "note": "2-3 средних картофелины, для начинки",
+          "optional": false,
+          "quote": "2-3 средних картофелины",
+          "found_in": "description"
+        },
+        {
+          "name": "репчатый лук",
+          "amount": 1,
+          "unit": null,
+          "note": "для начинки",
+          "optional": false,
+          "quote": "1 репчатый лук",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу, для начинки",
+          "optional": false,
+          "quote": "Соль и чёрный перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "чёрный перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу, для начинки",
+          "optional": false,
+          "quote": "Соль и чёрный перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочное масло",
+          "amount": null,
+          "unit": null,
+          "note": "немного, кусочками, для начинки",
+          "optional": false,
+          "quote": "Немного сливочного масла",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": 1,
+          "unit": null,
+          "note": "для смазывания",
+          "optional": false,
+          "quote": "1 яйцо для смазывания",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "К муке добавляем соль, разрыхлитель, затем трем на терке холодное сливочное масло, перетираем руками в крошку, добавляем сметану и замешиваем мягкое тесто. Долго мучить его не нужно!",
+        "Убираем тесто в холодильник, пока готовим начинку.",
+        "Нарезаем куриное бедро, картофель и лук мелкими кубиками. Добавляем специи и перемешиваем.",
+        "Делим тесто на две части, раскатываем.",
+        "На нижний пласт выкладываем начинку, добавляем небольшие кусочки сливочного масла и накрываем вторым пластом.",
+        "Хорошо защипываем края, делаем небольшое отверстие сверху для выхода пара и смазываем яйцом.",
+        "Отправляем в разогретую до 180 °C духовку примерно на 40–50 минут до румяной корочки и полной готовности начинки."
+      ]
+    }
+  ]
+}

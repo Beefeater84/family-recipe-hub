@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=Sigy-np_jmU"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "Sigy-np_jmU-1",
+      "language": "ru",
+      "title": "Самый сытный и самый быстрый завтрак",
+      "servings": null,
+      "time_minutes": 5,
+      "ingredients": [
+        {
+          "name": "Нежирная колбаска",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Нежирная колбаска",
+          "found_in": "description"
+        },
+        {
+          "name": "Яичная смесь",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Яичная смесь",
+          "found_in": "description"
+        },
+        {
+          "name": "Тортилья",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Тортилья",
+          "found_in": "description"
+        },
+        {
+          "name": "Сыр",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Сыр",
+          "found_in": "description"
+        },
+        {
+          "name": "Помидор",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Помидор",
+          "found_in": "description"
+        },
+        {
+          "name": "Масло",
+          "amount": null,
+          "unit": null,
+          "note": "пшик",
+          "optional": false,
+          "quote": "обжарить на пшике масла",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Нежирную колбаску обжарить на пшике масла.",
+        "Залить яичной смесью и сразу сверху положить тортилью — она приклеится к омлету.",
+        "Накрыть крышкой на пару минут и перевернуть.",
+        "Сверху сыр и помидор, сложить пополам.",
+        "Ещё пару минут, чтобы сыр расплавился."
+      ]
+    }
+  ]
+}

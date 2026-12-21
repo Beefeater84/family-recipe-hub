@@ -1,0 +1,128 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=ITPOSriLjtM"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "ITPOSriLjtM-1",
+      "language": "en",
+      "title": "How to keep your stir-fry chicken tender and juicy 😋",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "chicken thighs",
+          "amount": 2,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "rehydrate the chicken two thighs",
+          "found_in": "speech"
+        },
+        {
+          "name": "water",
+          "amount": 100,
+          "unit": "m",
+          "note": "about",
+          "optional": false,
+          "quote": "about 100 m water",
+          "found_in": "speech"
+        },
+        {
+          "name": "soy sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": null,
+          "optional": false,
+          "quote": "2 tbsp of soy sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "sugar",
+          "amount": null,
+          "unit": null,
+          "note": "little bit",
+          "optional": false,
+          "quote": "little bit of a sugar",
+          "found_in": "speech"
+        },
+        {
+          "name": "white pepper",
+          "amount": null,
+          "unit": null,
+          "note": "some",
+          "optional": false,
+          "quote": "some white pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "egg white",
+          "amount": 0.5,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "half a egg white",
+          "found_in": "speech"
+        },
+        {
+          "name": "corn flour",
+          "amount": 10,
+          "unit": "g",
+          "note": "about",
+          "optional": false,
+          "quote": "about 10 G corn flour",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "on top, to stop oxidation",
+          "optional": false,
+          "quote": "just some oil on top to stop the oxidation",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "for frying",
+          "optional": false,
+          "quote": "heat up the oil and Fry the chicken",
+          "found_in": "speech"
+        },
+        {
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "note": "all the vegetables",
+          "optional": false,
+          "quote": "we add all the vegetables in",
+          "found_in": "speech"
+        },
+        {
+          "name": "seasoning",
+          "amount": null,
+          "unit": null,
+          "note": "any style you like",
+          "optional": false,
+          "quote": "for seasoning any style you like",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Tenderize the chicken by breaking up the tissues.",
+        "Cut it into the shape that you would like.",
+        "Add a bit of water to rehydrate the chicken (two thighs use about 100 m water).",
+        "Add 2 tbsp soy sauce, a little sugar, some white pepper, and half an egg white, then start to massage.",
+        "Add about 10 g corn flour.",
+        "Finish off with some oil on top to stop the oxidation.",
+        "Heat up the oil and fry the chicken.",
+        "Once the chicken is crispy, add all the vegetables in and season any style you like."
+      ]
+    }
+  ]
+}

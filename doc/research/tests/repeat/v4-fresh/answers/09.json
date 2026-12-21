@@ -1,0 +1,159 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=Qt66HAlva2A"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "Qt66HAlva2A-1",
+      "language": "en",
+      "title": "High Protein Egg McMuffins (freezer meal prep)",
+      "servings": 8,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": 8,
+          "unit": null,
+          "note": "large, one whole egg per McMuffin",
+          "optional": false,
+          "quote": "8 eggs",
+          "found_in": "description"
+        },
+        {
+          "name": "cottage cheese",
+          "amount": 200,
+          "unit": "g",
+          "note": "25 g per egg",
+          "optional": false,
+          "quote": "200g cottage cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "gochujang",
+          "amount": 40,
+          "unit": "g",
+          "note": "5 g per egg",
+          "optional": false,
+          "quote": "40g gochujang",
+          "found_in": "description"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": "for the eggs, freshly ground",
+          "optional": false,
+          "quote": "Add to a blender eggs, gochujang, cottage cheese, and black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "extra lean ground meat",
+          "amount": 600,
+          "unit": "g",
+          "note": "beef or turkey, 75 g per serving",
+          "optional": false,
+          "quote": "600g extra lean ground meat (Beef or turkey)",
+          "found_in": "description"
+        },
+        {
+          "name": "salt",
+          "amount": null,
+          "unit": null,
+          "note": "for the meat, a strong pinch",
+          "optional": false,
+          "quote": "Salt, black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": "for the meat",
+          "optional": false,
+          "quote": "add onion powder, garlic powder, paprika, salt, and black pepper and mix until combined",
+          "found_in": "description"
+        },
+        {
+          "name": "garlic powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "paprika",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "English muffins",
+          "amount": 8,
+          "unit": null,
+          "note": "50 g / 120 calories each",
+          "optional": false,
+          "quote": "8 English muffins",
+          "found_in": "description"
+        },
+        {
+          "name": "American cheese",
+          "amount": 8,
+          "unit": "slices",
+          "note": "about 50 calories per slice",
+          "optional": false,
+          "quote": "8 slices American cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "a bit, for frying the patties",
+          "optional": false,
+          "quote": "Add oil to a pan on medium heat",
+          "found_in": "description"
+        },
+        {
+          "name": "light mayonnaise",
+          "amount": 10,
+          "unit": "g",
+          "note": "per muffin, as the base",
+          "optional": true,
+          "quote": "optionally you could add 10 G of light mayonnaise as the base on every muffin",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Crack 8 eggs into a blender. Add 200 g cottage cheese, 40 g gochujang and freshly ground black pepper (no salt is needed here as the gochujang already has salt in it).",
+        "Blend on high for about 30 seconds until it becomes a frothy consistency.",
+        "Distribute the egg mixture equally into 2 meal prep containers (12x18 cm or 5x7 inch) and bake in a preheated oven at 200°C or 400°F for 17-20 minutes.",
+        "In the meantime prepare the sausage: add the 600 g ground meat to a bowl with 2 tsp garlic powder, 2 tsp onion powder, 2 tsp paprika, salt and black pepper and mix until all the seasoning is incorporated.",
+        "Place the bowl on a scale and take out 75 g at a time, rolling the meat into a ball, until you get 8 meatballs.",
+        "Open 8 English muffins and place them with the inside up on a baking sheet. As soon as the eggs are done remove them from the oven and place the muffins at the very top of the oven under the broiler for 2 minutes to get some nice golden brown color.",
+        "Cut the baked egg mixture into 8 equal-sized rectangles and place them on top of the muffins.",
+        "Add 1 slice of American cheese to every egg muffin.",
+        "Add a bit of oil to a pan on medium heat. Place 4 meatballs in the pan and press them gently flat to about 1 cm or half an inch thick. Let them sit for 2 minutes, then flip the meat, close the lid and cook for about 2 minutes more.",
+        "Remove the meat from the pan and place it on top of the muffins. Repeat with the other 4 meatballs.",
+        "Let the 8 muffins cool down for about 10 minutes, then place them in zip lock bags (4 per bag with a little space between each other). Store them in the fridge for 3-5 days or in the freezer for up to months.",
+        "When defrosting, place 1 McMuffin directly from the freezer on a plate and microwave slowly at medium to medium-low heat for 5 minutes until ready."
+      ]
+    }
+  ]
+}
