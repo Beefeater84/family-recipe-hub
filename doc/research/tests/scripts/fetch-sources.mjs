@@ -2,11 +2,12 @@
 // Writes sources/NN.json. Existing files are kept: delete one to fetch it again.
 // Run from the repo root: node --env-file=.env doc/research/tests/scripts/fetch-sources.mjs
 import { readFileSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
-import { path, apiKey, readJson } from './lib.mjs';
+import { resolve } from 'node:path';
+import { path, apiKey, readJson, SOURCES } from './lib.mjs';
 
 const KEY = apiKey();
 const links = readFileSync(path('recipe-links.md'), 'utf8').match(/https:\S+/g);
-mkdirSync(path('sources'), { recursive: true });
+mkdirSync(SOURCES, { recursive: true });
 
 async function webFetch(url, engine) {
   const t0 = Date.now();
@@ -34,7 +35,7 @@ async function resolveTikTok(url) {
 const log = [];
 for (let i = 0; i < links.length; i++) {
   const n = String(i + 1).padStart(2, '0');
-  const out = path('sources', `${n}.json`);
+  const out = resolve(SOURCES, `${n}.json`);
   if (existsSync(out)) { log.push(readJson(out).log); continue; }
   const link = links[i];
   const isTikTok = link.includes('tiktok.com');
@@ -54,5 +55,5 @@ for (let i = 0; i < links.length; i++) {
   log.push(entry);
   console.log(n, entry.engine ?? 'FAILED', 'chars', entry.chars, 'transcript', entry.hasTranscript, `$${entry.cost.toFixed(4)}`, entry.tries.join(' | '));
 }
-writeFileSync(path('sources', '_log.json'), JSON.stringify(log, null, 1));
+writeFileSync(resolve(SOURCES, '_log.json'), JSON.stringify(log, null, 1));
 console.log('total $', log.reduce((s, e) => s + e.cost, 0).toFixed(4));

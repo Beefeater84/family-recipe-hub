@@ -6,7 +6,7 @@
 // promptFile defaults to results/openrouter-deepseek/prompt.md. outDir is overwritten.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, relative } from 'node:path';
-import { path, apiKey, readJson, readPrompt, NS } from './lib.mjs';
+import { path, apiKey, readJson, readPrompt, NS, SOURCES } from './lib.mjs';
 import { compare } from './compare.mjs';
 
 const [model, outArg, promptArg] = process.argv.slice(2);
@@ -25,7 +25,7 @@ const isTikTok = src => src.log.target.includes('tiktok.com');
 const canonical = src => isTikTok(src) ? src.log.target : `https://www.youtube.com/watch?v=${videoId(src.log.link)}`;
 
 async function one(n) {
-  const src = readJson(path('sources', `${n}.json`));
+  const src = readJson(resolve(SOURCES, `${n}.json`));
   const t0 = Date.now();
   let j, r;
   for (let attempt = 0; attempt < 3; attempt++) {

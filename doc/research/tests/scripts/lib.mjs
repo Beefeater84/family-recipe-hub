@@ -21,3 +21,6 @@ export function readPrompt(file) {
   if (!m) throw new Error(`No \`\`\`text block in ${file}`);
   return m[1].replace(/\r\n/g, '\n'); // git on Windows may check out CRLF
 }
+
+// Where fetched sources live. Set SOURCES=<dir> to run the whole test on a fresh fetch.
+export const SOURCES = process.env.SOURCES ? resolve(process.env.SOURCES) : path('sources');
