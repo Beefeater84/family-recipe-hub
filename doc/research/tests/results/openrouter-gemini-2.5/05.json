@@ -1,0 +1,139 @@
+{
+  "url": "https://www.youtube.com/watch?v=rs20Q91W6XE",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "rs20Q91W6XE-1",
+      "language": "ru",
+      "title": "САМЫЙ ВКУСНЫЙ КУРИНЫЙ СУП С ДОМАШНЕЙ ЛАПШОЙ",
+      "servings": null,
+      "time_minutes": 40,
+      "ingredients": [
+        {
+          "name": "куриная грудка",
+          "amount": 2,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "куриная грудка – 2 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "лук",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "лук – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "морковь",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "морковь – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "соль – по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "лук",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "лук – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "морковь",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "морковь – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "масло растительное",
+          "amount": 60,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "масло растительное – 60 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "масло сливочное",
+          "amount": 60,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "масло сливочное – 60 г",
+          "found_in": "description"
+        },
+        {
+          "name": "мука",
+          "amount": 250,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "мука – 250 г",
+          "found_in": "description"
+        },
+        {
+          "name": "желтки",
+          "amount": 6,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "желтки – 6 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "яйцо – 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "масло растительное",
+          "amount": 40,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "масло растительное – 40 мл",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Сварить куриную грудку в течение 40 минут.",
+        "Для бульона: положить куриную грудку в холодную воду. На сухой сковородке поджарить лук и морковь. Добавить соль в бульон.",
+        "Довести воду до кипения, затем уменьшить огонь и томить в течение 35 минут.",
+        "Снять пену с бульона.",
+        "Для пассеровки: нарезать лук перьями, морковь соломкой.",
+        "Обжарить лук и морковь на растительном масле.",
+        "Добавить сливочное масло и жарить до мягкости лука и моркови.",
+        "Для лапши: смешать муку, соль, растительное масло, желтки и яйцо. Замесить тесто. При необходимости добавить немного воды.",
+        "Раскатать тесто и нарезать лапшу.",
+        "Отварить лапшу в кипящей воде.",
+        "Выловить овощи из бульона.",
+        "Добавить пассеровку в бульон.",
+        "Добавить готовую лапшу в суп.",
+        "Попробовать бульон и при необходимости добавить соль."
+      ]
+    }
+  ]
+}

@@ -16,3 +16,4 @@
 6. [Ingredients](tests/ingredients.md): с какой базой связывать ингредиенты (фаза 2)
 7. [Review](tests/review.html): видео и ожидаемые рецепты рядом, для проверки глазами
 8. [Sources](sources.md): что можно достать из видео, чем и за сколько
+9. [Test scripts](tests/scripts/README.md): повторить тест OpenRouter и проверить смену модели или инструкции одной командой

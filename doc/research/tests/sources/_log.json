@@ -1,0 +1,232 @@
+[
+ {
+  "n": "01",
+  "link": "https://youtube.com/shorts/NH0sXMTTXz0?is=g2DdSPltwrOUeMK6",
+  "target": "https://youtube.com/shorts/NH0sXMTTXz0",
+  "engine": "exa",
+  "chars": 2263,
+  "hasTranscript": true,
+  "cost": 0.001127,
+  "tries": [
+   "exa:completed 10s"
+  ]
+ },
+ {
+  "n": "02",
+  "link": "https://youtube.com/shorts/yhWOg2u6Oi4?is=QM6RcEi8Aope5rlm",
+  "target": "https://youtube.com/shorts/yhWOg2u6Oi4",
+  "engine": "exa",
+  "chars": 1529,
+  "hasTranscript": true,
+  "cost": 0.0011015,
+  "tries": [
+   "exa:completed 4s"
+  ]
+ },
+ {
+  "n": "03",
+  "link": "https://youtube.com/shorts/Sigy-np_jmU?is=OZ6wsWBHzsgZ4cqS",
+  "target": "https://youtube.com/shorts/Sigy-np_jmU",
+  "engine": "exa",
+  "chars": 1477,
+  "hasTranscript": true,
+  "cost": 0.001098,
+  "tries": [
+   "exa:completed 8s"
+  ]
+ },
+ {
+  "n": "04",
+  "link": "https://youtube.com/shorts/cSgYoTTDUMk?is=cnS_Y8wouIcm_NQ9",
+  "target": "https://youtube.com/shorts/cSgYoTTDUMk",
+  "engine": "exa",
+  "chars": 1802,
+  "hasTranscript": true,
+  "cost": 0.0011084,
+  "tries": [
+   "exa:completed 9s"
+  ]
+ },
+ {
+  "n": "05",
+  "link": "https://youtu.be/rs20Q91W6XE?is=P8YaSGqkRZEnUbwN",
+  "target": "https://youtu.be/rs20Q91W6XE",
+  "engine": "exa",
+  "chars": 9702,
+  "hasTranscript": true,
+  "cost": 0.0013114,
+  "tries": [
+   "exa:completed 3s"
+  ]
+ },
+ {
+  "n": "06",
+  "link": "https://youtu.be/2SlvFIUMijM?is=_gqXIhgshnGWcViM",
+  "target": "https://youtu.be/2SlvFIUMijM",
+  "engine": "exa",
+  "chars": 10899,
+  "hasTranscript": true,
+  "cost": 0.0013482,
+  "tries": [
+   "exa:completed 3s"
+  ]
+ },
+ {
+  "n": "07",
+  "link": "https://youtu.be/ITPOSriLjtM?is=yULQ3OF1fPORxFDJ",
+  "target": "https://youtu.be/ITPOSriLjtM",
+  "engine": "exa",
+  "chars": 1045,
+  "hasTranscript": true,
+  "cost": 0.0010708,
+  "tries": [
+   "exa:completed 3s"
+  ]
+ },
+ {
+  "n": "08",
+  "link": "https://youtu.be/q4zHtBjTvc4?is=z3hTz98jaZOg3-nb",
+  "target": "https://youtu.be/q4zHtBjTvc4",
+  "engine": "exa",
+  "chars": 1249,
+  "hasTranscript": true,
+  "cost": 0.0010792,
+  "tries": [
+   "exa:completed 5s"
+  ]
+ },
+ {
+  "n": "09",
+  "link": "https://youtu.be/Qt66HAlva2A?is=eUyGn6XpNaEYubDs",
+  "target": "https://youtu.be/Qt66HAlva2A",
+  "engine": "firecrawl",
+  "chars": 7871,
+  "hasTranscript": true,
+  "cost": 0.0027869,
+  "tries": [
+   "exa:no_call (Model call failed: upstream returned 502) 3s",
+   "firecrawl:completed 14s"
+  ]
+ },
+ {
+  "n": "10",
+  "link": "https://youtube.com/shorts/xtspuBqMABw?is=7A4AO-Ib3bkbt103",
+  "target": "https://youtube.com/shorts/xtspuBqMABw",
+  "engine": "exa",
+  "chars": 2093,
+  "hasTranscript": true,
+  "cost": 0.0011141,
+  "tries": [
+   "exa:completed 7s"
+  ]
+ },
+ {
+  "n": "11",
+  "link": "https://youtube.com/shorts/wISbAGrTfoI?is=5WIyqdzBasSD5MHB",
+  "target": "https://youtube.com/shorts/wISbAGrTfoI",
+  "engine": "firecrawl",
+  "chars": 5302,
+  "hasTranscript": true,
+  "cost": 0.0027851000000000004,
+  "tries": [
+   "exa:incomplete (Exa returned no content for this URL.) 11s",
+   "firecrawl:completed 10s"
+  ]
+ },
+ {
+  "n": "12",
+  "link": "https://youtube.com/shorts/-NhS-Q5lUl4?is=WuekKwgf-oNGXpb2",
+  "target": "https://youtube.com/shorts/-NhS-Q5lUl4",
+  "engine": "exa",
+  "chars": 2923,
+  "hasTranscript": true,
+  "cost": 0.0011435,
+  "tries": [
+   "exa:completed 4s"
+  ]
+ },
+ {
+  "n": "13",
+  "link": "https://youtube.com/shorts/CTYz2YNTGKE?is=9CpcDSeKHMU2Bc9N",
+  "target": "https://youtube.com/shorts/CTYz2YNTGKE",
+  "engine": "exa",
+  "chars": 2037,
+  "hasTranscript": true,
+  "cost": 0.0011161,
+  "tries": [
+   "exa:completed 8s"
+  ]
+ },
+ {
+  "n": "14",
+  "link": "https://youtube.com/shorts/RM793GeV08k?is=fsRLfGUihpboXM5t",
+  "target": "https://youtube.com/shorts/RM793GeV08k",
+  "engine": "exa",
+  "chars": 2435,
+  "hasTranscript": true,
+  "cost": 0.0011246,
+  "tries": [
+   "exa:completed 4s"
+  ]
+ },
+ {
+  "n": "15",
+  "link": "https://vm.tiktok.com/ZN8VNYGpA/",
+  "target": "https://www.tiktok.com/@julebakery/video/7720220957989670162",
+  "engine": "firecrawl",
+  "chars": 1664,
+  "hasTranscript": true,
+  "cost": 0.0026615000000000002,
+  "tries": [
+   "firecrawl:completed 4s"
+  ]
+ },
+ {
+  "n": "16",
+  "link": "https://vm.tiktok.com/ZN8VNmKkd/",
+  "target": "https://www.tiktok.com/@puzakovv/video/7708354561844546868",
+  "engine": "firecrawl",
+  "chars": 2540,
+  "hasTranscript": true,
+  "cost": 0.0026899000000000003,
+  "tries": [
+   "firecrawl:completed 3s"
+  ]
+ },
+ {
+  "n": "17",
+  "link": "https://vm.tiktok.com/ZN8VNYC5U/",
+  "target": "https://www.tiktok.com/@zhzhgis/video/7700472409895423239",
+  "engine": "firecrawl",
+  "chars": 1026,
+  "hasTranscript": true,
+  "cost": 0.002595,
+  "tries": [
+   "firecrawl:completed 5s"
+  ]
+ },
+ {
+  "n": "18",
+  "link": "https://vm.tiktok.com/ZN8VNyxvX/",
+  "target": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661",
+  "engine": "firecrawl",
+  "chars": 791,
+  "hasTranscript": true,
+  "cost": 0.0025901,
+  "tries": [
+   "firecrawl:completed 6s"
+  ]
+ },
+ {
+  "n": "19",
+  "link": "https://vm.tiktok.com/ZN8VNBmeD/",
+  "target": "https://www.tiktok.com/@oxana_i_em/video/7673046643058593032",
+  "engine": "firecrawl",
+  "chars": 1566,
+  "hasTranscript": true,
+  "cost": 0.0026537,
+  "tries": [
+   "firecrawl:completed 5s"
+  ]
+ }
+]

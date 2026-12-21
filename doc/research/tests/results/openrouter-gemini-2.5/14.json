@@ -1,0 +1,153 @@
+{
+  "url": "https://www.youtube.com/watch?v=RM793GeV08k",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "RM793GeV08k-1",
+      "language": "ru",
+      "title": "Булочки с маковой начинкой",
+      "servings": "18-20",
+      "time_minutes": 35,
+      "ingredients": [
+        {
+          "name": "сливочное масло",
+          "amount": 60,
+          "unit": "гр",
+          "note": "мягкого",
+          "optional": false,
+          "quote": "60 гр мягкого сливового теста",
+          "found_in": "description"
+        },
+        {
+          "name": "творог",
+          "amount": 300,
+          "unit": "гр",
+          "optional": false,
+          "quote": "300 гр творога",
+          "found_in": "description"
+        },
+        {
+          "name": "кефир",
+          "amount": 250,
+          "unit": "гр",
+          "optional": false,
+          "quote": "250 гр кефира",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": 1,
+          "unit": null,
+          "optional": false,
+          "quote": "1 яйцо",
+          "found_in": "description"
+        },
+        {
+          "name": "мука",
+          "amount": 550,
+          "unit": "гр",
+          "note": "530-550",
+          "optional": false,
+          "quote": "530-550 гр муки",
+          "found_in": "description"
+        },
+        {
+          "name": "сахар",
+          "amount": 70,
+          "unit": "гр",
+          "optional": false,
+          "quote": "70 гр сахара",
+          "found_in": "description"
+        },
+        {
+          "name": "разрыхлитель",
+          "amount": 1,
+          "unit": "ч л",
+          "optional": false,
+          "quote": "1 ч л разрыхлителя",
+          "found_in": "description"
+        },
+        {
+          "name": "ванильный сахар",
+          "amount": 1,
+          "unit": "ч л",
+          "optional": true,
+          "quote": "1 ч л ванильного сахара по желанию",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": "Щепотка",
+          "optional": false,
+          "quote": "Щепотка соли",
+          "found_in": "description"
+        },
+        {
+          "name": "мак",
+          "amount": 250,
+          "unit": "гр",
+          "optional": false,
+          "quote": "250 гр мака",
+          "found_in": "description"
+        },
+        {
+          "name": "молоко",
+          "amount": 250,
+          "unit": "гр",
+          "optional": false,
+          "quote": "250 гр молока",
+          "found_in": "description"
+        },
+        {
+          "name": "желток",
+          "amount": 2,
+          "unit": null,
+          "optional": false,
+          "quote": "2 желтка",
+          "found_in": "description"
+        },
+        {
+          "name": "сахар",
+          "amount": 100,
+          "unit": "гр",
+          "optional": false,
+          "quote": "100 гр сахара",
+          "found_in": "description"
+        },
+        {
+          "name": "сливочное масло",
+          "amount": 50,
+          "unit": "гр",
+          "optional": false,
+          "quote": "50 гр сливочного масла",
+          "found_in": "description"
+        },
+        {
+          "name": "яйцо",
+          "amount": null,
+          "unit": null,
+          "optional": false,
+          "quote": "Brush with egg yolk",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Мак обязательно промыть, залить кипятком и дать постоять 5-7 минут, затем слить воду.",
+        "В сотейнике соединяем желтки и сахар, выливаем горячее молоко тонкой струйкой, хорошо перемешиваем, добавляем мак, сливочное масло и увариваем начинку, пока вся жидкость не испарится, по желанию можно пробить блендером. Полностью остужаем.",
+        "Pour boiling water over the poppy seeds and let them swell.",
+        "Then mix sugar with an egg yolk, pour in hot milk , add the soaked seeds, butter, and simmer it all down.",
+        "For the dough, just mix all the ingredients together.",
+        "If you want, you can use a blender to make the dough smooth and lump-free.",
+        "Then gather it all into a ball.",
+        "Для теста соединяем творог, сахар и кефир, пробиваем блендером до однородности, добавляем яйцо, всыпаем муку, разрыхлитель, ванильный сахар, соль, слегка перемешиваем и в конце добавляем сливочное масло, собираем тесто в ком и даем отдохнуть 30 минут.",
+        "Раскаиваем кружочки примерно одинакового размера, выкладываем в середину маковую начинку и защипываем все края, выкладываем на противень, смазываем желтком и отправляем в разогретую духовку на 30-35 минут на 180 градусов.",
+        "Let it rest for 30 minutes, then start making your pastries .",
+        "I divide the dough, roll each piece out, and use a container to cut out these circles.",
+        "Place the filling on each circle—don't be stingy—and seal them up well on all sides.",
+        "Brush with egg yolk and bake in a preheated oven for 30–35 minutes.",
+        "И всё, конец!"
+      ]
+    }
+  ]
+}
