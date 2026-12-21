@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@puzakovv/video/7708354561844546868?_r=1&_t=ZN-9CNtzCLm7ew"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "7708354561844546868-1",
       "language": "ru",
       "title": "Ленивые манты",
       "servings": null,

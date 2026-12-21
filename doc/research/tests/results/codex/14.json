@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=RM793GeV08k"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "RM793GeV08k-1",
       "language": "ru",
       "title": "Булочки с маковой начинкой на творожном тесте",
       "servings": null,

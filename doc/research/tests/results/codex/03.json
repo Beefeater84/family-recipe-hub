@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=Sigy-np_jmU"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "Sigy-np_jmU-1",
       "language": "ru",
       "title": "Тортилья с омлетом, колбаской, сыром и помидором",
       "servings": null,

@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=NH0sXMTTXz0"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "NH0sXMTTXz0-1",
       "language": "ru",
       "title": "ПП-чебуреки в духовке с курицей и сыром",
       "servings": null,
@@ -106,6 +112,7 @@
       ]
     },
     {
+      "id": "NH0sXMTTXz0-2",
       "language": "ru",
       "title": "ПП-чебуреки в духовке с творогом и ягодами",
       "servings": null,

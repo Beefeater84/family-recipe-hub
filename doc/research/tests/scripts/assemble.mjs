@@ -47,7 +47,7 @@ async function one(n) {
   }
   if (Array.isArray(parsed)) parsed = parsed.length === 1 && parsed[0].recipes ? parsed[0] : { status: 'ok', recipes: parsed };
   const id = videoId(isTikTok(src) ? src.log.target : src.log.link);
-  const result = { url: canonical(src), status: parsed.status, recipes: (parsed.recipes || []).map((rc, i) => ({ id: `${id}-${i + 1}`, ...rc })) };
+  const result = { schema_version: 1, source: { type: 'url', value: canonical(src) }, status: parsed.status, recipes: (parsed.recipes || []).map((rc, i) => ({ id: `${id}-${i + 1}`, ...rc })) };
   writeFileSync(resolve(outDir, `${n}.json`), JSON.stringify(result, null, 2) + '\n');
   return { n, sec: Math.round((Date.now() - t0) / 1000), cost: j.usage?.cost ?? 0, tokens_in: j.usage?.prompt_tokens,
     tokens_out: j.usage?.completion_tokens, recipes: result.recipes.length, status: result.status };

@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=Qt66HAlva2A"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "Qt66HAlva2A-1",
       "language": "en",
       "title": "Sausage Egg McMuffins",
       "servings": 8,

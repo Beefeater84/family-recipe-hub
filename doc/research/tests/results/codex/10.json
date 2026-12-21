@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=xtspuBqMABw"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "xtspuBqMABw-1",
       "language": "ru",
       "title": "Ленивый курник с курицей и картофелем",
       "servings": null,

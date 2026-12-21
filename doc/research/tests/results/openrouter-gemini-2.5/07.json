@@ -1,5 +1,9 @@
 {
-  "url": "https://www.youtube.com/watch?v=ITPOSriLjtM",
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=ITPOSriLjtM"
+  },
   "status": "ok",
   "recipes": [
     {

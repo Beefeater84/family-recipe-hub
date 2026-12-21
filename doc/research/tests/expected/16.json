@@ -1,5 +1,9 @@
 {
-  "url": "https://www.tiktok.com/@puzakovv/video/7708354561844546868?_r=1&_t=ZN-9CNtzCLm7ew",
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@puzakovv/video/7708354561844546868?_r=1&_t=ZN-9CNtzCLm7ew"
+  },
   "status": "ok",
   "recipes": [
     {
