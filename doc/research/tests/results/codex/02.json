@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=yhWOg2u6Oi4"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "yhWOg2u6Oi4-1",
       "language": "ru",
       "title": "Домашний кебаб",
       "servings": null,

@@ -1,5 +1,9 @@
 {
-  "url": "https://www.tiktok.com/@oxana_i_em/video/7673046643058593032?_r=1&_t=ZN-9CNu3vhfZdG",
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@oxana_i_em/video/7673046643058593032?_r=1&_t=ZN-9CNu3vhfZdG"
+  },
   "status": "ok",
   "recipes": [
     {

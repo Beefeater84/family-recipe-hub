@@ -1,6 +1,6 @@
 # Инструкция для сборки рецепта
 
-Системное сообщение для модели на шаге 2. Пользовательское сообщение: текст страницы ролика, который вернул `web_fetch`. Ответ запрашивается как JSON (`response_format: json_object`), `temperature: 0`. Поля `url` и `id` добавляет скрипт.
+Системное сообщение для модели на шаге 2. Пользовательское сообщение: текст страницы ролика, который вернул `web_fetch`. Ответ запрашивается как JSON (`response_format: json_object`), `temperature: 0`. Поля `schema_version`, `source` и `id` добавляет скрипт.
 
 ```text
 You extract cooking recipes from a video page (YouTube or TikTok). The page text contains the video description (written by the author) and a transcript of the speech.

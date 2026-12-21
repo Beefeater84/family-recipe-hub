@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=2SlvFIUMijM"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "2SlvFIUMijM-1",
       "language": "ru",
       "title": "Домашняя крошка-картошка с горчично-грибным соусом и сыром",
       "servings": null,
@@ -110,6 +116,7 @@
       ]
     },
     {
+      "id": "2SlvFIUMijM-2",
       "language": "ru",
       "title": "Латте с куркумой на банановом молоке",
       "servings": null,

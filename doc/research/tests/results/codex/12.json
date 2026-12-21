@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=-NhS-Q5lUl4"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "-NhS-Q5lUl4-1",
       "language": "ru",
       "title": "Ночная овсянка «Яблочный пирог»",
       "servings": null,
@@ -97,6 +103,7 @@
       ]
     },
     {
+      "id": "-NhS-Q5lUl4-2",
       "language": "ru",
       "title": "Ночная овсянка «Тыквенный чизкейк»",
       "servings": null,
@@ -192,6 +199,7 @@
       ]
     },
     {
+      "id": "-NhS-Q5lUl4-3",
       "language": "ru",
       "title": "Ночная овсянка «Карамельная груша»",
       "servings": null,

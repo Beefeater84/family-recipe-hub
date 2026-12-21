@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=wISbAGrTfoI"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "wISbAGrTfoI-1",
       "language": "ru",
       "title": "Куриная запеканка с сыром",
       "servings": null,
@@ -99,6 +105,7 @@
       ]
     },
     {
+      "id": "wISbAGrTfoI-2",
       "language": "ru",
       "title": "Куриные лодочки с яичной начинкой",
       "servings": null,
@@ -195,6 +202,7 @@
       ]
     },
     {
+      "id": "wISbAGrTfoI-3",
       "language": "ru",
       "title": "Фишкейки",
       "servings": null,
@@ -283,6 +291,7 @@
       ]
     },
     {
+      "id": "wISbAGrTfoI-4",
       "language": "ru",
       "title": "Ленивые чебуреки с мясом и сыром",
       "servings": null,
@@ -389,6 +398,7 @@
       ]
     },
     {
+      "id": "wISbAGrTfoI-5",
       "language": "ru",
       "title": "Мясные палочки с овощами",
       "servings": null,

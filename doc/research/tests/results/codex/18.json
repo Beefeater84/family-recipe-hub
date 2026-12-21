@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661?_r=1&_t=ZN-9CNu2T2omBy"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "7683819474507664661-1",
       "language": "ru",
       "title": "Домашние онигири с начинкой",
       "servings": null,

@@ -1,5 +1,9 @@
 {
-  "url": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661",
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661"
+  },
   "status": "ok",
   "recipes": [
     {

@@ -1,7 +1,13 @@
 {
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=ITPOSriLjtM"
+  },
   "status": "ok",
   "recipes": [
     {
+      "id": "ITPOSriLjtM-1",
       "language": "en",
       "title": "Homestyle chicken stir-fry",
       "servings": null,

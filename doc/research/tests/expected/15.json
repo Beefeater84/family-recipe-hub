@@ -1,5 +1,9 @@
 {
-  "url": "https://www.tiktok.com/@julebakery/video/7720220957989670162?_r=1&_t=ZN-9CNtxf94kFi",
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@julebakery/video/7720220957989670162?_r=1&_t=ZN-9CNtxf94kFi"
+  },
   "status": "ok",
   "recipes": [
     {
