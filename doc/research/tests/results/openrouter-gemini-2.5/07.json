@@ -1,0 +1,130 @@
+{
+  "url": "https://www.youtube.com/watch?v=ITPOSriLjtM",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "ITPOSriLjtM-1",
+      "language": "en",
+      "title": "Homestyle Chicken Stir Fry",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "water",
+          "amount": 100,
+          "unit": "ml",
+          "note": null,
+          "optional": false,
+          "quote": "you need to add a bit of water to rehydrate the chicken",
+          "found_in": "speech"
+        },
+        {
+          "name": "chicken thighs",
+          "amount": 2,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "two thighs",
+          "found_in": "speech"
+        },
+        {
+          "name": "soy sauce",
+          "amount": 2,
+          "unit": "tbsp",
+          "note": null,
+          "optional": false,
+          "quote": "and then 2 tbsp of soy sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "sugar",
+          "amount": 1,
+          "unit": "little bit",
+          "note": null,
+          "optional": false,
+          "quote": "Little bit of a sugar for balancing",
+          "found_in": "speech"
+        },
+        {
+          "name": "white pepper",
+          "amount": 1,
+          "unit": "little bit",
+          "note": null,
+          "optional": false,
+          "quote": "and some white pepper for the wami",
+          "found_in": "speech"
+        },
+        {
+          "name": "egg white",
+          "amount": 0.5,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "and then half a egg white",
+          "found_in": "speech"
+        },
+        {
+          "name": "corn flour",
+          "amount": 10,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "and finally about 10 G corn flour",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "on top to stop the oxidation",
+          "optional": false,
+          "quote": "just some oil on top to stop the oxidation",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "heat up the oil",
+          "found_in": "speech"
+        },
+        {
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "add all the vegetables in",
+          "found_in": "speech"
+        },
+        {
+          "name": "seasoning",
+          "amount": null,
+          "unit": null,
+          "note": "any style you like",
+          "optional": false,
+          "quote": "and for seasoning any style you like",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "tenderize it by breaking up the tissues",
+        "cut it into the shape that you would like",
+        "add a bit of water to rehydrate the chicken",
+        "add 2 tbsp of soy sauce",
+        "add a little bit of sugar for balancing",
+        "add some white pepper for the wami",
+        "add half a egg white",
+        "start to massage",
+        "add about 10 G corn flour",
+        "add some oil on top to stop the oxidation",
+        "heat up the oil",
+        "Fry the chicken",
+        "add all the vegetables in",
+        "add seasoning any style you like"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "url": "https://www.youtube.com/watch?v=Qt66HAlva2A",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "Qt66HAlva2A-1",
+      "language": "en",
+      "title": "High Protein Egg McMuffins",
+      "servings": 8,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": 8,
+          "unit": null,
+          "note": "large",
+          "optional": false,
+          "quote": "8 eggs",
+          "found_in": "description"
+        },
+        {
+          "name": "cottage cheese",
+          "amount": 200,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "200g cottage cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "gochujang",
+          "amount": 40,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "40g gochujang",
+          "found_in": "description"
+        },
+        {
+          "name": "extra lean ground meat (Beef or turkey)",
+          "amount": 600,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "600g extra lean ground meat (Beef or turkey)",
+          "found_in": "description"
+        },
+        {
+          "name": "English muffins",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "8 English muffins",
+          "found_in": "description"
+        },
+        {
+          "name": "American cheese",
+          "amount": 8,
+          "unit": "slices",
+          "note": null,
+          "optional": false,
+          "quote": "8 slices American cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "salt",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Salt",
+          "found_in": "description"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "black pepper",
+          "found_in": "description"
+        },
+        {
+          "name": "garlic powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": "each",
+          "optional": false,
+          "quote": "2tsp each garlic powder",
+          "found_in": "description"
+        },
+        {
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": "each",
+          "optional": false,
+          "quote": "2tsp each ... onion powder",
+          "found_in": "description"
+        },
+        {
+          "name": "paprika",
+          "amount": 2,
+          "unit": "tsp",
+          "note": "each",
+          "optional": false,
+          "quote": "2tsp each ... paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "add a bit of oil",
+          "found_in": "speech"
+        },
+        {
+          "name": "light mayonnaise",
+          "amount": 10,
+          "unit": "g",
+          "note": null,
+          "optional": true,
+          "quote": "optionally you could add 10 G of light mayonnaise",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Add to a blender eggs, gochujang, cottage cheese, and black pepper and blend on high for 30 seconds.",
+        "Distribute eggs into 2 containers (I used 12x18cm or 5x7inch) and bake at 200°C or 400°F for 17-20 minutes.",
+        "Add ground meat to a bowl and add onion powder, garlic powder, paprika, salt, and black pepper and mix until combined.",
+        "Form 75g meatballs out of the meat until you get 8 balls.",
+        "Place 8 muffins on a baking sheet. As soon as the eggs are done remove them from the oven and place the muffins under the broiler for 2 minutes to get some color.",
+        "Cut eggs into 8 equal-sized rectangles and add them on top of the muffins. Add 1 slice of American cheese to every egg muffin.",
+        "Add oil to a pan on medium heat and add 4 meatballs and press them flat. Fry for 2 minutes, then flip and fry for another 2 minutes. Remove the meat from the pan and place it on top of the muffins. Repeat with the other 4 meatballs.",
+        "Let the 8 muffins cool down and then place them in zip lock bags. Store them in the fridge for 3-5 days or in the freezer for up to months.",
+        "When defrosting, place 1 McMuffin directly from the freezer on a plate and microwave slowly at medium heat for 5 minutes until ready."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "url": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7683819474507664661-1",
+      "language": "en",
+      "title": "Homemade Onigiri with Filling",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "rice",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "adding the rice",
+          "found_in": "speech"
+        },
+        {
+          "name": "eggs",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "add the eggs",
+          "found_in": "speech"
+        },
+        {
+          "name": "avocado",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "and avocado",
+          "found_in": "speech"
+        },
+        {
+          "name": "mayonnaise",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "mix it all with mayonnaise",
+          "found_in": "speech"
+        },
+        {
+          "name": "teriyaki",
+          "amount": "a little",
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Drizzle on a little teriyaki",
+          "found_in": "speech"
+        },
+        {
+          "name": "nori",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "wrap each triangle in nori",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "In one pan, start by adding the rice.",
+        "Then add the eggs and avocado, and mix it all with mayonnaise.",
+        "Drizzle on a little teriyaki.",
+        "Cover it with rice and cut it up.",
+        "All that’s left is to wrap each triangle in nori."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,314 @@
+{
+  "url": "https://www.tiktok.com/@puzakovv/video/7708354561844546868",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7708354561844546868-1",
+      "language": "ru",
+      "title": "Ленивые манты",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Мука",
+          "amount": 350,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Мука — 350 г",
+          "found_in": "description"
+        },
+        {
+          "name": "Яйцо",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "Яйцо — 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Вода",
+          "amount": 120,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "Вода — 120 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Растительное масло",
+          "amount": 1,
+          "unit": "ст. л.",
+          "note": null,
+          "optional": false,
+          "quote": "Растительное масло — 1 ст. л.",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": 0.5,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "Соль — ½ ч. л.",
+          "found_in": "description"
+        },
+        {
+          "name": "Фарш из говядины",
+          "amount": 500,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Фарш из говядины — 500 г",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль и чёрный перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "Соль и чёрный перец — по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Репчатый лук",
+          "amount": 2,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "Репчатый лук — 2 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Морковь",
+          "amount": 1,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "Морковь — 1 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Чеснок",
+          "amount": 2,
+          "unit": "зубчика",
+          "note": null,
+          "optional": false,
+          "quote": "Чеснок — 2 зубчика",
+          "found_in": "description"
+        },
+        {
+          "name": "Помидоры",
+          "amount": 3,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "Помидоры — 3 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Вода",
+          "amount": 100,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "Вода — 100 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Зира",
+          "amount": null,
+          "unit": null,
+          "note": "1 щепотка",
+          "optional": false,
+          "quote": "Зира — 1 щепотка",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль и перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "Соль и перец — по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Зелёный лук",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Зелёный лук",
+          "found_in": "description"
+        },
+        {
+          "name": "Сметана",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Сметана",
+          "found_in": "description"
+        },
+        {
+          "name": "Мука",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "I combine the flour",
+          "found_in": "speech"
+        },
+        {
+          "name": "Яйцо",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "and egg",
+          "found_in": "speech"
+        },
+        {
+          "name": "Вода",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "then add the water",
+          "found_in": "speech"
+        },
+        {
+          "name": "Растительное масло",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "vegetable oil",
+          "found_in": "speech"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "A pinch",
+          "optional": false,
+          "quote": "A pinch of salt",
+          "found_in": "speech"
+        },
+        {
+          "name": "Лук",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "sauté the onion",
+          "found_in": "speech"
+        },
+        {
+          "name": "Морковь",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "add the carrot",
+          "found_in": "speech"
+        },
+        {
+          "name": "Чеснок",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "a few cloves of garlic",
+          "found_in": "speech"
+        },
+        {
+          "name": "Помидоры",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "add the tomatoes",
+          "found_in": "speech"
+        },
+        {
+          "name": "Фарш",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "add the ground beef",
+          "found_in": "speech"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "salt",
+          "found_in": "speech"
+        },
+        {
+          "name": "Перец",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "Зира",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "a little cumin",
+          "found_in": "speech"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "salt to the sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "Зелёный лук",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "a bit of green onion",
+          "found_in": "speech"
+        },
+        {
+          "name": "Сметана",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "some sour cream",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Соединяем муку, яйцо, воду, растительное масло и соль. Перемешиваем и вымешиваем тесто 5–6 минут до плотной и эластичной консистенции. Накрываем и убираем в холодильник на 40 минут.",
+        "Лук нарезаем перьями и обжариваем. Добавляем морковь и чеснок, готовим до золотистого цвета. Вливаем воду, добавляем помидоры, зиру, соль и перец. Тушим на медленном огне 10 минут.",
+        "Тесто тонко раскатываем в большой овал. Распределяем по всей поверхности фарш, солим, перчим и слегка утрамбовываем. Сворачиваем в рулет, защипываем шов и нарезаем на медальоны толщиной 4–5 см.",
+        "Выкладываем их в овощную основу, накрываем крышкой и готовим на медленном огне 20–25 минут. Подаём со сметаной и зелёным луком 🤝",
+        "In a bowl, I combine the flour and egg, then add the water, vegetable oil, and salt. A pinch of salt, mix everything together, then knead the dough for about 5 minutes. Until it’s nice and elastic like this. Then I put it in the fridge for about 40 minutes.",
+        "Meanwhile, I heat a pan and sauté the onion in it, add the carrot, and then a few cloves of garlic. I sauté everything together for 5–6 minutes. Then I pour in water and add the tomatoes.",
+        "I roll out the dough into a big oval like this. The thinner, the better. Next I add the ground beef and salt, pepper, and gently press everything down. Then I roll it up into a log like this. I make sure to pinch the seam closed and cut it into medallions like these.",
+        "I add a little cumin and salt to the sauce, pepper, then place the medallions in and cook covered for 20–25 minutes over low heat.",
+        "I top them with a bit of green onion, and of course some sour cream, and some vegetable broth."
+      ]
+    }
+  ]
+}

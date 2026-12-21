@@ -1,0 +1,125 @@
+{
+  "url": "https://www.tiktok.com/@oxana_i_em/video/7673046643058593032",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7673046643058593032-1",
+      "language": "ru",
+      "title": "Фунчоза с курицей и овощами",
+      "servings": 3,
+      "time_minutes": 35,
+      "ingredients": [
+        {
+          "name": "Фунчоза",
+          "amount": 3,
+          "unit": "брикета",
+          "quote": "Фунчоза — 3 брикета",
+          "found_in": "description"
+        },
+        {
+          "name": "Куриная грудка",
+          "amount": 390,
+          "unit": "г",
+          "quote": "Куриная грудка — 390 г",
+          "found_in": "description"
+        },
+        {
+          "name": "Замороженная овощная смесь",
+          "amount": 400,
+          "unit": "г",
+          "quote": "Замороженная овощная смесь — 400г",
+          "found_in": "description"
+        },
+        {
+          "name": "Соус терияки",
+          "amount": 75,
+          "unit": "г",
+          "quote": "Соус терияки — 75 г",
+          "found_in": "description"
+        },
+        {
+          "name": "Паприка",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "quote": "Паприка и чёрный перец — по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Чёрный перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "quote": "Паприка и чёрный перец — по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Зелёный лук",
+          "amount": null,
+          "unit": null,
+          "quote": "Зелёный лук",
+          "found_in": "description"
+        },
+        {
+          "name": "Кунжут",
+          "amount": null,
+          "unit": null,
+          "quote": "Кунжут",
+          "found_in": "description"
+        },
+        {
+          "name": "glass noodles",
+          "amount": null,
+          "unit": null,
+          "quote": "grab some chicken breast and glass noodles",
+          "found_in": "speech"
+        },
+        {
+          "name": "frozen vegetables",
+          "amount": null,
+          "unit": null,
+          "quote": "Add some frozen vegetables",
+          "found_in": "speech"
+        },
+        {
+          "name": "teriyaki sauce",
+          "amount": null,
+          "unit": null,
+          "quote": "Pour in teriyaki sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "salt",
+          "amount": null,
+          "unit": null,
+          "quote": "and a bit of salt",
+          "found_in": "speech"
+        },
+        {
+          "name": "pepper",
+          "amount": null,
+          "unit": null,
+          "quote": "Season with pepper and paprika to taste",
+          "found_in": "speech"
+        },
+        {
+          "name": "paprika",
+          "amount": null,
+          "unit": null,
+          "quote": "Season with pepper and paprika to taste",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "В форму для запекания выложите куриную грудку, фунчозу и овощную смесь.",
+        "Добавьте соус терияки.",
+        "Всыпьте паприку и чёрный перец.",
+        "Залейте содержимое формы водой.",
+        "Накройте форму фольгой.",
+        "Запекайте при 190°C в течение 30–35 минут.",
+        "Снимите фольгу и аккуратно перемешайте содержимое формы, чтобы фунчоза впитала соус и равномерно распределилась с овощами и курицей.",
+        "Перед подачей посыпьте фунчозу зелёным луком и кунжутом."
+      ]
+    }
+  ]
+}

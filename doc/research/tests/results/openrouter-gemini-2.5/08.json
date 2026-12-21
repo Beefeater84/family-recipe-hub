@@ -1,0 +1,130 @@
+{
+  "url": "https://www.youtube.com/watch?v=q4zHtBjTvc4",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "q4zHtBjTvc4-1",
+      "language": "en",
+      "title": "Poor Man Wagyu",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "beef",
+          "amount": null,
+          "unit": null,
+          "note": "thin slices against the grain",
+          "optional": false,
+          "quote": "Thin slices against the grain.",
+          "found_in": "speech"
+        },
+        {
+          "name": "baking soda",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Baking soda.",
+          "found_in": "speech"
+        },
+        {
+          "name": "sugar",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Sugar.",
+          "found_in": "speech"
+        },
+        {
+          "name": "chicken powder",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Chicken powder.",
+          "found_in": "speech"
+        },
+        {
+          "name": "white pepper",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "White pepper.",
+          "found_in": "speech"
+        },
+        {
+          "name": "monosodium glutamate",
+          "amount": null,
+          "unit": null,
+          "note": "little bit of yum yum",
+          "optional": false,
+          "quote": "Little bit of monosodium glutamate.",
+          "found_in": "speech"
+        },
+        {
+          "name": "sesame oil",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Sesame oil.",
+          "found_in": "speech"
+        },
+        {
+          "name": "olive oil",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Olive oil.",
+          "found_in": "speech"
+        },
+        {
+          "name": "Shaoxing wine",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Shaoxing wine.",
+          "found_in": "speech"
+        },
+        {
+          "name": "dark soy sauce",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Dark soy sauce.",
+          "found_in": "speech"
+        },
+        {
+          "name": "corn starch",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Some corn starch",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Thin slices against the grain.",
+        "Baking soda.",
+        "Sugar.",
+        "Chicken powder.",
+        "White pepper.",
+        "Little bit of monosodium glutamate.",
+        "Sesame oil.",
+        "Olive oil.",
+        "Shaoxing wine.",
+        "Dark soy sauce.",
+        "Massage all these flavorings into the beef.",
+        "Some corn starch and massage it all into the beef.",
+        "Do this in a normal wok.",
+        "Stir fry with it."
+      ]
+    }
+  ]
+}
