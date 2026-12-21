@@ -13,7 +13,12 @@ const EN = { rice: 'рис', egg: 'яйц', eggs: 'яйц', avocado: 'авока
   yogurt: 'йогурт', mustard: 'горчиц', salt: 'сол', water: 'вод', pepper: 'перец', paprika: 'паприк', noodles: 'фунчоз', glass: 'фунчоз',
   vegetables: 'овощ', frozen: 'заморож', sauce: 'соус', tuna: 'тунец', boiled: 'варен', red: 'красн', greek: 'греческ', oil: 'масл', garlic: 'чеснок' };
 const STOP = new Set(['для', 'по', 'и', 'или', 'с', 'в', 'на', 'из', 'of', 'the', 'a', 'for', 'and', 'to', 'вкусу', 'taste', 'шт', 'г', 'мл', 'готов', 'some', 'little', 'whole', 'grain', 'ready', 'made']);
-const stem = w => { if (EN[w]) w = EN[w]; w = w.replace(/[аеиоуыяюйьэ]+$/, ''); return w.slice(0, 5); };
+// Russian case endings first ("белого"/"белый" → "бел", "хлопьев"/"хлопья" → "хлоп"), then the fleeting
+// vowel in "-ец" ("перец"/"перца" → "перц"), then any trailing vowels.
+const ENDING = /(ого|его|ому|ему|ыми|ими|ых|их|ый|ий|ой|ая|яя|ое|ее|ые|ие|ую|юю|ов|ев|ью|ья|ье|ьи|ам|ям|ах|ях)$/;
+const stem = w => { if (EN[w]) w = EN[w]; if (w.startsWith('луковиц')) w = 'лук';
+  if (w.length > 4) w = w.replace(ENDING, '');
+  w = w.replace(/ец$/, 'ц').replace(/[аеиоуыяюйьэ]+$/, ''); return w.slice(0, 5); };
 export const toks = s => (s || '').toLowerCase().replace(/ё/g, 'е').replace(/[^a-zа-я0-9 ]/g, ' ').split(/\s+/)
   .filter(w => w.length > 1 && !STOP.has(w)).map(stem).filter(w => w.length > 1 && !STOP.has(w));
 const sim = (a, b) => { const A = new Set(toks(a)), B = new Set(toks(b)); if (!A.size || !B.size) return 0;
@@ -24,7 +29,9 @@ const RANGE = /\d\s*[-–—]\s*\d/;
 
 export function matchIngr(E, O) {
   const pairs = [];
-  for (let i = 0; i < E.length; i++) for (let j = 0; j < O.length; j++) { const s = sim(E[i].name, O[j].name); if (s >= 0.5) pairs.push([s, i, j]); }
+  for (let i = 0; i < E.length; i++) for (let j = 0; j < O.length; j++) { const s = sim(E[i].name, O[j].name);
+    // two items with the same name (butter for dough and butter for filling): pair the ones with the same amount
+    if (s >= 0.5) pairs.push([s + (num(E[i].amount) === num(O[j].amount) ? 0.001 : 0), i, j]); }
   pairs.sort((a, b) => b[0] - a[0]);
   const ue = new Set(), uo = new Set(), m = [];
   for (const [, i, j] of pairs) if (!ue.has(i) && !uo.has(j)) { ue.add(i); uo.add(j); m.push([i, j]); }
