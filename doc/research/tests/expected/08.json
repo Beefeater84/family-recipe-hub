@@ -86,6 +86,15 @@
           "found_in": "speech"
         },
         {
+          "name": "sesame oil",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Sesame oil.",
+          "found_in": "speech"
+        },
+        {
           "name": "Shaoxing wine",
           "amount": null,
           "unit": null,
