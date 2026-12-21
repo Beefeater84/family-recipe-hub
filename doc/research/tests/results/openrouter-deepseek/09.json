@@ -1,0 +1,143 @@
+{
+  "url": "https://www.youtube.com/watch?v=Qt66HAlva2A",
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "Qt66HAlva2A-1",
+      "language": "en",
+      "title": "High Protein Egg Mcmuffins",
+      "servings": 8,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "eggs",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "8 eggs",
+          "found_in": "description"
+        },
+        {
+          "name": "cottage cheese",
+          "amount": 200,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "200g cottage cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "gochujang",
+          "amount": 40,
+          "unit": "g",
+          "note": null,
+          "optional": false,
+          "quote": "40g gochujang",
+          "found_in": "description"
+        },
+        {
+          "name": "extra lean ground meat",
+          "amount": 600,
+          "unit": "g",
+          "note": "Beef or turkey",
+          "optional": false,
+          "quote": "600g extra lean ground meat (Beef or turkey)",
+          "found_in": "description"
+        },
+        {
+          "name": "English muffins",
+          "amount": 8,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "8 English muffins",
+          "found_in": "description"
+        },
+        {
+          "name": "American cheese",
+          "amount": 8,
+          "unit": "slices",
+          "note": null,
+          "optional": false,
+          "quote": "8 slices American cheese",
+          "found_in": "description"
+        },
+        {
+          "name": "salt",
+          "amount": null,
+          "unit": null,
+          "note": "strong pinch",
+          "optional": false,
+          "quote": "add the strong pinch of salt",
+          "found_in": "speech"
+        },
+        {
+          "name": "black pepper",
+          "amount": null,
+          "unit": null,
+          "note": "freshly ground",
+          "optional": false,
+          "quote": "add freshly ground black pepper",
+          "found_in": "speech"
+        },
+        {
+          "name": "garlic powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "onion powder",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "paprika",
+          "amount": 2,
+          "unit": "tsp",
+          "note": null,
+          "optional": false,
+          "quote": "2tsp each garlic powder, onion powder, paprika",
+          "found_in": "description"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "a bit",
+          "optional": false,
+          "quote": "add a bit of oil to the pan on medium heat",
+          "found_in": "speech"
+        },
+        {
+          "name": "light mayonnaise",
+          "amount": 10,
+          "unit": "g",
+          "note": "per muffin; optional",
+          "optional": true,
+          "quote": "optionally you could add 10 G of light mayonnaise as the base on every muffin",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Add eggs, gochujang, cottage cheese, and black pepper to a blender and blend on high for about 30 seconds until frothy; no salt is needed because the gochujang already has salt in it.",
+        "Distribute the egg mixture equally into 2 containers (12x18 cm or 5x7 inch) and bake in a preheated oven at 200°C or 400°F for 17-20 minutes.",
+        "In a bowl, combine the ground meat with salt, garlic powder, onion powder, paprika, and black pepper; mix until combined, then form 8 balls of 75 g each.",
+        "Open 8 English muffins and place them inside up on a baking sheet. When the eggs are done, remove them from the oven, place the muffins at the very top of the oven, and broil for 2 minutes to get color.",
+        "Optionally add 10 g light mayonnaise as the base on every muffin.",
+        "Cut the egg mixture into 8 equal-sized rectangles and place them on top of the muffins. Add 1 slice of American cheese to every egg muffin.",
+        "Add a bit of oil to a pan on medium heat. Press 4 meatballs flat and fry for 2 minutes, then flip, close the lid, and fry for another 2 minutes. Remove the meat and place it on top of the muffins. Repeat with the other 4 meatballs.",
+        "Let the 8 muffins cool down for about 10 minutes, then place 4 into a zip lock bag with a little space between each other. Store in the fridge for 3-5 days or in the freezer for up to months.",
+        "To defrost, place 1 McMuffin directly from the freezer on a plate and microwave at medium to medium-low heat for 5 minutes until ready."
+      ]
+    }
+  ]
+}
