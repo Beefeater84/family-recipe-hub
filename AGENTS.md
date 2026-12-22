@@ -47,3 +47,10 @@ Later, in the same app: weekly menu, shopping list.
   they are the evidence for the chosen extraction process.
 - Task state and next steps live in GitHub issues (Project #6), not here.
 - Rules for writing docs: `doc/AGENTS.md`.
+
+## Deploying
+
+Merging into `main` deploys: Cloudflare Workers Builds runs `npm run deploy`,
+which stops if the types or tests fail. Do not deploy unmerged code to the
+owner's copy. After a deploy: `npm run smoke -- <address>`.
+Setup, manual deploy and rollback: `doc/deploy.md`.
