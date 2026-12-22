@@ -31,6 +31,13 @@ Later, in the same app: weekly menu, shopping list.
 
 ## Where things are
 
+- `src/extract/`: link → recipe (ADR 0002). Uses only `fetch`, no platform code.
+  `src/worker.ts` is the HTTP entry point on Cloudflare Workers.
+- `test/`: tests without network. Run `npm test` and `npm run typecheck`.
+  After changing the model or the prompt also run the 19 links:
+  `doc/research/tests/scripts/run-module.mjs`.
+- Secrets: copy `.env.example` to `.env` for `npm run dev`;
+  on Cloudflare use `wrangler secret put`.
 - `doc/adr/`: decisions. Read them before changing anything they cover.
   ADR 0001 is the recipe format, the contract between all parts.
 - `doc/research/`: research and tests; start with its `README.md`.

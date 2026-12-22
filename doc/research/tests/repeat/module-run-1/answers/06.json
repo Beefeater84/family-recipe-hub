@@ -1,0 +1,229 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=2SlvFIUMijM"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "2SlvFIUMijM-1",
+      "language": "ru",
+      "title": "Домашняя крошка-картошка",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Картофель для запекания",
+          "amount": 4,
+          "unit": "шт",
+          "note": null,
+          "optional": false,
+          "quote": "Картофель для запекания 4 шт",
+          "found_in": "description"
+        },
+        {
+          "name": "Сыр тертый",
+          "amount": 200,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Сыр тертый 200 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Шампиньоны",
+          "amount": 200,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Шампиньоны 200 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Сливочное масло",
+          "amount": 40,
+          "unit": "г",
+          "note": "для жарки грибов",
+          "optional": false,
+          "quote": "Сливочное масло 40 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Сливки 33%",
+          "amount": 120,
+          "unit": "мл",
+          "note": "для соуса",
+          "optional": false,
+          "quote": "Сливки 33% 120 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Растительное масло",
+          "amount": 40,
+          "unit": "мл",
+          "note": null,
+          "optional": false,
+          "quote": "Растительное масло 40 мл",
+          "found_in": "description"
+        },
+        {
+          "name": "Горчица дижонская",
+          "amount": 2,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "Горчица дижонская 2 ч л",
+          "found_in": "description"
+        },
+        {
+          "name": "Зеленый лук",
+          "amount": 10,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Зеленый лук 10 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "Соль/перец по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Перец",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "Соль/перец по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Картофель хорошо помыть щеточкой, не снимать кожицу. Разогреть духовку до 180 °C.",
+        "Запекать картофель 20–25 минут до готовности.",
+        "В запеченном картофеле сделать выемку, вынуть часть мякоти.",
+        "Шампиньоны нарезать мелким кубиком.",
+        "Разогреть сковороду, добавить сливочное масло и обжарить шампиньоны.",
+        "Смешать сливки с горчицей, добавить к грибам, добавить вынутую картофельную мякоть и проварить 2–3 минуты.",
+        "Добавить зеленый лук, посолить и поперчить по вкусу.",
+        "Наполнить картофель начинкой, посыпать тертым сыром.",
+        "Запекать при 220 °C с верхним грилем до золотистой корочки, около 10 минут."
+      ]
+    },
+    {
+      "id": "2SlvFIUMijM-2",
+      "language": "ru",
+      "title": "Латте с куркумой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Молоко банановое",
+          "amount": 1,
+          "unit": "л",
+          "note": null,
+          "optional": false,
+          "quote": "Молоко банановое 1 л",
+          "found_in": "description"
+        },
+        {
+          "name": "Имбирь",
+          "amount": 35,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Имбирь 35 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Корица молотая",
+          "amount": 1,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Корица молотая 1 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Корица палочки",
+          "amount": 2,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Корица палочки 2 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Кардамон",
+          "amount": 2,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Кардамон 2 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Бадьян",
+          "amount": 2,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Бадьян 2 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Куркума",
+          "amount": 5,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Куркума 5 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Гвоздика",
+          "amount": 1,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "Гвоздика 1 гр",
+          "found_in": "description"
+        },
+        {
+          "name": "Мед",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": true,
+          "quote": "Мед/сахар по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "Сахар",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": true,
+          "quote": "Мед/сахар по вкусу",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Имбирь почистить, помыть и нарезать тонкими полосками.",
+        "В кастрюлю влить банановое молоко, добавить имбирь, палочку корицы, гвоздику, бадьян и кардамон.",
+        "Поставить на средний огонь и нагревать, чтобы молоко не убежало.",
+        "Добавлять куркуму равномерно и по чуть-чуть, чтобы не было комочков, и помешивать.",
+        "Когда молоко начнет менять цвет на желтоватый, добавить мёд или сахар по вкусу.",
+        "Довести до первых пузырей, выключить плиту и дать настояться 5–10–15 минут.",
+        "Процедить через сито или френч-пресс и разлить по стаканам.",
+        "Сверху добавить молотую корицу и звездочку бадьяна для аромата и эстетики."
+      ]
+    }
+  ]
+}

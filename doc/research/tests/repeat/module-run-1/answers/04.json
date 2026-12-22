@@ -1,0 +1,106 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=cSgYoTTDUMk"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "cSgYoTTDUMk-1",
+      "language": "ru",
+      "title": "Салат с селёдкой",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Греческий йогурт",
+          "amount": 2,
+          "unit": "ст. л.",
+          "note": null,
+          "optional": false,
+          "quote": "Греческий йогурт — 2 ст. л.",
+          "found_in": "description"
+        },
+        {
+          "name": "Лёгкий майонез",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "Лёгкий майонез — немного",
+          "found_in": "description"
+        },
+        {
+          "name": "Зернистая горчица",
+          "amount": 1,
+          "unit": "ч. л.",
+          "note": null,
+          "optional": false,
+          "quote": "Зернистая горчица — 1 ч. л.",
+          "found_in": "description"
+        },
+        {
+          "name": "Варёные яйца",
+          "amount": 2,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "Варёные яйца — 2 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Варёный картофель",
+          "amount": 2,
+          "unit": "шт.",
+          "note": null,
+          "optional": false,
+          "quote": "Варёный картофель — 2 шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Маринованные огурцы",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Маринованные огурцы",
+          "found_in": "description"
+        },
+        {
+          "name": "Красный лук",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Красный лук",
+          "found_in": "description"
+        },
+        {
+          "name": "Филе сельди",
+          "amount": null,
+          "unit": null,
+          "note": "обычное, в вакуумной упаковке (не в масле)",
+          "optional": false,
+          "quote": "Филе сельди — обычное, в вакуумной упаковке (не в масле)",
+          "found_in": "description"
+        },
+        {
+          "name": "Свежая зелень",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Свежая зелень",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Смешать йогурт, майонез и горчицу.",
+        "Добавить нарезанные яйца, картофель, огурцы и красный лук.",
+        "Вилкой слегка размять яйца с картошкой, потом хорошо перемешать.",
+        "Сельдь нарезать, выложить сверху и посыпать зеленью."
+      ]
+    }
+  ]
+}
