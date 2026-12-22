@@ -1,0 +1,9 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "family-recipe-hub",
+  "main": "src/worker.ts",
+  "compatibility_date": "2026-12-01",
+  "observability": { "enabled": true },
+  // Set with `wrangler secret put <NAME>`; for local runs put them into .env
+  "secrets": { "required": ["OPENROUTER_API_KEY", "ACCESS_TOKEN"] }
+}

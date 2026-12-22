@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=ITPOSriLjtM"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "ITPOSriLjtM-1",
+      "language": "en",
+      "title": "How to keep your stir-fry chicken tender and juicy",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "chicken thighs",
+          "amount": 2,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Two thighs use about 100 mil of water.",
+          "found_in": "speech"
+        },
+        {
+          "name": "water",
+          "amount": 100,
+          "unit": "ml",
+          "note": "about",
+          "optional": false,
+          "quote": "Two thighs use about 100 mil of water.",
+          "found_in": "speech"
+        },
+        {
+          "name": "soy sauce",
+          "amount": 2,
+          "unit": "tablespoon",
+          "note": null,
+          "optional": false,
+          "quote": "And then two tablespoon of soy sauce",
+          "found_in": "speech"
+        },
+        {
+          "name": "sugar",
+          "amount": null,
+          "unit": null,
+          "note": "a little bit",
+          "optional": false,
+          "quote": "A little bit of a sugar for balancing",
+          "found_in": "speech"
+        },
+        {
+          "name": "white pepper",
+          "amount": null,
+          "unit": null,
+          "note": "some",
+          "optional": false,
+          "quote": "and some white pepper for the umami",
+          "found_in": "speech"
+        },
+        {
+          "name": "egg white",
+          "amount": 0.5,
+          "unit": null,
+          "note": "half an egg white",
+          "optional": false,
+          "quote": "And then half an egg white.",
+          "found_in": "speech"
+        },
+        {
+          "name": "cornflour",
+          "amount": 10,
+          "unit": "g",
+          "note": "about",
+          "optional": false,
+          "quote": "And finally, about 10 grams cornflour.",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "some, on top of the marinade, to stop the oxidation",
+          "optional": false,
+          "quote": "just some oil on top to stop the oxidation",
+          "found_in": "speech"
+        },
+        {
+          "name": "oil",
+          "amount": null,
+          "unit": null,
+          "note": "for frying the chicken",
+          "optional": false,
+          "quote": "Heat up the oil and fry the chicken.",
+          "found_in": "speech"
+        },
+        {
+          "name": "vegetables",
+          "amount": null,
+          "unit": null,
+          "note": "all the vegetables",
+          "optional": false,
+          "quote": "we add all the vegetables in",
+          "found_in": "speech"
+        },
+        {
+          "name": "seasoning",
+          "amount": null,
+          "unit": null,
+          "note": "any style you like",
+          "optional": false,
+          "quote": "for seasoning, any style you like",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "Tenderize the chicken by breaking up the tissues.",
+        "Cut it into the shape that you would like.",
+        "Add a bit of water to rehydrate the chicken — two thighs use about 100 ml of water.",
+        "Add two tablespoons of soy sauce for color and a bit of seasoning, a little bit of sugar for balancing and some white pepper for the umami.",
+        "Add half an egg white and start to massage.",
+        "Add about 10 grams of cornflour.",
+        "To finish off, put some oil on top to stop the oxidation.",
+        "Heat up the oil and fry the chicken.",
+        "Now the chicken is crispy, add all the vegetables in.",
+        "For seasoning, use any style you like."
+      ]
+    }
+  ]
+}

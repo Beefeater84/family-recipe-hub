@@ -1,0 +1,134 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=yhWOg2u6Oi4"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "yhWOg2u6Oi4-1",
+      "language": "ru",
+      "title": "Домашний кебаб",
+      "servings": null,
+      "time_minutes": null,
+      "ingredients": [
+        {
+          "name": "Нежирный говяжий фарш",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Нежирный говяжий фарш",
+          "found_in": "description"
+        },
+        {
+          "name": "Лук",
+          "amount": 0.5,
+          "unit": "шт.",
+          "note": "в фарш",
+          "optional": false,
+          "quote": "Лук — ½ шт.",
+          "found_in": "description"
+        },
+        {
+          "name": "Красный сладкий перец",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Красный сладкий перец",
+          "found_in": "description"
+        },
+        {
+          "name": "Зелень",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Зелень",
+          "found_in": "description"
+        },
+        {
+          "name": "Приправы",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Приправы, соль, перец",
+          "found_in": "description"
+        },
+        {
+          "name": "Соль",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Приправы, соль, перец",
+          "found_in": "description"
+        },
+        {
+          "name": "Перец",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Приправы, соль, перец",
+          "found_in": "description"
+        },
+        {
+          "name": "Лаваш или тортилья",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Лаваш или тортилья",
+          "found_in": "description"
+        },
+        {
+          "name": "Кетчуп",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Кетчуп, горчица",
+          "found_in": "description"
+        },
+        {
+          "name": "Горчица",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Кетчуп, горчица",
+          "found_in": "description"
+        },
+        {
+          "name": "Лук",
+          "amount": null,
+          "unit": null,
+          "note": "для начинки",
+          "optional": false,
+          "quote": "положить пару полосок фарша, лук и помидоры",
+          "found_in": "description"
+        },
+        {
+          "name": "Помидоры",
+          "amount": null,
+          "unit": null,
+          "note": "для начинки",
+          "optional": false,
+          "quote": "положить пару полосок фарша, лук и помидоры",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "В фарш добавить мелко порубленные лук и перец, зелень, приправы, соль и перец. Перемешать.",
+        "Выложить фарш на пергамент, разровнять и разделить на полоски.",
+        "Запекать в аэрогриле 15 минут.",
+        "Тортилью смазать кетчупом и горчицей, положить пару полосок фарша, лук и помидоры.",
+        "Свернуть и обжарить на сковороде до румяной корочки."
+      ]
+    }
+  ]
+}
