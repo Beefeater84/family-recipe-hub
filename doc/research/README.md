@@ -9,7 +9,7 @@
 ## Документы
 
 1. [Extraction](extraction.md): как извлекать рецепты
-2. [Storage](storage.md): где и как их хранить
+2. [Storage](storage.md): где и как их хранить, [Platforms](platforms.md): где работает копия семьи
 3. [Recipe links](tests/recipe-links.md): на каких ссылках проверяем извлечение, эталоны в [expected](tests/expected/)
 4. [Output format](tests/output-format.md): что получаем на выходе и как сравниваем
 5. [Results](tests/results.md): что показало сравнение инструментов
