@@ -20,6 +20,16 @@ function check(name, ok, details = '') {
 const stranger = await send({});
 check('refuses a request without the token', stranger.status === 401, `HTTP ${stranger.status}`);
 
+const listTools = headers => fetch(`${address}/mcp`, {
+  method: 'POST', signal: AbortSignal.timeout(30_000),
+  headers: { 'Content-Type': 'application/json', Accept: 'application/json, text/event-stream', ...headers },
+  body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' }),
+});
+const mcpStranger = await listTools({});
+check('MCP refuses a request without the token', mcpStranger.status === 401, `HTTP ${mcpStranger.status}`);
+const mcp = await listTools({ Authorization: `Bearer ${token}` });
+check('MCP lists its tools', mcp.status === 200 && (await mcp.text()).includes('extract_recipe'), `HTTP ${mcp.status}`);
+
 const started = Date.now();
 const response = await send({ Authorization: `Bearer ${token}` });
 const body = await response.json().catch(() => ({}));
