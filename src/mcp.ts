@@ -1,13 +1,24 @@
-// MCP entry point: lets an assistant (Claude, Codex) turn a link into a recipe from the chat.
+// MCP entry point: lets an assistant (Claude, Codex) turn a link into a recipe and read the saved ones.
 // The caller checks the access token before calling serveMcp.
 import { createMcpHandler, McpServer } from '@modelcontextprotocol/server';
 import { z } from 'zod';
 import { UnsupportedLinkError } from './extract/index.ts';
 import type { Extraction } from './recipe.ts';
+import type { RecipeSummary, SavedRecipe } from './store.ts';
+
+export interface Actions {
+  extract(url: string): Promise<Extraction>;
+  list(): Promise<RecipeSummary[]>;
+  get(id: string): Promise<SavedRecipe | null>;
+}
 
 const text = (value: string, isError = false) => ({ content: [{ type: 'text' as const, text: value }], isError });
 
-export function serveMcp(request: Request, extract: (url: string) => Promise<Extraction>): Promise<Response> {
+// One short line per recipe: the whole collection has to fit into the chat.
+const line = ({ id, title, ingredients }: RecipeSummary) =>
+  [id, title, ingredients.join(', ')].map(part => part.replace(/\s+/g, ' ')).join(' | ');
+
+export function serveMcp(request: Request, { extract, list, get }: Actions): Promise<Response> {
   const handler = createMcpHandler(() => {
     const server = new McpServer({ name: 'family-recipe-hub', version: '1.0.0' });
     server.registerTool('extract_recipe', {
@@ -28,6 +39,36 @@ export function serveMcp(request: Request, extract: (url: string) => Promise<Ext
         if (error instanceof UnsupportedLinkError) return text(error.message, true);
         console.error(error);
         return text('Extraction failed', true);
+      }
+    });
+    server.registerTool('list_recipes', {
+      title: 'List saved recipes',
+      description: 'Lists all recipes saved by the family, newest first, one per line: id | title | ingredients. '
+        + 'There is no search: read the list and pick what fits. Recipes are in different languages, '
+        + 'so match by meaning ("chicken thighs" and "куриная грудка" are both chicken). Use get_recipe for amounts and steps.',
+      annotations: { readOnlyHint: true, openWorldHint: false },
+    }, async () => {
+      try {
+        const recipes = await list();
+        return text(recipes.length ? recipes.map(line).join('\n') : 'No recipes are saved yet');
+      } catch (error) {
+        console.error('Could not read the database', error);
+        return text('Could not read the saved recipes', true);
+      }
+    });
+    server.registerTool('get_recipe', {
+      title: 'Get a saved recipe',
+      description: 'Returns one saved recipe as JSON: ingredients with amounts, steps and the source link. '
+        + 'A null amount means the source does not state it: do not invent one.',
+      inputSchema: z.object({ id: z.string().describe('Recipe id from list_recipes') }),
+      annotations: { readOnlyHint: true, openWorldHint: false },
+    }, async ({ id }) => {
+      try {
+        const saved = await get(id);
+        return saved ? text(JSON.stringify(saved)) : text('No such recipe. Take the id from list_recipes', true);
+      } catch (error) {
+        console.error('Could not read the database', error);
+        return text('Could not read the saved recipes', true);
       }
     });
     return server;

@@ -29,7 +29,7 @@ const listTools = headers => fetch(`${address}/mcp`, {
 const mcpStranger = await listTools({});
 check('MCP refuses a request without the token', mcpStranger.status === 401, `HTTP ${mcpStranger.status}`);
 const mcp = await listTools({ Authorization: `Bearer ${token}` });
-check('MCP lists its tools', mcp.status === 200 && (await mcp.text()).includes('extract_recipe'), `HTTP ${mcp.status}`);
+check('MCP lists its tools', mcp.status === 200 && (await mcp.text()).includes('list_recipes'), `HTTP ${mcp.status}`);
 
 const started = Date.now();
 const response = await send({ Authorization: `Bearer ${token}` });
@@ -39,3 +39,11 @@ check('the recipe is in the database', body.saved === true);
 check('returns a recipe', response.status === 200 && body.status === 'ok' && recipe?.ingredients.length > 0,
   recipe ? `"${recipe.title}", ${recipe.ingredients.length} ingredients, ${Math.round((Date.now() - started) / 1000)} s`
     : `HTTP ${response.status} ${body.error ?? body.status ?? ''}`);
+
+const read = path => fetch(address + path, { headers: { Authorization: `Bearer ${token}` }, signal: AbortSignal.timeout(30_000) });
+const list = await read('/recipes');
+const { recipes = [] } = await list.json().catch(() => ({}));
+check('lists the saved recipes', recipes.some(item => item.id === recipe?.id), `HTTP ${list.status}, ${recipes.length} recipes`);
+const one = await read(`/recipes/${recipe?.id}`);
+const saved = await one.json().catch(() => ({}));
+check('opens a saved recipe', saved.recipe?.ingredients.length === recipe?.ingredients.length, `HTTP ${one.status}`);
