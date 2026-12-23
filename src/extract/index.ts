@@ -10,6 +10,8 @@ export { UnsupportedLinkError } from './link.ts';
 
 const MODEL = 'deepseek/deepseek-v4.1-flash';
 const MIN_PAGE_CHARS = 300;
+// Every TikTok page that was read has this heading, even when the video has no speech.
+const TIKTOK_PAGE = /^## Transcript\b/m;
 const PAGE_ATTEMPTS = 2;
 const PAGE_TIMEOUT_MS = 60_000;
 const RECIPE_ATTEMPTS = 3;
@@ -46,6 +48,11 @@ export async function extractRecipe(input: string, apiKey: string): Promise<Extr
   }
 }
 
+// A TikTok page may be very short and still complete, so its length says nothing.
+function isPageRead(link: VideoLink, content: string): boolean {
+  return link.platform === 'tiktok' ? TIKTOK_PAGE.test(content) : content.length > MIN_PAGE_CHARS;
+}
+
 /** Step 1: description and transcript. An empty text means that no engine could read the page. */
 export async function readPage(link: VideoLink, apiKey: string): Promise<Answer<string>> {
   const engines: FetchEngine[] = link.platform === 'tiktok' ? ['firecrawl'] : ['exa', 'firecrawl'];
@@ -56,7 +63,7 @@ export async function readPage(link: VideoLink, apiKey: string): Promise<Answer<
       try {
         const page = await webFetch(link.target, engine, apiKey, PAGE_TIMEOUT_MS);
         cost += page.cost;
-        if (page.value.content.length > MIN_PAGE_CHARS) return { value: page.value.content, cost };
+        if (isPageRead(link, page.value.content)) return { value: page.value.content, cost };
         if (page.value.called) break; // the engine has nothing for this page: go to the next one
       } catch (error) {
         if (!(error instanceof OpenRouterError) || !error.retryable) throw error;

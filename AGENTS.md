@@ -33,8 +33,10 @@ Later, in the same app: weekly menu, shopping list.
 
 - `src/extract/`: link → recipe (ADR 0002). Uses only `fetch`, no platform code.
   `src/worker.ts` is the HTTP entry point on Cloudflare Workers.
+- `src/mcp.ts`: the `/mcp` address for assistants, same access token.
+  How to connect: `doc/mcp.md`.
 - `test/`: tests without network. Run `npm test` and `npm run typecheck`.
-  After changing the model or the prompt also run the 19 links:
+  After changing the model or the prompt also run all the test links:
   `doc/research/tests/scripts/run-module.mjs`.
 - Secrets: copy `.env.example` to `.env` for `npm run dev`;
   on Cloudflare use `wrangler secret put`.

@@ -228,5 +228,17 @@
   "tries": [
    "firecrawl:completed 5s"
   ]
+ },
+ {
+  "n": "20",
+  "link": "https://vm.tiktok.com/ZN8V3Lejr/",
+  "target": "https://www.tiktok.com/@cheese_bombs_/video/7719565135358070038",
+  "engine": "firecrawl",
+  "chars": 310,
+  "hasTranscript": true,
+  "cost": 0.0025763,
+  "tries": [
+   "firecrawl:completed 26s"
+  ]
  }
 ]

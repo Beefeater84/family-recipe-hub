@@ -1,7 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { extractRecipe } from '../src/extract/index.ts';
-import { answer, mockFetch, noCall, page, PAGE, RECIPE } from './helpers.ts';
+import { answer, mockFetch, noCall, page, PAGE, RECIPE, TIKTOK_PAGE } from './helpers.ts';
 
 const URL_ = 'https://youtu.be/rs20Q91W6XE';
 const engine = (call: { body: any }) => call.body.tools?.[0].parameters.engine ?? 'model';
@@ -24,9 +24,23 @@ test('Exa without content falls back to Firecrawl', async t => {
 });
 
 test('TikTok goes straight to Firecrawl; a skipped tool call is repeated', async t => {
-  const calls = mockFetch(t, (call, i) => i === 0 ? noCall() : engine(call) === 'firecrawl' ? page(PAGE) : answer(RECIPE));
+  const calls = mockFetch(t, (call, i) => i === 0 ? noCall() : engine(call) === 'firecrawl' ? page(TIKTOK_PAGE) : answer(RECIPE));
   await extractRecipe('https://www.tiktok.com/@a/video/1', 'key');
   assert.deepEqual(calls.map(engine), ['firecrawl', 'firecrawl', 'model']);
+});
+
+test('a short TikTok page without speech is read: no recipe, not an error', async t => {
+  assert.ok(TIKTOK_PAGE.length < 300);
+  const calls = mockFetch(t, call => engine(call) === 'firecrawl' ? page(TIKTOK_PAGE) : answer({ status: 'no_recipe', recipes: [] }));
+  const { result } = await extractRecipe('https://www.tiktok.com/@a/video/1', 'key');
+  assert.deepEqual([result.status, result.recipes], ['no_recipe', []]);
+  assert.deepEqual(calls.map(engine), ['firecrawl', 'model']);
+});
+
+test('a long TikTok page without the transcript heading is an error', async t => {
+  const calls = mockFetch(t, () => page('Log in to TikTok. '.repeat(50)));
+  assert.equal((await extractRecipe('https://www.tiktok.com/@a/video/1', 'key')).result.status, 'error');
+  assert.deepEqual(calls.map(engine), ['firecrawl']);
 });
 
 test('nothing on the page', async t => {

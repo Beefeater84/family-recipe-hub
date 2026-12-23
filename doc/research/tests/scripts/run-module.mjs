@@ -1,4 +1,4 @@
-// Runs the real extraction module (src/extract) on all 19 links with a fresh fetch, then compares
+// Runs the real extraction module (src/extract) on all test links with a fresh fetch, then compares
 // the answers with expected/. Writes <outDir>/sources and <outDir>/answers, as in repeat/.
 // Run from the repo root:
 //   node --env-file=.env doc/research/tests/scripts/run-module.mjs doc/research/tests/repeat/<name>

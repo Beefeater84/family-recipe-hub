@@ -5,7 +5,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { path, SOURCES } from './lib.mjs';
+import { path, linksOf, SOURCES } from './lib.mjs';
 import { toks, norm, matchIngr } from './compare.mjs';
 
 // time and temperature: "180°", "25–30 минут", "1 час", "10 min", "200 degrees"
@@ -19,8 +19,7 @@ const stepSim = (a, b) => { const A = new Set(toks(a)), B = new Set(toks(b)); if
 export function steps(dir, detail = false, sources = SOURCES) {
   const T = { measExp: 0, measKept: 0, measInvented: 0, stepsExp: 0, stepsCovered: 0, orderBroken: 0, recipes: 0 };
   const details = [];
-  for (let i = 1; i <= 19; i++) {
-    const n = String(i).padStart(2, '0');
+  for (const n of linksOf(dir)) {
     const e = JSON.parse(readFileSync(path('expected', `${n}.json`), 'utf8'));
     const srcText = JSON.parse(readFileSync(resolve(sources, `${n}.json`), "utf8")).content;
     const srcMeasures = new Set(measures(srcText));
