@@ -1,9 +1,10 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { extractRecipe } from '../src/extract/index.ts';
+import { extractRecipe as extractLink, findVideo } from '../src/extract/index.ts';
 import { answer, mockFetch, noCall, page, PAGE, RECIPE, TIKTOK_PAGE } from './helpers.ts';
 
 const URL_ = 'https://youtu.be/rs20Q91W6XE';
+const extractRecipe = async (url: string, key: string) => extractLink(await findVideo(url), key);
 const engine = (call: { body: any }) => call.body.tools?.[0].parameters.engine ?? 'model';
 
 test('page, then recipe', async t => {

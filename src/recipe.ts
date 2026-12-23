@@ -27,5 +27,7 @@ export interface Extraction {
   schema_version: typeof SCHEMA_VERSION;
   source: { type: 'url' | 'text' | 'image'; value: string };
   status: 'ok' | 'no_recipe' | 'error';
+  /** Set by the app, not by the extraction: whether the recipes are in the database. */
+  saved?: boolean;
   recipes: Recipe[];
 }

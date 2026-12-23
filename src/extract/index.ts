@@ -6,7 +6,7 @@ import { normalizeAnswer } from './normalize.ts';
 import { chatJson, OpenRouterError, webFetch, type Answer, type FetchEngine } from './openrouter.ts';
 import { RECIPE_PROMPT } from './prompt.ts';
 
-export { UnsupportedLinkError } from './link.ts';
+export { UnsupportedLinkError, type VideoLink } from './link.ts';
 
 const MODEL = 'deepseek/deepseek-v4.1-flash';
 const MIN_PAGE_CHARS = 300;
@@ -27,8 +27,9 @@ export interface ExtractionRun {
 }
 
 /** Throws UnsupportedLinkError for a link that is not a YouTube or TikTok video. */
-export async function extractRecipe(input: string, apiKey: string): Promise<ExtractionRun> {
-  const link = await resolveLink(input, AbortSignal.timeout(REDIRECT_TIMEOUT_MS));
+export const findVideo = (input: string): Promise<VideoLink> => resolveLink(input, AbortSignal.timeout(REDIRECT_TIMEOUT_MS));
+
+export async function extractRecipe(link: VideoLink, apiKey: string): Promise<ExtractionRun> {
   let cost = 0;
   const finish = (status: Extraction['status'], recipes: Extraction['recipes'], error?: string): ExtractionRun => ({
     result: { schema_version: SCHEMA_VERSION, source: { type: 'url', value: link.canonical }, status, recipes },

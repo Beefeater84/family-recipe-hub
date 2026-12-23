@@ -1,11 +1,11 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/worker.ts';
-import { answer, mockFetch, page, PAGE, RECIPE } from './helpers.ts';
+import { answer, mockFetch, page, PAGE, RECIPE, testDatabase } from './helpers.ts';
 
-const env = { OPENROUTER_API_KEY: 'key', ACCESS_TOKEN: 'secret' };
 const LINK = 'https://youtu.be/rs20Q91W6XE';
 
+// A new database for every request: these tests are about extraction, not about saved recipes.
 const send = (method: string, params: unknown = {}, token: string | null = 'secret') => worker.fetch(new Request('https://app.test/mcp', {
   method: 'POST',
   headers: {
@@ -13,7 +13,7 @@ const send = (method: string, params: unknown = {}, token: string | null = 'secr
     ...(token === null ? {} : { Authorization: `Bearer ${token}` }),
   },
   body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }),
-}), env);
+}), { OPENROUTER_API_KEY: 'key', ACCESS_TOKEN: 'secret', DB: testDatabase() });
 const callTool = (url: string, token?: string | null) => send('tools/call', { name: 'extract_recipe', arguments: { url } }, token);
 
 /** The answer comes as a stream of events; the result is in the "data:" line. */

@@ -1,4 +1,6 @@
 import type { TestContext } from 'node:test';
+import { DatabaseSync } from 'node:sqlite';
+import type { Database, Statement } from '../src/store.ts';
 
 export interface Call { url: string; body: any }
 
@@ -11,6 +13,29 @@ export function mockFetch(t: TestContext, handler: (call: Call, index: number) =
     return handler(call, calls.length - 1);
   });
   return calls;
+}
+
+/** The D1 API on top of SQLite in memory: the same SQL runs for real. */
+export function testDatabase(): Database & { sqlite: DatabaseSync } {
+  const sqlite = new DatabaseSync(':memory:');
+  const statement = (sql: string, values: (string | number | null)[] = []): Statement => ({
+    bind: (...next) => statement(sql, next),
+    all: async <T>() => ({ results: sqlite.prepare(sql).all(...values) as T[] }),
+  });
+  return {
+    sqlite,
+    prepare: sql => statement(sql),
+    async batch(statements) {
+      sqlite.exec('BEGIN');
+      try {
+        await Promise.all(statements.map(item => item.all()));
+        sqlite.exec('COMMIT');
+      } catch (error) {
+        sqlite.exec('ROLLBACK');
+        throw error;
+      }
+    },
+  };
 }
 
 export const redirect = (location: string) => new Response(null, { status: 301, headers: { location } });
