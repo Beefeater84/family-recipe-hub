@@ -25,11 +25,12 @@ export function testDatabase(): Database & { sqlite: DatabaseSync } {
   return {
     sqlite,
     prepare: sql => statement(sql),
-    async batch(statements) {
+    async batch<T>(statements: Statement[]) {
       sqlite.exec('BEGIN');
       try {
-        await Promise.all(statements.map(item => item.all()));
+        const results = await Promise.all(statements.map(item => item.all<T>()));
         sqlite.exec('COMMIT');
+        return results;
       } catch (error) {
         sqlite.exec('ROLLBACK');
         throw error;

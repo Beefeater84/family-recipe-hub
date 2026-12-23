@@ -47,3 +47,13 @@ check('lists the saved recipes', recipes.some(item => item.id === recipe?.id), `
 const one = await read(`/recipes/${recipe?.id}`);
 const saved = await one.json().catch(() => ({}));
 check('opens a saved recipe', saved.recipe?.ingredients.length === recipe?.ingredients.length, `HTTP ${one.status}`);
+
+const exported = await read('/export');
+const file = await exported.text();
+check('exports the collection', exported.status === 200 && file.includes(recipe?.id), `HTTP ${exported.status}, ${file.length} characters`);
+// Everything in the file is already saved, so this changes nothing.
+const imported = await fetch(`${address}/import`, {
+  method: 'POST', headers: { Authorization: `Bearer ${token}` }, body: file, signal: AbortSignal.timeout(30_000),
+});
+const { added, skipped } = await imported.json().catch(() => ({}));
+check('imports it back without duplicates', added === 0 && skipped > 0, `HTTP ${imported.status}, added ${added}, skipped ${skipped}`);

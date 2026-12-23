@@ -35,6 +35,7 @@ Later, in the same app: weekly menu, shopping list.
   `src/worker.ts` is the HTTP entry point on Cloudflare Workers.
 - `src/store.ts`: saves and reads recipes in Cloudflare D1 (ADR 0003). To change the schema,
   add a migration to the end of the list; never edit a released one.
+- `src/transfer.ts`: export and import of the whole collection.
 - `src/mcp.ts`: the `/mcp` address for assistants, same access token.
   How to connect: `doc/mcp.md`. The HTTP API for apps: `doc/api.md`.
 - `test/`: tests without network. Run `npm test` and `npm run typecheck`.
