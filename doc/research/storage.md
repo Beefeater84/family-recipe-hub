@@ -22,7 +22,7 @@
 
 | Вариант | Тип | Рецепты | Фото | Если не пользоваться | Карта |
 |---|---|---|---|---|---|
-| [Cloudflare D1](https://developers.cloudflare.com/d1/platform/pricing/) | SQLite | 5 ГБ | Отдельно, в R2 | Не проверено | Не проверено |
+| [Cloudflare D1](https://developers.cloudflare.com/d1/platform/pricing/) | SQLite | [500 МБ на базу](https://developers.cloudflare.com/d1/platform/limits/), 5 ГБ на аккаунт | Отдельно, в R2 | Остановка в документации не описана | Не проверено |
 | [Turso](https://turso.tech/pricing) | SQLite | 5 ГБ | Отдельно | Документация противоречива: [архив через 10 дней](https://docs.turso.tech/api-reference/groups/unarchive) или [всегда доступна](https://turso.tech/blog/turso-cloud-debuts-the-new-developer-plan) | Не нужна |
 | [Supabase](https://supabase.com/pricing) | PostgreSQL | 500 МБ | 1 ГБ в комплекте | **Останавливается через неделю** | Не указано |
 | [Neon](https://neon.com/pricing) | PostgreSQL | 1 ГБ | 5 ГБ в комплекте | Не проверено | Не нужна |
