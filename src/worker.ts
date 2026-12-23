@@ -1,12 +1,14 @@
 // HTTP entry point. Both addresses need the access token and return the ADR 0001 format:
 // POST /extract {"url": "..."} for apps, /mcp for assistants (src/mcp.ts).
-import { extractRecipe, UnsupportedLinkError } from './extract/index.ts';
+import { extractRecipe, findVideo, UnsupportedLinkError } from './extract/index.ts';
 import { serveMcp } from './mcp.ts';
 import type { Extraction } from './recipe.ts';
+import { findSaved, save, type Database } from './store.ts';
 
 export interface Env {
   OPENROUTER_API_KEY: string;
   ACCESS_TOKEN: string;
+  DB: Database;
 }
 
 const fail = (status: number, message: string) => Response.json({ error: message }, { status });
@@ -21,11 +23,33 @@ async function sameToken(given: string, expected: string): Promise<boolean> {
   return difference === 0;
 }
 
+// A broken database must not cost the family the recipe: it is still extracted and returned, with "saved": false.
 async function extract(url: string, env: Env): Promise<Extraction> {
   const started = Date.now();
-  const { result, cost, error } = await extractRecipe(url, env.OPENROUTER_API_KEY);
+  const link = await findVideo(url);
+  // One video has many addresses, so a repeated link is recognised by the video ID.
+  const sourceKey = `${link.platform}:${link.id}`;
+  try {
+    const known = await findSaved(env.DB, sourceKey);
+    if (known) {
+      console.log(JSON.stringify({ source: known.source.value, status: 'already_saved', recipes: known.recipes.length }));
+      return known;
+    }
+  } catch (error) {
+    console.error('Could not read the database', error);
+  }
+  const { result, cost, error } = await extractRecipe(link, env.OPENROUTER_API_KEY);
+  if (result.status === 'ok') {
+    try {
+      await save(env.DB, sourceKey, result);
+      result.saved = true;
+    } catch (error) {
+      console.error('Could not save the recipe', error);
+      result.saved = false;
+    }
+  }
   console.log(JSON.stringify({ source: result.source.value, status: result.status,
-    recipes: result.recipes.length, cost, ms: Date.now() - started, error }));
+    recipes: result.recipes.length, saved: result.saved, cost, ms: Date.now() - started, error }));
   return result;
 }
 

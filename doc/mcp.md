@@ -2,7 +2,8 @@
 
 After this you can drop a YouTube or TikTok link into a chat with Claude or
 Codex and ask for the recipe. The assistant calls the `extract_recipe` tool
-of your own copy of the app.
+of your own copy of the app. The recipe is also saved to your family
+database; a link that is already saved returns at once and costs nothing.
 
 You need two things:
 

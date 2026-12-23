@@ -1,4 +1,5 @@
-// Checks a deployed copy: it refuses strangers and turns one short video into a recipe (about $0.002).
+// Checks a deployed copy: it refuses strangers and returns the recipe of one short video.
+// The first run extracts and saves it (about $0.002), later runs get the saved one for free.
 // Run: npm run smoke -- https://<name>.<subdomain>.workers.dev
 // Takes ACCESS_TOKEN from .env.
 const address = process.argv[2]?.replace(/\/+$/, '');
@@ -34,6 +35,7 @@ const started = Date.now();
 const response = await send({ Authorization: `Bearer ${token}` });
 const body = await response.json().catch(() => ({}));
 const recipe = body.recipes?.[0];
+check('the recipe is in the database', body.saved === true);
 check('returns a recipe', response.status === 200 && body.status === 'ok' && recipe?.ingredients.length > 0,
   recipe ? `"${recipe.title}", ${recipe.ingredients.length} ingredients, ${Math.round((Date.now() - started) / 1000)} s`
     : `HTTP ${response.status} ${body.error ?? body.status ?? ''}`);

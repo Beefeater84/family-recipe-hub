@@ -12,12 +12,13 @@ export function serveMcp(request: Request, extract: (url: string) => Promise<Ext
     const server = new McpServer({ name: 'family-recipe-hub', version: '1.0.0' });
     server.registerTool('extract_recipe', {
       title: 'Extract a recipe',
-      description: 'Extracts the recipe from a YouTube or TikTok video link: ingredients with amounts, and steps. '
+      description: 'Extracts the recipe from a YouTube or TikTok video link (ingredients with amounts, and steps) and saves it to the family collection. '
         + 'Returns JSON. "recipes" may hold several recipes; it is empty when "status" is "no_recipe". '
+        + 'If "saved" is false, the recipe was extracted but not saved: tell the user. '
         + 'A null amount means the source does not state it: do not invent one. '
-        + 'Usually takes 10-20 seconds, sometimes a few minutes. Every call costs money, so do not repeat it for the same link.',
+        + 'Usually takes 10-20 seconds, sometimes a few minutes. A link that is already saved returns at once and costs nothing.',
       inputSchema: z.object({ url: z.string().describe('Link to a YouTube or TikTok video') }),
-      annotations: { readOnlyHint: true, openWorldHint: true },
+      annotations: { readOnlyHint: false, destructiveHint: false, idempotentHint: true, openWorldHint: true },
     }, async ({ url }) => {
       try {
         const result = await extract(url);

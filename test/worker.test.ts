@@ -1,9 +1,9 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/worker.ts';
-import { answer, mockFetch, page, PAGE, RECIPE } from './helpers.ts';
+import { answer, mockFetch, page, PAGE, RECIPE, testDatabase } from './helpers.ts';
 
-const env = { OPENROUTER_API_KEY: 'key', ACCESS_TOKEN: 'secret' };
+const env = { OPENROUTER_API_KEY: 'key', ACCESS_TOKEN: 'secret', DB: testDatabase() };
 const send = (body: unknown, token: string | null = 'secret', settings = env) => worker.fetch(new Request('https://app.test/extract', {
   method: 'POST', body: JSON.stringify(body), headers: token === null ? {} : { Authorization: `Bearer ${token}` },
 }), settings);

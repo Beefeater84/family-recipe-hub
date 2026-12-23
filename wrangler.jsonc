@@ -3,6 +3,9 @@
   "name": "family-recipe-hub",
   "main": "src/worker.ts",
   "compatibility_date": "2026-12-01",
+  // Without a name or an ID on purpose: every family has its own database.
+  // The first deploy creates it, later ones keep the one already connected (doc/deploy.md).
+  "d1_databases": [{ "binding": "DB" }],
   "observability": { "enabled": true },
   // Set with `wrangler secret put <NAME>`; for local runs put them into .env
   "secrets": { "required": ["OPENROUTER_API_KEY", "ACCESS_TOKEN"] }
