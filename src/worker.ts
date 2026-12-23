@@ -4,6 +4,7 @@ import { extractRecipe, findVideo, UnsupportedLinkError } from './extract/index.
 import { serveMcp } from './mcp.ts';
 import type { Extraction } from './recipe.ts';
 import { findSaved, getRecipe, listRecipes, save, type Database } from './store.ts';
+import { exportRecipes, importRecipes, ImportFileError } from './transfer.ts';
 
 export interface Env {
   OPENROUTER_API_KEY: string;
@@ -57,9 +58,10 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(request.url);
     const recipeId = pathname.match(/^\/recipes\/([\w-]+)$/)?.[1];
-    const isRead = pathname === '/recipes' || recipeId !== undefined;
-    if (!isRead && pathname !== '/extract' && pathname !== '/mcp') return fail(404, 'Not found');
-    if (pathname === '/extract' && request.method !== 'POST') return fail(405, 'Use POST');
+    const isRead = pathname === '/recipes' || pathname === '/export' || recipeId !== undefined;
+    const isWrite = pathname === '/extract' || pathname === '/import';
+    if (!isRead && !isWrite && pathname !== '/mcp') return fail(404, 'Not found');
+    if (isWrite && request.method !== 'POST') return fail(405, 'Use POST');
     if (isRead && request.method !== 'GET') return fail(405, 'Use GET');
     // Without a token anyone could spend the family's OpenRouter credits.
     if (!env.ACCESS_TOKEN || !env.OPENROUTER_API_KEY) return fail(500, 'ACCESS_TOKEN or OPENROUTER_API_KEY is not set');
@@ -74,6 +76,12 @@ export default {
 
     if (isRead) {
       try {
+        if (pathname === '/export') {
+          return new Response(await exportRecipes(env.DB), { headers: {
+            'Content-Type': 'application/json',
+            'Content-Disposition': `attachment; filename="recipes-${new Date().toISOString().slice(0, 10)}.json"`,
+          } });
+        }
         if (!recipeId) return Response.json({ recipes: await listRecipes(env.DB) });
         const saved = await getRecipe(env.DB, recipeId);
         return saved ? Response.json(saved) : fail(404, 'No such recipe');
@@ -84,6 +92,15 @@ export default {
     }
 
     const body = await request.json().catch(() => null) as { url?: unknown } | null;
+    if (pathname === '/import') {
+      try {
+        return Response.json(await importRecipes(env.DB, body));
+      } catch (error) {
+        if (error instanceof ImportFileError) return fail(400, error.message);
+        console.error('Could not import', error);
+        return fail(502, 'Could not write to the database');
+      }
+    }
     if (typeof body?.url !== 'string') return fail(400, 'Send JSON: {"url": "https://..."}');
     try {
       return Response.json(await extract(body.url, env));

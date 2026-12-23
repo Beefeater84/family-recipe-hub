@@ -9,7 +9,7 @@ export interface Statement {
 export interface Database {
   prepare(sql: string): Statement;
   /** Runs all statements in one transaction. */
-  batch(statements: Statement[]): Promise<unknown>;
+  batch<T>(statements: Statement[]): Promise<{ results: T[] }[]>;
 }
 
 // Applied in order, once each. Only add to the end: released entries are already applied in other families' copies.
@@ -122,4 +122,42 @@ export async function getRecipe(db: Database, id: string): Promise<SavedRecipe |
     created_at: row.created_at,
     recipe: JSON.parse(row.recipe) as Recipe,
   } : null;
+}
+
+export interface StoredRecipe extends Pick<Extraction, 'schema_version' | 'source'> {
+  /** Without it a repeated link would not be recognised after an import. */
+  source_key: string | null;
+  created_at: string;
+  /** JSON text, exactly as stored. */
+  recipe: string;
+}
+
+/** Everything that is stored, oldest first: for the export. */
+export async function readAll(db: Database): Promise<StoredRecipe[]> {
+  await migrate(db);
+  const { results } = await db.prepare(
+    'SELECT schema_version, source_key, source_type, source_value, created_at, recipe FROM recipes ORDER BY created_at, rowid',
+  ).all<Row & Pick<StoredRecipe, 'source_key' | 'created_at'>>();
+  return results.map(({ schema_version, source_key, source_type, source_value, created_at, recipe }) =>
+    ({ schema_version, source_key, source: { type: source_type, value: source_value }, created_at, recipe }));
+}
+
+const ADD_AT_ONCE = 100;
+
+/** Adds checked recipes and returns how many were new. A recipe with a known ID is left as it is. */
+export async function addAll(db: Database, entries: object[]): Promise<number> {
+  await migrate(db);
+  // A free Worker may send 50 queries per request, so one query adds many recipes.
+  const statements: Statement[] = [];
+  for (let i = 0; i < entries.length; i += ADD_AT_ONCE) {
+    statements.push(db.prepare(
+      `INSERT OR IGNORE INTO recipes (id, source_key, source_type, source_value, schema_version, language, title, recipe, created_at)
+       SELECT value ->> '$.recipe.id', value ->> '$.source_key', value ->> '$.source.type', value ->> '$.source.value', value ->> '$.schema_version',
+         value ->> '$.recipe.language', value ->> '$.recipe.title', value -> '$.recipe', value ->> '$.created_at'
+       FROM json_each(?) WHERE true RETURNING id`,
+    ).bind(JSON.stringify(entries.slice(i, i + ADD_AT_ONCE))));
+  }
+  if (!statements.length) return 0;
+  const results = await db.batch<{ id: string }>(statements);
+  return results.reduce((sum, { results: added }) => sum + added.length, 0);
 }
