@@ -1,13 +1,13 @@
 # Скрипты теста
 
-Повторяют тест OpenRouter из [Results](../results.md#openrouter-без-своего-сервера) на 19 ссылках из [Recipe links](../recipe-links.md). Нужен Node.js 20+ и ключ OpenRouter в файле `.env` в корне репозитория (`OPENROUTER_API_KEY=…`). Запускать из корня репозитория.
+Повторяют тест OpenRouter из [Results](../results.md#openrouter-без-своего-сервера) на ссылках из [Recipe links](../recipe-links.md). В ролике 20 рецепта нет: он проверяет, что ответ `no_recipe`, а не ошибка и не выдумка. Прогоны, сделанные до добавления ссылки, сравниваются без неё. Нужен Node.js 20+ и ключ OpenRouter в файле `.env` в корне репозитория (`OPENROUTER_API_KEY=…`). Запускать из корня репозитория.
 
 | Скрипт | Что делает | Ключ |
 |---|---|---|
 | `fetch-sources.mjs` | Шаг 1: достаёт описание и речь каждого ролика через `web_fetch` и кладёт в [sources](../sources/). Готовые файлы не трогает: чтобы скачать заново, удалите файл | нужен |
 | `assemble.mjs` | Шаг 2: собирает рецепты одной моделью из `sources`, пишет ответы и `_run.json` (цена и время), затем сравнивает с эталоном | нужен |
 | `run-module.mjs` | Оба шага через настоящий модуль [src/extract](../../../../src/extract/) на свежей загрузке, затем сравнение с эталоном. Нужен Node.js 24+. Папку с готовым прогоном не перезаписывает | нужен |
-| `compare.mjs` | Сравнивает ингредиенты в папке с ответами с [expected](../expected/) | не нужен |
+| `compare.mjs` | Сравнивает статус, число рецептов и ингредиенты в папке с ответами с [expected](../expected/) | не нужен |
 | `steps.mjs` | Сравнивает шаги с эталоном: покрытие, порядок, время и температура | не нужен |
 | `stability.mjs` | Сравнивает несколько полных прогонов между собой, по каждой ссылке показывает, что изменилось | не нужен |
 | `coverage.mjs` | Проверяет, что в `sources` есть все цитаты эталона | не нужен |
@@ -19,7 +19,7 @@ node --env-file=.env doc/research/tests/scripts/assemble.mjs deepseek/deepseek-v
 node --env-file=.env doc/research/tests/scripts/assemble.mjs <модель> <папка> <файл с инструкцией>
 ```
 
-Инструкция по умолчанию: [results/openrouter-deepseek-v4/prompt.md](../results/openrouter-deepseek-v4/prompt.md), первая версия: [results/openrouter-deepseek/prompt.md](../results/openrouter-deepseek/prompt.md). Запрос ждёт ответ не дольше 120 с и повторяется, всего до 3 попыток. Своя инструкция оформляется так же: markdown-файл, текст в блоке `` ```text ``. Папка с ответами перезаписывается. Прогон 19 ссылок на DeepSeek стоит около $0.05.
+Инструкция по умолчанию: [results/openrouter-deepseek-v4/prompt.md](../results/openrouter-deepseek-v4/prompt.md), первая версия: [results/openrouter-deepseek/prompt.md](../results/openrouter-deepseek/prompt.md). Запрос ждёт ответ не дольше 120 с и повторяется, всего до 3 попыток. Своя инструкция оформляется так же: markdown-файл, текст в блоке `` ```text ``. Папка с ответами перезаписывается. Прогон всех ссылок на DeepSeek стоит около $0.05.
 
 Сравнить готовые ответы без запросов к OpenRouter:
 
@@ -43,7 +43,7 @@ node doc/research/tests/scripts/stability.mjs doc/research/tests/sources,doc/res
 Тот же тест через настоящий модуль, около $0.06:
 
 ```sh
-node --env-file=.env doc/research/tests/scripts/run-module.mjs doc/research/tests/repeat/module-run-2
+node --env-file=.env doc/research/tests/scripts/run-module.mjs doc/research/tests/repeat/module-run-3
 ```
 
 `--detail` показывает по каждой ссылке, что пропущено, где количество не совпало, что повторено и что лишнее.

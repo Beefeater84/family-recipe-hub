@@ -1,4 +1,4 @@
-// Compare model answers with expected/: recipe count, ingredients found/missed, amounts, duplicates,
+// Compare model answers with expected/: status, recipe count, ingredients found/missed, amounts, duplicates,
 // ranges written as a number, quotes found in the source. Works without an API key.
 // Run from the repo root: node doc/research/tests/scripts/compare.mjs <outDir> [--detail]
 // The script undercounts: it does not recognise some names in another case or in English.
@@ -6,7 +6,7 @@
 import { readFileSync } from 'node:fs';
 import { resolve, basename } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { path, SOURCES } from './lib.mjs';
+import { path, linksOf, SOURCES } from './lib.mjs';
 
 const EN = { rice: 'рис', egg: 'яйц', eggs: 'яйц', avocado: 'авокад', mayonnaise: 'майонез', teriyaki: 'терияк', nori: 'нори',
   chicken: 'кур', fillet: 'филе', breast: 'грудк', onion: 'лук', gherkins: 'корнишон', gherkin: 'корнишон', pickles: 'корнишон', beans: 'фасол', bean: 'фасол',
@@ -44,11 +44,10 @@ export function matchIngr(E, O) {
 export function compare(dir, detail = false, sources = SOURCES) {
   const T = { recipesExp: 0, ingExp: 0, found: 0, amtExp: 0, amtOk: 0, amtWrong: 0, amtInvented: 0, range: 0, dup: 0, extra: 0, quotes: 0, quotesInSrc: 0 };
   const lines = [];
-  for (let i = 1; i <= 19; i++) {
-    const n = String(i).padStart(2, '0');
+  for (const n of linksOf(dir)) {
     const e = JSON.parse(readFileSync(path('expected', `${n}.json`), 'utf8'));
     const src = norm(JSON.parse(readFileSync(resolve(sources, `${n}.json`), 'utf8')).content);
-    let o; try { o = JSON.parse(readFileSync(resolve(dir, `${n}.json`), 'utf8')); } catch { o = { recipes: [] }; }
+    let o; try { o = JSON.parse(readFileSync(resolve(dir, `${n}.json`), 'utf8')); } catch { o = { status: 'missing', recipes: [] }; }
     const ER = e.recipes, OR = o.recipes || [];
     T.recipesExp += ER.length;
     // pair expected and output recipes by the number of matched ingredients
@@ -56,7 +55,7 @@ export function compare(dir, detail = false, sources = SOURCES) {
     rp.sort((x, y) => y[0] - x[0]);
     const ua = new Set(), ub = new Set(), pairs = [];
     for (const [, a, b] of rp) if (!ua.has(a) && !ub.has(b)) { ua.add(a); ub.add(b); pairs.push([a, b]); }
-    const L = { n, rec: `${OR.length}/${ER.length}`, found: 0, exp: 0, missed: [], wrong: [], invented: [], range: [], dup: [], extra: [], badQuotes: [] };
+    const L = { n, rec: `${OR.length}/${ER.length}`, status: o.status, ok: o.status === e.status && OR.length === ER.length, expStatus: e.status, found: 0, exp: 0, missed: [], wrong: [], invented: [], range: [], dup: [], extra: [], badQuotes: [] };
     for (let a = 0; a < ER.length; a++) {
       const pb = pairs.find(p => p[0] === a);
       const E = ER[a].ingredients, O = pb ? (OR[pb[1]].ingredients || []) : [];
@@ -79,12 +78,13 @@ export function compare(dir, detail = false, sources = SOURCES) {
     T.ingExp += L.exp; T.found += L.found; T.amtWrong += L.wrong.length; T.amtInvented += L.invented.length; T.range += L.range.length; T.dup += L.dup.length; T.extra += L.extra.length;
     lines.push(L);
   }
-  const linksOk = lines.filter(l => l.rec.split('/')[0] === l.rec.split('/')[1]).length;
-  const summary = `${basename(dir).padEnd(22)} recipes ${linksOk}/19 links ok | found ${T.found}/${T.ingExp} | amounts ok ${T.amtOk}/${T.amtExp} wrong ${T.amtWrong} | range→number ${T.range} | invented amt ${T.amtInvented} | dups ${T.dup} | extra ${T.extra} | quotes in source ${T.quotesInSrc}/${T.quotes}`;
+  const linksOk = lines.filter(l => l.ok).length;
+  const summary = `${basename(dir).padEnd(22)} recipes ${linksOk}/${lines.length} links ok | found ${T.found}/${T.ingExp} | amounts ok ${T.amtOk}/${T.amtExp} wrong ${T.amtWrong} | range→number ${T.range} | invented amt ${T.amtInvented} | dups ${T.dup} | extra ${T.extra} | quotes in source ${T.quotesInSrc}/${T.quotes}`;
   const details = [];
   if (detail) for (const l of lines) {
     const parts = ['missed', 'wrong', 'invented', 'range', 'dup', 'extra'].filter(k => l[k].length).map(k => `   ${k}: ${l[k].join(' ; ')}`);
-    if (parts.length || l.rec.split('/')[0] !== l.rec.split('/')[1]) details.push(`${l.n} recipes ${l.rec} found ${l.found}/${l.exp}\n${parts.join('\n')}`);
+    if (l.status !== l.expStatus) parts.unshift(`   status: ${l.status}, expected ${l.expStatus}`);
+    if (parts.length || !l.ok) details.push(`${l.n} recipes ${l.rec} found ${l.found}/${l.exp}\n${parts.join('\n')}`);
   }
   return { summary, details, totals: { ...T, linksOk }, lines };
 }

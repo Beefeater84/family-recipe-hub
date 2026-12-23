@@ -32,6 +32,9 @@ async function resolveTikTok(url) {
   return (r.headers.get('location') || url).split('?')[0];
 }
 
+// The same rule as in src/extract/index.ts: a TikTok page may be short and still complete.
+const isRead = (res, isTikTok) => res.status === 'completed' && (isTikTok ? /^## Transcript\b/m.test(res.content) : res.content.length > 300);
+
 const log = [];
 for (let i = 0; i < links.length; i++) {
   const n = String(i + 1).padStart(2, '0');
@@ -45,9 +48,9 @@ for (let i = 0; i < links.length; i++) {
     let res = await webFetch(target, engine);
     if (res.status === 'no_call' && res.http === 200) res = await webFetch(target, engine); // model skipped the tool: retry once
     tries.push(res);
-    if (res.status === 'completed' && res.content.length > 300) break;
+    if (isRead(res, isTikTok)) break;
   }
-  const best = tries.find(t => t.status === 'completed' && t.content.length > 300);
+  const best = tries.find(t => isRead(t, isTikTok));
   const entry = { n, link, target, engine: best?.engine ?? null, chars: best?.content.length ?? 0,
     hasTranscript: /transcript/i.test(best?.content ?? ''), cost: tries.reduce((s, t) => s + t.cost, 0),
     tries: tries.map(t => `${t.engine}:${t.status}${t.error ? ' (' + t.error + ')' : ''} ${t.sec}s`) };

@@ -1,12 +1,19 @@
 // Shared paths and helpers for the test scripts.
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 
 export const TESTS = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 export const path = (...p) => resolve(TESTS, ...p);
 export const readJson = p => JSON.parse(readFileSync(p, 'utf8'));
-export const NS = Array.from({ length: 19 }, (_, i) => String(i + 1).padStart(2, '0'));
+const numbers = dir => readdirSync(dir).map(f => f.match(/^(\d+)\.json$/)?.[1]).filter(Boolean).sort();
+export const NS = numbers(path('expected'));
+// Links are only ever added at the end, so a run covers every link up to its last answer.
+// Older runs are compared on the links that existed then; a gap in the middle counts as a failure.
+export function linksOf(answersDir) {
+  const last = numbers(answersDir).at(-1) ?? '';
+  return NS.filter(n => n <= last);
+}
 
 export function apiKey() {
   const key = process.env.OPENROUTER_API_KEY;

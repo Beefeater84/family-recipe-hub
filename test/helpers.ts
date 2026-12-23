@@ -21,6 +21,7 @@ export const answer = (value: unknown) =>
   Response.json({ choices: [{ message: { content: typeof value === 'string' ? value : JSON.stringify(value) } }], usage: { cost: 0.002 } });
 
 export const PAGE = 'Description and transcript. '.repeat(20);
+export const TIKTOK_PAGE = '# Easy in 10 minutes #food\n\n**@a** · 11s\n\n## Transcript\n\n_No speech was transcribed for this video._';
 export const RECIPE = {
   status: 'ok',
   recipes: [{ language: 'ru', title: 'Торт', servings: null, time_minutes: null, steps: ['Смешать'],

@@ -28,13 +28,14 @@ for (const d of data) {
 
 console.log('\n## Links that differ between runs\n');
 for (const [i, n] of NS.entries()) {
+  if (data.some(d => !d.c.lines[i])) continue; // an older run did not have this link
   const row = data.map(d => {
     const l = d.c.lines[i], f = d.log.find(e => e.n === n);
-    return { fetch: `${f.engine ?? 'FAILED'}${f.hasTranscript ? '' : ' no-transcript'}`, rec: l.rec, found: `${l.found}/${l.exp}`,
+    return { fetch: `${f.engine ?? 'FAILED'}${f.hasTranscript ? '' : ' no-transcript'}`, rec: l.rec, status: l.status, found: `${l.found}/${l.exp}`,
       wrong: l.wrong.length, dup: l.dup.length, missed: l.missed.join(', ') };
   });
   const same = k => row.every(r => r[k] === row[0][k]);
-  if (['fetch', 'rec', 'found', 'wrong', 'dup'].every(same)) continue;
+  if (['fetch', 'status', 'rec', 'found', 'wrong', 'dup'].every(same)) continue;
   console.log(`${n}`);
-  row.forEach((r, j) => console.log(`   ${data[j].name}: fetch ${r.fetch} | recipes ${r.rec} | found ${r.found} | wrong amt ${r.wrong} | dups ${r.dup}${r.missed ? ' | missed: ' + r.missed : ''}`));
+  row.forEach((r, j) => console.log(`   ${data[j].name}: fetch ${r.fetch} | ${r.status} | recipes ${r.rec} | found ${r.found} | wrong amt ${r.wrong} | dups ${r.dup}${r.missed ? ' | missed: ' + r.missed : ''}`));
 }
