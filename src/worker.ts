@@ -1,9 +1,9 @@
-// HTTP entry point. Both addresses need the access token and return the ADR 0001 format:
-// POST /extract {"url": "..."} for apps, /mcp for assistants (src/mcp.ts).
+// HTTP entry point for apps (doc/api.md) and, at /mcp, for assistants (src/mcp.ts).
+// Every address needs the access token. Recipes are in the ADR 0001 format.
 import { extractRecipe, findVideo, UnsupportedLinkError } from './extract/index.ts';
 import { serveMcp } from './mcp.ts';
 import type { Extraction } from './recipe.ts';
-import { findSaved, save, type Database } from './store.ts';
+import { findSaved, getRecipe, listRecipes, save, type Database } from './store.ts';
 
 export interface Env {
   OPENROUTER_API_KEY: string;
@@ -56,14 +56,32 @@ async function extract(url: string, env: Env): Promise<Extraction> {
 export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const { pathname } = new URL(request.url);
-    if (pathname !== '/extract' && pathname !== '/mcp') return fail(404, 'Not found');
+    const recipeId = pathname.match(/^\/recipes\/([\w-]+)$/)?.[1];
+    const isRead = pathname === '/recipes' || recipeId !== undefined;
+    if (!isRead && pathname !== '/extract' && pathname !== '/mcp') return fail(404, 'Not found');
     if (pathname === '/extract' && request.method !== 'POST') return fail(405, 'Use POST');
+    if (isRead && request.method !== 'GET') return fail(405, 'Use GET');
     // Without a token anyone could spend the family's OpenRouter credits.
     if (!env.ACCESS_TOKEN || !env.OPENROUTER_API_KEY) return fail(500, 'ACCESS_TOKEN or OPENROUTER_API_KEY is not set');
     const token = request.headers.get('Authorization')?.match(/^Bearer (.+)$/)?.[1] ?? '';
     if (!await sameToken(token, env.ACCESS_TOKEN)) return fail(401, 'Wrong or missing token');
 
-    if (pathname === '/mcp') return serveMcp(request, url => extract(url, env));
+    if (pathname === '/mcp') return serveMcp(request, {
+      extract: url => extract(url, env),
+      list: () => listRecipes(env.DB),
+      get: id => getRecipe(env.DB, id),
+    });
+
+    if (isRead) {
+      try {
+        if (!recipeId) return Response.json({ recipes: await listRecipes(env.DB) });
+        const saved = await getRecipe(env.DB, recipeId);
+        return saved ? Response.json(saved) : fail(404, 'No such recipe');
+      } catch (error) {
+        console.error('Could not read the database', error);
+        return fail(502, 'Could not read the database');
+      }
+    }
 
     const body = await request.json().catch(() => null) as { url?: unknown } | null;
     if (typeof body?.url !== 'string') return fail(400, 'Send JSON: {"url": "https://..."}');

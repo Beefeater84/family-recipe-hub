@@ -1,8 +1,9 @@
 # Connect an assistant (MCP)
 
 After this you can drop a YouTube or TikTok link into a chat with Claude or
-Codex and ask for the recipe. The assistant calls the `extract_recipe` tool
-of your own copy of the app. The recipe is also saved to your family
+Codex and ask for the recipe, or ask about the saved ones: "What do we have
+with chicken?" The assistant uses the tools of your own copy of the app:
+`extract_recipe`, `list_recipes` and `get_recipe`. The recipe is also saved to your family
 database; a link that is already saved returns at once and costs nothing.
 
 You need two things:

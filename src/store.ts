@@ -1,4 +1,4 @@
-// Saves recipes in the family database (Cloudflare D1). The schema and the reasons for it: doc/adr/0003-recipe-storage.md.
+// Saves and reads recipes in the family database (Cloudflare D1). The schema and the reasons for it: doc/adr/0003-recipe-storage.md.
 import type { Extraction, Recipe } from './recipe.ts';
 
 /** The part of the D1 API used here, so that tests can run on plain SQLite. */
@@ -80,4 +80,46 @@ export async function save(db: Database, sourceKey: string, { schema_version, so
      SELECT ?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9
      WHERE NOT EXISTS (SELECT 1 FROM recipes WHERE source_key = ?2 AND created_at <> ?9)`,
   ).bind(recipe.id, sourceKey, source.type, source.value, schema_version, recipe.language, recipe.title, JSON.stringify(recipe), savedAt)));
+}
+
+/** One line of the list: enough to choose a recipe or to search on the phone. */
+export interface RecipeSummary {
+  id: string;
+  title: string;
+  language: string;
+  /** Names only. */
+  ingredients: string[];
+  source: Extraction['source'];
+  created_at: string;
+}
+
+/** The whole collection, newest first. A family has a few hundred recipes, so there are no pages and no search (ADR 0003). */
+export async function listRecipes(db: Database): Promise<RecipeSummary[]> {
+  await migrate(db);
+  // SQLite picks the names out: parsing every recipe here would spend the 10 ms of CPU a free Worker has.
+  const { results } = await db.prepare(
+    `SELECT id, title, language, source_type, source_value, created_at,
+       (SELECT json_group_array(json_extract(value, '$.name')) FROM json_each(recipe, '$.ingredients')) AS ingredients
+     FROM recipes ORDER BY created_at DESC, rowid`,
+  ).all<Omit<RecipeSummary, 'ingredients' | 'source'> & Pick<Row, 'source_type' | 'source_value'> & { ingredients: string }>();
+  return results.map(({ id, title, language, source_type, source_value, created_at, ingredients }) =>
+    ({ id, title, language, ingredients: JSON.parse(ingredients) as string[], source: { type: source_type, value: source_value }, created_at }));
+}
+
+export interface SavedRecipe extends Pick<Extraction, 'schema_version' | 'source'> {
+  created_at: string;
+  recipe: Recipe;
+}
+
+export async function getRecipe(db: Database, id: string): Promise<SavedRecipe | null> {
+  await migrate(db);
+  const { results } = await db.prepare('SELECT source_type, source_value, schema_version, recipe, created_at FROM recipes WHERE id = ?')
+    .bind(id).all<Row & { created_at: string }>();
+  const row = results[0];
+  return row ? {
+    schema_version: row.schema_version,
+    source: { type: row.source_type, value: row.source_value },
+    created_at: row.created_at,
+    recipe: JSON.parse(row.recipe) as Recipe,
+  } : null;
 }

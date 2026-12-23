@@ -1,19 +1,20 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import worker from '../src/worker.ts';
+import { save, type Database } from '../src/store.ts';
 import { answer, mockFetch, page, PAGE, RECIPE, testDatabase } from './helpers.ts';
 
 const LINK = 'https://youtu.be/rs20Q91W6XE';
 
 // A new database for every request: these tests are about extraction, not about saved recipes.
-const send = (method: string, params: unknown = {}, token: string | null = 'secret') => worker.fetch(new Request('https://app.test/mcp', {
+const send = (method: string, params: unknown = {}, token: string | null = 'secret', DB: Database = testDatabase()) => worker.fetch(new Request('https://app.test/mcp', {
   method: 'POST',
   headers: {
     'Content-Type': 'application/json', Accept: 'application/json, text/event-stream',
     ...(token === null ? {} : { Authorization: `Bearer ${token}` }),
   },
   body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params }),
-}), { OPENROUTER_API_KEY: 'key', ACCESS_TOKEN: 'secret', DB: testDatabase() });
+}), { OPENROUTER_API_KEY: 'key', ACCESS_TOKEN: 'secret', DB });
 const callTool = (url: string, token?: string | null) => send('tools/call', { name: 'extract_recipe', arguments: { url } }, token);
 
 /** The answer comes as a stream of events; the result is in the "data:" line. */
@@ -29,7 +30,7 @@ test('a client connects and sees the tool', async () => {
     { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'test', version: '1' } }));
   assert.equal(hello.serverInfo.name, 'family-recipe-hub');
   const { tools } = await result(await send('tools/list'));
-  assert.deepEqual(tools.map((tool: any) => tool.name), ['extract_recipe']);
+  assert.deepEqual(tools.map((tool: any) => tool.name), ['extract_recipe', 'list_recipes', 'get_recipe']);
   assert.deepEqual(tools[0].inputSchema.required, ['url']);
 });
 
@@ -70,4 +71,15 @@ test('the stream opens before the recipe is ready', async t => {
   assert.match(response.headers.get('content-type') ?? '', /text\/event-stream/);
   release();
   assert.ok(!(await result(response)).isError);
+});
+
+test('the assistant reads the saved recipes', async () => {
+  const db = testDatabase();
+  const call = async (name: string, args = {}) => result(await send('tools/call', { name, arguments: args }, 'secret', db));
+  assert.match((await call('list_recipes')).content[0].text, /No recipes/);
+  await save(db, 'youtube:x', { schema_version: 1, source: { type: 'url', value: 'https://youtu.be/x' }, status: 'ok',
+    recipes: [{ ...RECIPE.recipes[0]!, id: 'x-1', title: 'Торт\nпростой' } as any] });
+  assert.equal((await call('list_recipes')).content[0].text, 'x-1 | Торт простой | мука');
+  assert.equal(JSON.parse((await call('get_recipe', { id: 'x-1' })).content[0].text).recipe.ingredients[0].amount, 200);
+  assert.equal((await call('get_recipe', { id: 'nope' })).isError, true);
 });
