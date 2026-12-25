@@ -4,3 +4,6 @@
 
 node_modules/
 .wrangler/
+
+# Personal notes of the owner: never commit
+private/
