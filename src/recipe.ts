@@ -3,7 +3,8 @@ export const SCHEMA_VERSION = 1;
 
 export type FoundIn = 'description' | 'speech' | 'frame' | 'text' | 'image';
 
-export type Meal = 'breakfast' | 'lunch' | 'dinner' | 'snack' | 'dessert';
+export const MEALS = ['breakfast', 'lunch', 'dinner', 'snack', 'dessert'] as const;
+export type Meal = typeof MEALS[number];
 
 export interface Ingredient {
   name: string;

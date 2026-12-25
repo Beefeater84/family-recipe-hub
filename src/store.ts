@@ -87,6 +87,8 @@ export interface RecipeSummary {
   id: string;
   title: string;
   language: string;
+  /** Empty: not known. */
+  meals: string[];
   /** Names only. */
   ingredients: string[];
   source: Extraction['source'];
@@ -99,11 +101,12 @@ export async function listRecipes(db: Database): Promise<RecipeSummary[]> {
   // SQLite picks the names out: parsing every recipe here would spend the 10 ms of CPU a free Worker has.
   const { results } = await db.prepare(
     `SELECT id, title, language, source_type, source_value, created_at,
-       (SELECT json_group_array(json_extract(value, '$.name')) FROM json_each(recipe, '$.ingredients')) AS ingredients
+       (SELECT json_group_array(json_extract(value, '$.name')) FROM json_each(recipe, '$.ingredients')) AS ingredients,
+       (SELECT json_group_array(value) FROM json_each(recipe, '$.meals') WHERE type = 'text') AS meals
      FROM recipes ORDER BY created_at DESC, rowid`,
-  ).all<Omit<RecipeSummary, 'ingredients' | 'source'> & Pick<Row, 'source_type' | 'source_value'> & { ingredients: string }>();
-  return results.map(({ id, title, language, source_type, source_value, created_at, ingredients }) =>
-    ({ id, title, language, ingredients: JSON.parse(ingredients) as string[], source: { type: source_type, value: source_value }, created_at }));
+  ).all<Omit<RecipeSummary, 'ingredients' | 'meals' | 'source'> & Pick<Row, 'source_type' | 'source_value'> & { ingredients: string; meals: string }>();
+  return results.map(({ id, title, language, source_type, source_value, created_at, ingredients, meals }) =>
+    ({ id, title, language, meals: JSON.parse(meals) as string[], ingredients: JSON.parse(ingredients) as string[], source: { type: source_type, value: source_value }, created_at }));
 }
 
 export interface SavedRecipe extends Pick<Extraction, 'schema_version' | 'source'> {

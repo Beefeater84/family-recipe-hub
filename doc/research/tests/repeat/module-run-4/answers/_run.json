@@ -1,0 +1,187 @@
+{
+  "total_cost": 0.069,
+  "max_sec": 141,
+  "items": [
+    {
+      "n": "01",
+      "status": "ok",
+      "recipes": 2,
+      "sec": 29,
+      "fetch_sec": 3,
+      "chars": 2300,
+      "cost": 0.00292187
+    },
+    {
+      "n": "02",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 10,
+      "fetch_sec": 3,
+      "chars": 1566,
+      "cost": 0.0017396
+    },
+    {
+      "n": "03",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 14,
+      "fetch_sec": 4,
+      "chars": 1514,
+      "cost": 0.00192464
+    },
+    {
+      "n": "04",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 11,
+      "fetch_sec": 3,
+      "chars": 1839,
+      "cost": 0.002504726
+    },
+    {
+      "n": "05",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 22,
+      "fetch_sec": 4,
+      "chars": 9715,
+      "cost": 0.007712975
+    },
+    {
+      "n": "06",
+      "status": "ok",
+      "recipes": 2,
+      "sec": 141,
+      "fetch_sec": 6,
+      "chars": 10912,
+      "cost": 0.0053944100000000005
+    },
+    {
+      "n": "07",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 14,
+      "fetch_sec": 6,
+      "chars": 1112,
+      "cost": 0.00158183
+    },
+    {
+      "n": "08",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 26,
+      "fetch_sec": 5,
+      "chars": 1262,
+      "cost": 0.005931215
+    },
+    {
+      "n": "09",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 12,
+      "fetch_sec": 1,
+      "chars": 7594,
+      "cost": 0.00208076
+    },
+    {
+      "n": "10",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 10,
+      "fetch_sec": 1,
+      "chars": 2130,
+      "cost": 0.00177871
+    },
+    {
+      "n": "11",
+      "status": "ok",
+      "recipes": 5,
+      "sec": 19,
+      "fetch_sec": 1,
+      "chars": 5025,
+      "cost": 0.008091781
+    },
+    {
+      "n": "12",
+      "status": "ok",
+      "recipes": 3,
+      "sec": 15,
+      "fetch_sec": 1,
+      "chars": 2960,
+      "cost": 0.003816738
+    },
+    {
+      "n": "13",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 6,
+      "fetch_sec": 1,
+      "chars": 2050,
+      "cost": 0.0025390079999999997
+    },
+    {
+      "n": "14",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 12,
+      "fetch_sec": 1,
+      "chars": 2472,
+      "cost": 0.00424887
+    },
+    {
+      "n": "15",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 12,
+      "fetch_sec": 6,
+      "chars": 1652,
+      "cost": 0.00317161
+    },
+    {
+      "n": "16",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 15,
+      "fetch_sec": 5,
+      "chars": 2541,
+      "cost": 0.00339582
+    },
+    {
+      "n": "17",
+      "status": "error",
+      "recipes": 0,
+      "sec": 10,
+      "fetch_sec": null,
+      "chars": 0,
+      "cost": 0,
+      "error": "Error: /responses: HTTP 502 Model call failed: upstream returned 502"
+    },
+    {
+      "n": "18",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 16,
+      "fetch_sec": 5,
+      "chars": 791,
+      "cost": 0.0032448932
+    },
+    {
+      "n": "19",
+      "status": "ok",
+      "recipes": 1,
+      "sec": 10,
+      "fetch_sec": 5,
+      "chars": 1566,
+      "cost": 0.00425678
+    },
+    {
+      "n": "20",
+      "status": "no_recipe",
+      "recipes": 0,
+      "sec": 9,
+      "fetch_sec": 9,
+      "chars": 310,
+      "cost": 0.0026369780000000003
+    }
+  ]
+}

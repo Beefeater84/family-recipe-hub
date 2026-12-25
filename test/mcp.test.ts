@@ -79,7 +79,10 @@ test('the assistant reads the saved recipes', async () => {
   assert.match((await call('list_recipes')).content[0].text, /No recipes/);
   await save(db, 'youtube:x', { schema_version: 1, source: { type: 'url', value: 'https://youtu.be/x' }, status: 'ok',
     recipes: [{ ...RECIPE.recipes[0]!, id: 'x-1', title: 'Торт\nпростой' } as any] });
-  assert.equal((await call('list_recipes')).content[0].text, 'x-1 | Торт простой | мука');
+  assert.equal((await call('list_recipes')).content[0].text, 'x-1 | Торт простой | - | мука');
+  await save(db, 'youtube:y', { schema_version: 1, source: { type: 'url', value: 'https://youtu.be/y' }, status: 'ok',
+    recipes: [{ ...RECIPE.recipes[0]!, id: 'y-1', meals: ['breakfast', 'dessert'] } as any] });
+  assert.match((await call('list_recipes')).content[0].text, /^y-1 \| Торт \| breakfast, dessert \| мука$/m);
   assert.equal(JSON.parse((await call('get_recipe', { id: 'x-1' })).content[0].text).recipe.ingredients[0].amount, 200);
   assert.equal((await call('get_recipe', { id: 'nope' })).isError, true);
 });

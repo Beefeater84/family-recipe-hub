@@ -1,5 +1,5 @@
 // Turns the raw answer of the model into the recipe format. The model is not trusted to keep the shape.
-import type { Extraction, FoundIn, Ingredient, Recipe } from '../recipe.ts';
+import { MEALS, type Extraction, type FoundIn, type Ingredient, type Recipe } from '../recipe.ts';
 
 const FOUND_IN = new Set<unknown>(['description', 'speech', 'frame', 'text', 'image'] satisfies FoundIn[]);
 
@@ -40,12 +40,15 @@ function recipe(raw: unknown, id: string): Recipe | null {
   const title = text(raw.title);
   const ingredients = list(raw.ingredients).map(ingredient).filter(item => item !== null);
   if (!title || !ingredients.length) return null;
+  const named = list(raw.meals);
+  const meals = MEALS.filter(meal => named.includes(meal));
   return {
     id,
     language: text(raw.language) ?? 'und',
     title,
     servings: number(raw.servings),
     time_minutes: number(raw.time_minutes),
+    ...(meals.length ? { meals } : {}),
     ingredients,
     steps: list(raw.steps).map(text).filter(step => step !== null),
   };

@@ -27,11 +27,15 @@
 
 ### Шаг 2: собрать рецепт
 
-Текст страницы получает модель `deepseek/deepseek-v4.1-flash` с [инструкцией v4](../research/tests/results/openrouter-deepseek-v4/prompt.md): `temperature: 0`, ответ в JSON. Поля `schema_version`, `source` и `id` дописывает код, а не модель.
+Текст страницы получает модель `deepseek/deepseek-v4.1-flash` с [инструкцией v5](../research/tests/results/openrouter-deepseek-v5/prompt.md): `temperature: 0`, ответ в JSON. Поля `schema_version`, `source` и `id` дописывает код, а не модель.
 
 Ответ ждём не дольше 120 с, затем повторяем запрос, всего до 3 попыток: провайдер в OpenRouter иногда отвечает по нескольку минут.
 
+Инструкция v5 это v4 с одним добавлением: модель определяет приёмы пищи (`meals`). Извлечение от этого не ухудшилось: [Results](../research/tests/results.md#инструкция-v5-приёмы-пищи).
+
 ### Результат на тестовом наборе
+
+Числа получены на инструкции v4.
 
 На 19 ссылках ([Recipe links](../research/tests/recipe-links.md), [эталоны](../research/tests/expected/) сверены человеком):
 
