@@ -3,6 +3,8 @@ export const SCHEMA_VERSION = 1;
 
 export type FoundIn = 'description' | 'speech' | 'frame' | 'text' | 'image';
 
+export type Meal = 'breakfast' | 'lunch' | 'dinner' | 'snack' | 'dessert';
+
 export interface Ingredient {
   name: string;
   amount: number | null;
@@ -19,6 +21,8 @@ export interface Recipe {
   title: string;
   servings: number | null;
   time_minutes: number | null;
+  /** Missing or empty: not known. */
+  meals?: Meal[];
   ingredients: Ingredient[];
   steps: string[];
 }
