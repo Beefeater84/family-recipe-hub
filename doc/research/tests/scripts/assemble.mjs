@@ -3,7 +3,7 @@
 //   node --env-file=.env doc/research/tests/scripts/assemble.mjs <model> <outDir> [promptFile]
 // Example:
 //   node --env-file=.env doc/research/tests/scripts/assemble.mjs deepseek/deepseek-v4.1-flash doc/research/tests/results/run-new
-// promptFile defaults to results/openrouter-deepseek-v4/prompt.md. outDir is overwritten.
+// promptFile defaults to results/openrouter-deepseek-v5/prompt.md. outDir is overwritten.
 import { writeFileSync, mkdirSync } from 'node:fs';
 import { resolve, relative } from 'node:path';
 import { path, apiKey, readJson, readPrompt, NS, SOURCES } from './lib.mjs';
@@ -13,7 +13,7 @@ const [model, outArg, promptArg] = process.argv.slice(2);
 if (!model || !outArg) { console.error('Usage: assemble.mjs <model> <outDir> [promptFile]'); process.exit(1); }
 const KEY = apiKey();
 const outDir = resolve(outArg);
-const promptFile = promptArg ? resolve(promptArg) : path('results', 'openrouter-deepseek-v4', 'prompt.md');
+const promptFile = promptArg ? resolve(promptArg) : path('results', 'openrouter-deepseek-v5', 'prompt.md');
 const SYSTEM = readPrompt(promptFile);
 mkdirSync(outDir, { recursive: true });
 

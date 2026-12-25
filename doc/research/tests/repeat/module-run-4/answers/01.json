@@ -1,0 +1,185 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.youtube.com/watch?v=NH0sXMTTXz0"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "NH0sXMTTXz0-1",
+      "language": "ru",
+      "title": "ПП-чебуреки с курицей и сыром",
+      "servings": null,
+      "time_minutes": null,
+      "meals": [
+        "lunch",
+        "dinner"
+      ],
+      "ingredients": [
+        {
+          "name": "готовое тесто для чебуреков",
+          "amount": null,
+          "unit": null,
+          "note": "кружки, ≈80 ккал за штуку",
+          "optional": false,
+          "quote": "готовое тесто для чебуреков (кружки, ≈80 ккал за штуку)",
+          "found_in": "description"
+        },
+        {
+          "name": "куриный фарш",
+          "amount": 450,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "куриный фарш 450 г",
+          "found_in": "description"
+        },
+        {
+          "name": "лёгкий сыр",
+          "amount": 70,
+          "unit": "г",
+          "note": null,
+          "optional": false,
+          "quote": "лёгкий сыр 70 г",
+          "found_in": "description"
+        },
+        {
+          "name": "зелень",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "зелень",
+          "found_in": "description"
+        },
+        {
+          "name": "соль",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "соль, перец, специи",
+          "found_in": "description"
+        },
+        {
+          "name": "перец",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "соль, перец, специи",
+          "found_in": "description"
+        },
+        {
+          "name": "специи",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "соль, перец, специи",
+          "found_in": "description"
+        },
+        {
+          "name": "желток",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "желток",
+          "found_in": "description"
+        },
+        {
+          "name": "масло",
+          "amount": null,
+          "unit": null,
+          "note": "немного, для блеска",
+          "optional": true,
+          "quote": "немного масла для блеска",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Взять готовое тесто для чебуреков (кружки).",
+        "Смешать куриный фарш, лёгкий сыр, зелень, соль, перец, специи.",
+        "Положить начинку на кружок теста, края смочить обычной водой, сложить пополам и прижать пальцами.",
+        "Смазать желтком, для блеска можно сбрызнуть маслом.",
+        "Выпекать в духовке при 180 °C 25–30 минут до золотистой корочки."
+      ]
+    },
+    {
+      "id": "NH0sXMTTXz0-2",
+      "language": "ru",
+      "title": "ПП-чебуреки со сладкой творожной начинкой и ягодами",
+      "servings": null,
+      "time_minutes": null,
+      "meals": [
+        "snack",
+        "dessert"
+      ],
+      "ingredients": [
+        {
+          "name": "готовое тесто для чебуреков",
+          "amount": null,
+          "unit": null,
+          "note": "кружки, ≈80 ккал за штуку",
+          "optional": false,
+          "quote": "готовое тесто для чебуреков (кружки, ≈80 ккал за штуку)",
+          "found_in": "description"
+        },
+        {
+          "name": "творог",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "творог",
+          "found_in": "description"
+        },
+        {
+          "name": "ягоды",
+          "amount": null,
+          "unit": null,
+          "note": "можно заменить на изюм",
+          "optional": false,
+          "quote": "ягоды (можно заменить на изюм)",
+          "found_in": "description"
+        },
+        {
+          "name": "сахзам",
+          "amount": null,
+          "unit": null,
+          "note": "по вкусу",
+          "optional": false,
+          "quote": "сахзам по вкусу",
+          "found_in": "description"
+        },
+        {
+          "name": "желток",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "желток",
+          "found_in": "description"
+        },
+        {
+          "name": "масло",
+          "amount": null,
+          "unit": null,
+          "note": "немного, для блеска",
+          "optional": true,
+          "quote": "немного масла для блеска",
+          "found_in": "description"
+        }
+      ],
+      "steps": [
+        "Взять готовое тесто для чебуреков (кружки).",
+        "Смешать творог, ягоды и сахзам.",
+        "Положить начинку на кружок теста, края смочить обычной водой, сложить пополам и прижать пальцами. Творог не набивать до краёв, иначе вылезет при запекании.",
+        "Смазать желтком, для блеска можно сбрызнуть маслом.",
+        "Выпекать в духовке при 180 °C 25–30 минут до золотистой корочки."
+      ]
+    }
+  ]
+}

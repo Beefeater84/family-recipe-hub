@@ -10,7 +10,7 @@ opens everything, so do not publish it or put it into the address.
 | Request | Answer |
 |---|---|
 | `POST /extract` with `{"url": "https://..."}` | Recipes from the link, in the format of [ADR 0001](adr/0001-recipe-format.md). They are saved at once |
-| `GET /recipes` | `{"recipes": [...]}`: all saved recipes, newest first. Each has `id`, `title`, `language`, `ingredients` (names only), `source`, `created_at` |
+| `GET /recipes` | `{"recipes": [...]}`: all saved recipes, newest first. Each has `id`, `title`, `language`, `meals` (empty if not known), `ingredients` (names only), `source`, `created_at` |
 | `GET /recipes/<id>` | One whole recipe: `schema_version`, `source`, `created_at`, `recipe` |
 | `GET /export` | The whole collection as one JSON file |
 | `POST /import` with such a file | `{"added": 3, "skipped": 1}` |

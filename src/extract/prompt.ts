@@ -1,12 +1,12 @@
-// Instruction v4, chosen in doc/adr/0002-video-extraction-process.md.
-// The tested text lives in doc/research/tests/results/openrouter-deepseek-v4/prompt.md;
+// Instruction v5, chosen in doc/adr/0002-video-extraction-process.md.
+// The tested text lives in doc/research/tests/results/openrouter-deepseek-v5/prompt.md;
 // test/prompt.test.ts checks that both are the same. Before changing it, run the test set.
 export const RECIPE_PROMPT = `You extract cooking recipes from a video page (YouTube or TikTok). The page text contains the video description (written by the author) and a transcript of the speech.
 
 Return one JSON object:
 {"status": "ok" | "no_recipe", "recipes": [{"language": "...", "title": "...", "servings": number|null, "time_minutes": number|null,
   "ingredients": [{"name": "...", "amount": number|null, "unit": "..."|null, "note": "..."|null, "optional": bool, "quote": "...", "found_in": "description"|"speech"}],
-  "steps": ["..."]}]}
+  "steps": ["..."], "meals": ["breakfast"|"lunch"|"dinner"|"snack"|"dessert"]}]}
 
 Rules:
 - Never invent. If an amount is not stated, amount and unit are null. Do not add ingredients that are not in the source.
@@ -24,5 +24,6 @@ Rules:
 - Do not translate. Write names, titles and steps in the language of the source text they come from. "language": ISO code of the recipe text.
 - Exception: the transcript may be a machine translation. If the title, description or author name is in another language than the transcript (e.g. a Russian title or a Cyrillic author name with an English transcript), the video is in that language: write the whole recipe in it. "quote" still copies the source text exactly.
 - "steps": in order, keep times and temperatures that are stated.
+- "meals": when this dish is usually eaten. This is the only field you judge yourself; if the author names the meal, follow the author. List every meal that fits: a main dish, soup, side dish or filling salad is usually ["lunch", "dinner"]; a sweet dish is "dessert", and also "breakfast" or "snack" if it is eaten that way. Something that is not a dish on its own (sauce, dough, spice mix): [].
 - Ignore ads, links, promo codes and calls to subscribe.
 - If there is no recipe, return {"status": "no_recipe", "recipes": []}.`;

@@ -24,8 +24,16 @@ test('the list shows all recipes, newest first', async t => {
   const { recipes } = await (await get('/recipes', db)).json() as any;
   assert.deepEqual(recipes.map((item: any) => item.id), ['b-1', 'b-2', 'a-1']);
   assert.deepEqual(recipes[0].ingredients, []);
-  assert.deepEqual(recipes[2], { id: 'a-1', title: 'Старый', language: 'ru', ingredients: ['мука', 'яйцо "С1"'],
+  assert.deepEqual(recipes[2], { id: 'a-1', title: 'Старый', language: 'ru', meals: [], ingredients: ['мука', 'яйцо "С1"'],
     source: source('https://a'), created_at: '1970-01-01T00:00:00.000Z' });
+});
+
+test('the list shows meals, whatever an imported file has there', async () => {
+  const db = testDatabase();
+  const recipes = [['lunch', 'dinner'], [], null, 'lunch', ['brunch', 1]].map((meals, i) => ({ ...recipe(`a-${i}`, 'Суп'), meals }) as Recipe);
+  await save(db, 'youtube:a', { schema_version: 1, source: source('https://a'), status: 'ok', recipes });
+  const body = await (await get('/recipes', db)).json() as any;
+  assert.deepEqual(body.recipes.map((item: any) => item.meals), [['lunch', 'dinner'], [], [], ['lunch'], ['brunch']]);
 });
 
 test('one recipe comes back whole', async () => {

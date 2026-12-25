@@ -19,7 +19,7 @@ node --env-file=.env doc/research/tests/scripts/assemble.mjs deepseek/deepseek-v
 node --env-file=.env doc/research/tests/scripts/assemble.mjs <модель> <папка> <файл с инструкцией>
 ```
 
-Инструкция по умолчанию: [results/openrouter-deepseek-v4/prompt.md](../results/openrouter-deepseek-v4/prompt.md), первая версия: [results/openrouter-deepseek/prompt.md](../results/openrouter-deepseek/prompt.md). Запрос ждёт ответ не дольше 120 с и повторяется, всего до 3 попыток. Своя инструкция оформляется так же: markdown-файл, текст в блоке `` ```text ``. Папка с ответами перезаписывается. Прогон всех ссылок на DeepSeek стоит около $0.05.
+Инструкция по умолчанию: [results/openrouter-deepseek-v5/prompt.md](../results/openrouter-deepseek-v5/prompt.md), первая версия: [results/openrouter-deepseek/prompt.md](../results/openrouter-deepseek/prompt.md). Запрос ждёт ответ не дольше 120 с и повторяется, всего до 3 попыток. Своя инструкция оформляется так же: markdown-файл, текст в блоке `` ```text ``. Папка с ответами перезаписывается. Прогон всех ссылок на DeepSeek стоит около $0.05.
 
 Сравнить готовые ответы без запросов к OpenRouter:
 
@@ -43,7 +43,7 @@ node doc/research/tests/scripts/stability.mjs doc/research/tests/sources,doc/res
 Тот же тест через настоящий модуль, около $0.06:
 
 ```sh
-node --env-file=.env doc/research/tests/scripts/run-module.mjs doc/research/tests/repeat/module-run-3
+node --env-file=.env doc/research/tests/scripts/run-module.mjs doc/research/tests/repeat/module-run-5
 ```
 
 `--detail` показывает по каждой ссылке, что пропущено, где количество не совпало, что повторено и что лишнее.

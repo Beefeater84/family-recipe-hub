@@ -15,8 +15,8 @@ export interface Actions {
 const text = (value: string, isError = false) => ({ content: [{ type: 'text' as const, text: value }], isError });
 
 // One short line per recipe: the whole collection has to fit into the chat.
-const line = ({ id, title, ingredients }: RecipeSummary) =>
-  [id, title, ingredients.join(', ')].map(part => part.replace(/\s+/g, ' ')).join(' | ');
+const line = ({ id, title, meals, ingredients }: RecipeSummary) =>
+  [id, title, meals.join(', ') || '-', ingredients.join(', ')].map(part => part.replace(/\s+/g, ' ')).join(' | ');
 
 export function serveMcp(request: Request, { extract, list, get }: Actions): Promise<Response> {
   const handler = createMcpHandler(() => {
@@ -43,7 +43,8 @@ export function serveMcp(request: Request, { extract, list, get }: Actions): Pro
     });
     server.registerTool('list_recipes', {
       title: 'List saved recipes',
-      description: 'Lists all recipes saved by the family, newest first, one per line: id | title | ingredients. '
+      description: 'Lists all recipes saved by the family, newest first, one per line: id | title | meals | ingredients. '
+        + 'Meals are breakfast, lunch, dinner, snack, dessert; "-" means not known: judge by the title and ingredients. '
         + 'There is no search: read the list and pick what fits. Recipes are in different languages, '
         + 'so match by meaning ("chicken thighs" and "куриная грудка" are both chicken). Use get_recipe for amounts and steps.',
       annotations: { readOnlyHint: true, openWorldHint: false },

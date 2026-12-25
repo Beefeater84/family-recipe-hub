@@ -37,6 +37,12 @@ test('amounts written as text', () => {
   assert.deepEqual([range?.amount, range?.unit, range?.note], [null, null, '4–5 шт, крупные']);
 });
 
+test('only known meals are kept, in one order', () => {
+  const meals = (value: unknown) => normalizeAnswer(JSON.stringify({ status: 'ok', recipes: [{ ...RECIPE.recipes[0], meals: value }] }), 'v')?.recipes[0];
+  assert.deepEqual(meals(['dinner', 'brunch', 'lunch', 'dinner'])?.meals, ['lunch', 'dinner']);
+  for (const value of [undefined, null, [], 'lunch', ['обед']]) assert.ok(!('meals' in meals(value)!), String(value));
+});
+
 test('recorded model answers pass through unchanged', () => {
   const dir = new URL('../doc/research/tests/results/openrouter-deepseek-v4/', import.meta.url);
   for (const file of readdirSync(dir).filter(name => /^\d\d\.json$/.test(name))) {

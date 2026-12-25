@@ -1,0 +1,93 @@
+{
+  "schema_version": 1,
+  "source": {
+    "type": "url",
+    "value": "https://www.tiktok.com/@monakhovan_/video/7683819474507664661"
+  },
+  "status": "ok",
+  "recipes": [
+    {
+      "id": "7683819474507664661-1",
+      "language": "ru",
+      "title": "Домашние онигири с начинкой",
+      "servings": null,
+      "time_minutes": null,
+      "meals": [
+        "lunch",
+        "snack"
+      ],
+      "ingredients": [
+        {
+          "name": "рис",
+          "amount": null,
+          "unit": null,
+          "note": "для нижнего слоя",
+          "optional": false,
+          "quote": "In one pan, start by adding the rice.",
+          "found_in": "speech"
+        },
+        {
+          "name": "яйца",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Then add the eggs and avocado, and mix it all with mayonnaise.",
+          "found_in": "speech"
+        },
+        {
+          "name": "авокадо",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Then add the eggs and avocado, and mix it all with mayonnaise.",
+          "found_in": "speech"
+        },
+        {
+          "name": "майонез",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "Then add the eggs and avocado, and mix it all with mayonnaise.",
+          "found_in": "speech"
+        },
+        {
+          "name": "соус терияки",
+          "amount": null,
+          "unit": null,
+          "note": "немного",
+          "optional": false,
+          "quote": "Drizzle on a little teriyaki.",
+          "found_in": "speech"
+        },
+        {
+          "name": "рис",
+          "amount": null,
+          "unit": null,
+          "note": "для верхнего слоя",
+          "optional": false,
+          "quote": "Cover it with rice and cut it up.",
+          "found_in": "speech"
+        },
+        {
+          "name": "нори",
+          "amount": null,
+          "unit": null,
+          "note": null,
+          "optional": false,
+          "quote": "All that’s left is to wrap each triangle in nori.",
+          "found_in": "speech"
+        }
+      ],
+      "steps": [
+        "В одну сковороду выложить рис.",
+        "Добавить яйца и авокадо, перемешать всё с майонезом.",
+        "Сбрызнуть небольшим количеством соуса терияки.",
+        "Накрыть рисом и разрезать.",
+        "Завернуть каждый треугольник в нори."
+      ]
+    }
+  ]
+}
