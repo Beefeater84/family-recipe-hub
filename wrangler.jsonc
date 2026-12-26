@@ -10,6 +10,8 @@
   "d1_databases": [{ "binding": "DB" }],
   // OAuth sign-ins of assistants, created the same way
   "kv_namespaces": [{ "binding": "OAUTH_KV" }],
+  // Public files, given to anyone without the token: only the icons
+  "assets": { "directory": "./public" },
   "observability": { "enabled": true },
   // Set with `wrangler secret put <NAME>`; for local runs put them into .env
   "secrets": { "required": ["OPENROUTER_API_KEY", "ACCESS_TOKEN"] }

@@ -113,6 +113,7 @@ function consentPage(details: { clientName: string; clientDomain?: string; redir
 <html lang="en">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width">
+<link rel="icon" href="/icon.svg">
 <title>Connect ${name}</title>
 <style>
   :root { color-scheme: light dark; font: 1.1rem/1.5 system-ui, sans-serif }
@@ -120,6 +121,7 @@ function consentPage(details: { clientName: string; clientDomain?: string; redir
   input, button { font: inherit; padding: .6rem; width: 100%; box-sizing: border-box; margin-top: .6rem }
   .error { color: #d33 }
 </style>
+<img src="/icon.svg" alt="" width="72" height="72">
 <h1>Connect ${name} to your family recipes?</h1>
 <p>It will be able to read the saved recipes and add new ones, which spends your OpenRouter credits.</p>
 <p>${details.clientDomain ? `Published by <b>${escape(details.clientDomain)}</b>.` : 'The name of this app is not verified.'}

@@ -29,6 +29,7 @@ test('a client connects and sees the tool', async () => {
   const hello = await result(await send('initialize',
     { protocolVersion: '2025-06-18', capabilities: {}, clientInfo: { name: 'test', version: '1' } }));
   assert.equal(hello.serverInfo.name, 'family-recipe-hub');
+  assert.equal(hello.serverInfo.icons[0].src, 'https://app.test/icon.png');
   const { tools } = await result(await send('tools/list'));
   assert.deepEqual(tools.map((tool: any) => tool.name), ['extract_recipe', 'list_recipes', 'get_recipe']);
   assert.deepEqual(tools[0].inputSchema.required, ['url']);

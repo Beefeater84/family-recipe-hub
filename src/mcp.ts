@@ -19,8 +19,12 @@ const line = ({ id, title, meals, ingredients }: RecipeSummary) =>
   [id, title, meals.join(', ') || '-', ingredients.join(', ')].map(part => part.replace(/\s+/g, ' ')).join(' | ');
 
 export function serveMcp(request: Request, { extract, list, get }: Actions): Promise<Response> {
+  const { origin } = new URL(request.url);
   const handler = createMcpHandler(() => {
-    const server = new McpServer({ name: 'family-recipe-hub', version: '1.0.0' });
+    const server = new McpServer({ name: 'family-recipe-hub', title: 'Family Recipe Hub', version: '1.0.0', icons: [
+      { src: `${origin}/icon.png`, mimeType: 'image/png', sizes: ['512x512'] },
+      { src: `${origin}/icon.svg`, mimeType: 'image/svg+xml', sizes: ['any'] },
+    ] });
     server.registerTool('extract_recipe', {
       title: 'Extract a recipe',
       description: 'Extracts the recipe from a YouTube or TikTok video link (ingredients with amounts, and steps) and saves it to the family collection. '
