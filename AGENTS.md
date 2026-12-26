@@ -39,6 +39,7 @@ Later, in the same app: weekly menu, shopping list.
 - `src/mcp.ts`: the `/mcp` address for assistants, same access token.
   ChatGPT signs in with OAuth instead: `src/oauth.ts` (ADR 0005).
   How to connect: `doc/mcp.md`. The HTTP API for apps: `doc/api.md`.
+- `public/`: the icon, served to anyone without the token. Never put private files here.
 - `test/`: tests without network. Run `npm test` and `npm run typecheck`.
   After changing the model or the prompt also run all the test links:
   `doc/research/tests/scripts/run-module.mjs`.
