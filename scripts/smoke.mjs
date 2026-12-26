@@ -28,6 +28,9 @@ const listTools = headers => fetch(`${address}/mcp`, {
 });
 const mcpStranger = await listTools({});
 check('MCP refuses a request without the token', mcpStranger.status === 401, `HTTP ${mcpStranger.status}`);
+const signIn = await fetch(`${address}/.well-known/oauth-authorization-server`, { signal: AbortSignal.timeout(30_000) });
+const { issuer } = await signIn.json().catch(() => ({}));
+check('MCP offers the sign-in page', issuer === new URL(address).origin, `HTTP ${signIn.status}`);
 const mcp = await listTools({ Authorization: `Bearer ${token}` });
 check('MCP lists its tools', mcp.status === 200 && (await mcp.text()).includes('list_recipes'), `HTTP ${mcp.status}`);
 
