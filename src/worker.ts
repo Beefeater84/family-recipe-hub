@@ -1,7 +1,8 @@
 // HTTP entry point for apps (doc/api.md) and, at /mcp, for assistants (src/mcp.ts).
-// Every address needs the access token. Recipes are in the ADR 0001 format.
+// Every address needs the access token; /mcp also takes an OAuth sign-in (src/oauth.ts). Recipes are in the ADR 0001 format.
 import { extractRecipe, findVideo, UnsupportedLinkError } from './extract/index.ts';
 import { serveMcp } from './mcp.ts';
+import { isOAuthPath, sameToken, serveOAuth, serveProtected } from './oauth.ts';
 import type { Extraction } from './recipe.ts';
 import { findSaved, getRecipe, listRecipes, save, type Database } from './store.ts';
 import { exportRecipes, importRecipes, ImportFileError } from './transfer.ts';
@@ -10,19 +11,11 @@ export interface Env {
   OPENROUTER_API_KEY: string;
   ACCESS_TOKEN: string;
   DB: Database;
+  /** Cloudflare KV with the OAuth sign-ins. Without it only the access token works. */
+  OAUTH_KV?: unknown;
 }
 
 const fail = (status: number, message: string) => Response.json({ error: message }, { status });
-
-// Hashes have equal length, so the comparison takes the same time for any wrong token.
-async function sameToken(given: string, expected: string): Promise<boolean> {
-  const digest = async (value: string) =>
-    new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(value)));
-  const [a, b] = await Promise.all([digest(given), digest(expected)]);
-  let difference = 0;
-  for (let i = 0; i < a.length; i++) difference |= a[i]! ^ b[i]!;
-  return difference === 0;
-}
 
 // A broken database must not cost the family the recipe: it is still extracted and returned, with "saved": false.
 async function extract(url: string, env: Env): Promise<Extraction> {
@@ -55,24 +48,30 @@ async function extract(url: string, env: Env): Promise<Extraction> {
 }
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async fetch(request: Request, env: Env, ctx?: unknown): Promise<Response> {
     const { pathname } = new URL(request.url);
     const recipeId = pathname.match(/^\/recipes\/([\w-]+)$/)?.[1];
     const isRead = pathname === '/recipes' || pathname === '/export' || recipeId !== undefined;
     const isWrite = pathname === '/extract' || pathname === '/import';
-    if (!isRead && !isWrite && pathname !== '/mcp') return fail(404, 'Not found');
+    const isOAuth = env.OAUTH_KV !== undefined && isOAuthPath(pathname);
+    if (!isRead && !isWrite && !isOAuth && pathname !== '/mcp') return fail(404, 'Not found');
     if (isWrite && request.method !== 'POST') return fail(405, 'Use POST');
     if (isRead && request.method !== 'GET') return fail(405, 'Use GET');
     // Without a token anyone could spend the family's OpenRouter credits.
     if (!env.ACCESS_TOKEN || !env.OPENROUTER_API_KEY) return fail(500, 'ACCESS_TOKEN or OPENROUTER_API_KEY is not set');
-    const token = request.headers.get('Authorization')?.match(/^Bearer (.+)$/)?.[1] ?? '';
-    if (!await sameToken(token, env.ACCESS_TOKEN)) return fail(401, 'Wrong or missing token');
+    if (isOAuth) return serveOAuth(request, env, ctx);
 
-    if (pathname === '/mcp') return serveMcp(request, {
+    const mcp = () => serveMcp(request, {
       extract: url => extract(url, env),
       list: () => listRecipes(env.DB),
       get: id => getRecipe(env.DB, id),
     });
+    const token = request.headers.get('Authorization')?.match(/^Bearer (.+)$/)?.[1] ?? '';
+    if (!await sameToken(token, env.ACCESS_TOKEN)) {
+      if (pathname === '/mcp' && env.OAUTH_KV !== undefined) return serveProtected(request, env, ctx, mcp);
+      return fail(401, 'Wrong or missing token');
+    }
+    if (pathname === '/mcp') return mcp();
 
     if (isRead) {
       try {
