@@ -4,7 +4,7 @@ import { extractRecipe, findVideo, UnsupportedLinkError } from './extract/index.
 import { serveMcp } from './mcp.ts';
 import { isOAuthPath, sameToken, serveOAuth, serveProtected } from './oauth.ts';
 import type { Extraction } from './recipe.ts';
-import { findSaved, getRecipe, listRecipes, save, type Database } from './store.ts';
+import { deleteRecipe, findSaved, getRecipe, listRecipes, save, type Database } from './store.ts';
 import { exportRecipes, importRecipes, ImportFileError } from './transfer.ts';
 
 export interface Env {
@@ -65,6 +65,7 @@ export default {
       extract: url => extract(url, env),
       list: () => listRecipes(env.DB),
       get: id => getRecipe(env.DB, id),
+      remove: id => deleteRecipe(env.DB, id),
     });
     const token = request.headers.get('Authorization')?.match(/^Bearer (.+)$/)?.[1] ?? '';
     if (!await sameToken(token, env.ACCESS_TOKEN)) {

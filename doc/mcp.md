@@ -3,8 +3,11 @@
 After this you can drop a YouTube or TikTok link into a chat with ChatGPT, Claude
 or Codex and ask for the recipe, or ask about the saved ones: "What do we have
 with chicken?" The assistant uses the tools of your own copy of the app:
-`extract_recipe`, `list_recipes` and `get_recipe`. The recipe is also saved to your family
+`extract_recipe`, `list_recipes`, `get_recipe` and `delete_recipe`. The recipe is also saved to your family
 database; a link that is already saved returns at once and costs nothing.
+
+Cooked it and did not like it? Ask: "Delete the ramen recipe." It is deleted
+for good, there is no trash. To keep a recipe, do nothing.
 
 You need two things:
 

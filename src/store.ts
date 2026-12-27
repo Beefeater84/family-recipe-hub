@@ -127,6 +127,13 @@ export async function getRecipe(db: Database, id: string): Promise<SavedRecipe |
   } : null;
 }
 
+/** Deletes one recipe for good and returns its title, or null if there is no such recipe. Others from the same source stay. */
+export async function deleteRecipe(db: Database, id: string): Promise<string | null> {
+  await migrate(db);
+  const { results } = await db.prepare('DELETE FROM recipes WHERE id = ? RETURNING title').bind(id).all<{ title: string }>();
+  return results[0]?.title ?? null;
+}
+
 export interface StoredRecipe extends Pick<Extraction, 'schema_version' | 'source'> {
   /** Without it a repeated link would not be recognised after an import. */
   source_key: string | null;
