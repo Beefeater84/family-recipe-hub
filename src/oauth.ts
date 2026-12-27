@@ -123,7 +123,7 @@ function consentPage(details: { clientName: string; clientDomain?: string; redir
 </style>
 <img src="/icon.svg" alt="" width="72" height="72">
 <h1>Connect ${name} to your family recipes?</h1>
-<p>It will be able to read the saved recipes and add new ones, which spends your OpenRouter credits.</p>
+<p>It will be able to read and delete the saved recipes and add new ones, which spends your OpenRouter credits.</p>
 <p>${details.clientDomain ? `Published by <b>${escape(details.clientDomain)}</b>.` : 'The name of this app is not verified.'}
 Access goes to <b>${escape(details.redirectHost)}</b>.</p>
 ${details.redirectIsLoopback ? '<p><b>This is an app on your computer.</b> Continue only if you have just started connecting it.</p>' : ''}

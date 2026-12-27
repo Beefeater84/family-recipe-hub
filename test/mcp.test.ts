@@ -31,7 +31,7 @@ test('a client connects and sees the tool', async () => {
   assert.equal(hello.serverInfo.name, 'family-recipe-hub');
   assert.equal(hello.serverInfo.icons[0].src, 'https://app.test/icon.png');
   const { tools } = await result(await send('tools/list'));
-  assert.deepEqual(tools.map((tool: any) => tool.name), ['extract_recipe', 'list_recipes', 'get_recipe']);
+  assert.deepEqual(tools.map((tool: any) => tool.name), ['extract_recipe', 'list_recipes', 'get_recipe', 'delete_recipe']);
   assert.deepEqual(tools[0].inputSchema.required, ['url']);
 });
 
@@ -72,6 +72,18 @@ test('the stream opens before the recipe is ready', async t => {
   assert.match(response.headers.get('content-type') ?? '', /text\/event-stream/);
   release();
   assert.ok(!(await result(response)).isError);
+});
+
+test('the assistant deletes one recipe and leaves the others from the same video', async () => {
+  const db = testDatabase();
+  const call = async (name: string, args = {}) => result(await send('tools/call', { name, arguments: args }, 'secret', db));
+  await save(db, 'youtube:x', { schema_version: 1, source: { type: 'url', value: 'https://youtu.be/x' }, status: 'ok',
+    recipes: [{ ...RECIPE.recipes[0]!, id: 'x-1', title: 'Рамен' }, { ...RECIPE.recipes[0]!, id: 'x-2' }] as any });
+  const deleted = await call('delete_recipe', { id: 'x-1' });
+  assert.ok(!deleted.isError);
+  assert.equal(deleted.content[0].text, 'Deleted: Рамен');
+  assert.equal((await call('list_recipes')).content[0].text, 'x-2 | Торт | - | мука');
+  assert.equal((await call('delete_recipe', { id: 'x-1' })).isError, true);
 });
 
 test('the assistant reads the saved recipes', async () => {

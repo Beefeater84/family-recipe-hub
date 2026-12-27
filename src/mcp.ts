@@ -1,4 +1,4 @@
-// MCP entry point: lets an assistant (Claude, Codex) turn a link into a recipe and read the saved ones.
+// MCP entry point: lets an assistant (Claude, Codex) turn a link into a recipe, read the saved ones and delete them.
 // The caller checks the access token before calling serveMcp.
 import { createMcpHandler, McpServer } from '@modelcontextprotocol/server';
 import { z } from 'zod';
@@ -10,6 +10,8 @@ export interface Actions {
   extract(url: string): Promise<Extraction>;
   list(): Promise<RecipeSummary[]>;
   get(id: string): Promise<SavedRecipe | null>;
+  /** Returns the title of the deleted recipe, or null if there is no such recipe. */
+  remove(id: string): Promise<string | null>;
 }
 
 const text = (value: string, isError = false) => ({ content: [{ type: 'text' as const, text: value }], isError });
@@ -18,7 +20,7 @@ const text = (value: string, isError = false) => ({ content: [{ type: 'text' as 
 const line = ({ id, title, meals, ingredients }: RecipeSummary) =>
   [id, title, meals.join(', ') || '-', ingredients.join(', ')].map(part => part.replace(/\s+/g, ' ')).join(' | ');
 
-export function serveMcp(request: Request, { extract, list, get }: Actions): Promise<Response> {
+export function serveMcp(request: Request, { extract, list, get, remove }: Actions): Promise<Response> {
   const { origin } = new URL(request.url);
   const handler = createMcpHandler(() => {
     const server = new McpServer({ name: 'family-recipe-hub', title: 'Family Recipe Hub', version: '1.0.0', icons: [
@@ -74,6 +76,22 @@ export function serveMcp(request: Request, { extract, list, get }: Actions): Pro
       } catch (error) {
         console.error('Could not read the database', error);
         return text('Could not read the saved recipes', true);
+      }
+    });
+    server.registerTool('delete_recipe', {
+      title: 'Delete a saved recipe',
+      description: 'Deletes one saved recipe from the family collection for good, for example when the family cooked it and did not like it. '
+        + 'Use it only when the user clearly asks to delete: a complaint about a dish is not a request. '
+        + 'Take the id from list_recipes. If several recipes fit, ask which one. Returns the title of the deleted recipe: tell it to the user.',
+      inputSchema: z.object({ id: z.string().describe('Recipe id from list_recipes') }),
+      annotations: { readOnlyHint: false, destructiveHint: true, idempotentHint: true, openWorldHint: false },
+    }, async ({ id }) => {
+      try {
+        const title = await remove(id);
+        return title === null ? text('No such recipe. Take the id from list_recipes', true) : text(`Deleted: ${title}`);
+      } catch (error) {
+        console.error('Could not delete the recipe', error);
+        return text('Could not delete the recipe', true);
       }
     });
     return server;
